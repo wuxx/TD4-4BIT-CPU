@@ -1,0 +1,355 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>TD4 BOM — BOM</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>
+  :root {
+    --bg: #0b1020;
+    --panel: #111831;
+    --panel-2: #0f1530;
+    --border: #1f2a4a;
+    --text: #e6ebff;
+    --muted: #8a93b8;
+    --accent: #6366f1;
+    --accent-2: #22d3ee;
+    --row-hover: #1a2347;
+    --row-stripe: #0d1430;
+    --shadow: 0 10px 30px rgba(0,0,0,.35);
+  }
+  @media (prefers-color-scheme: light) {
+    :root {
+      --bg: #f6f7fb;
+      --panel: #ffffff;
+      --panel-2: #fbfbff;
+      --border: #e5e7f0;
+      --text: #0f172a;
+      --muted: #64748b;
+      --accent: #4f46e5;
+      --accent-2: #0891b2;
+      --row-hover: #eef2ff;
+      --row-stripe: #f8f9ff;
+      --shadow: 0 6px 20px rgba(15,23,42,.08);
+    }
+  }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; padding: 0; }
+  body {
+    font: 14px/1.45 ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    color: var(--text);
+    background:
+      radial-gradient(1200px 600px at -10% -20%, rgba(99,102,241,.18), transparent 60%),
+      radial-gradient(1000px 500px at 110% 0%, rgba(34,211,238,.14), transparent 60%),
+      var(--bg);
+    min-height: 100vh;
+  }
+  .wrap { max-width: 1200px; margin: 0 auto; padding: 28px 20px 60px; }
+  header.hero {
+    display: flex; align-items: center; justify-content: space-between;
+    gap: 20px; flex-wrap: wrap; margin-bottom: 18px;
+  }
+  .title h1 {
+    margin: 0 0 4px; font-size: 22px; font-weight: 700; letter-spacing: -0.01em;
+  }
+  .title p { margin: 0; color: var(--muted); font-size: 13px; }
+
+  .stats { display: flex; gap: 10px; flex-wrap: wrap; }
+  .stat {
+    background: var(--panel); border: 1px solid var(--border);
+    padding: 10px 14px; border-radius: 10px; min-width: 120px;
+    box-shadow: var(--shadow);
+  }
+  .stat .k { color: var(--muted); font-size: 11px; text-transform: uppercase; letter-spacing: .08em; }
+  .stat .v { font-size: 18px; font-weight: 700; }
+
+  .panel {
+    background: var(--panel); border: 1px solid var(--border); border-radius: 14px;
+    box-shadow: var(--shadow); overflow: hidden;
+  }
+
+  .toolbar {
+    display: flex; gap: 10px; padding: 12px; align-items: center; flex-wrap: wrap;
+    border-bottom: 1px solid var(--border); background: var(--panel-2);
+  }
+  .search {
+    flex: 1 1 280px; display: flex; align-items: center; gap: 8px;
+    background: var(--bg); border: 1px solid var(--border); border-radius: 10px;
+    padding: 8px 12px;
+  }
+  .search input {
+    flex: 1; border: 0; outline: 0; background: transparent; color: var(--text); font-size: 14px;
+  }
+  .search svg { flex: 0 0 16px; color: var(--muted); }
+
+  .filters { display: flex; gap: 6px; flex-wrap: wrap; }
+  .chip {
+    border: 1px solid var(--border); background: var(--panel);
+    color: var(--text); padding: 6px 10px; border-radius: 999px;
+    font-size: 12px; cursor: pointer; user-select: none;
+    display: inline-flex; align-items: center; gap: 6px;
+    transition: transform .06s ease, background .15s ease, border-color .15s ease;
+  }
+  .chip:hover { transform: translateY(-1px); }
+  .chip .dot { width: 8px; height: 8px; border-radius: 50%; background: var(--muted); }
+  .chip.active {
+    border-color: transparent;
+    background: linear-gradient(135deg, var(--accent), var(--accent-2));
+    color: white;
+  }
+  .chip.active .dot { background: rgba(255,255,255,.9); }
+  .chip .count { color: var(--muted); font-variant-numeric: tabular-nums; }
+  .chip.active .count { color: rgba(255,255,255,.85); }
+
+  .btn {
+    border: 1px solid var(--border); background: var(--panel); color: var(--text);
+    padding: 7px 12px; border-radius: 10px; font-size: 13px; cursor: pointer;
+  }
+  .btn:hover { border-color: var(--accent); }
+
+  .table-scroll { overflow-x: auto; }
+  table {
+    width: 100%; border-collapse: separate; border-spacing: 0;
+    font-variant-numeric: tabular-nums;
+  }
+  thead th {
+    position: sticky; top: 0; z-index: 2;
+    background: var(--panel-2); color: var(--muted);
+    text-align: left; font-weight: 600; font-size: 12px;
+    text-transform: uppercase; letter-spacing: .06em;
+    padding: 12px 14px; border-bottom: 1px solid var(--border);
+    white-space: nowrap; cursor: pointer; user-select: none;
+  }
+  thead th .arrow { display: inline-block; margin-left: 4px; opacity: .35; }
+  thead th.sorted .arrow { opacity: 1; color: var(--accent-2); }
+  thead th.num { text-align: right; }
+
+  tbody td {
+    padding: 11px 14px; border-bottom: 1px solid var(--border);
+    color: var(--text); vertical-align: middle;
+  }
+  tbody td.num { text-align: right; font-weight: 600; }
+  tbody tr:nth-child(even) td { background: var(--row-stripe); }
+  tbody tr:hover td { background: var(--row-hover); }
+
+  .pill {
+    display: inline-flex; align-items: center; gap: 6px;
+    padding: 3px 8px; border-radius: 999px;
+    font-size: 11px; font-weight: 600; letter-spacing: .02em;
+    background: rgba(255,255,255,.06); border: 1px solid var(--border);
+    white-space: nowrap;
+  }
+  .pill .swatch { width: 8px; height: 8px; border-radius: 50%; }
+  .designator { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-weight: 600; }
+  .muted { color: var(--muted); }
+
+  .empty {
+    padding: 40px; text-align: center; color: var(--muted);
+  }
+  mark {
+    background: linear-gradient(transparent 60%, rgba(34,211,238,.45) 0);
+    color: inherit; padding: 0 1px;
+  }
+
+  footer.foot {
+    display: flex; justify-content: space-between; align-items: center;
+    padding: 10px 14px; color: var(--muted); font-size: 12px;
+    border-top: 1px solid var(--border); background: var(--panel-2);
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="hero">
+    <div class="title">
+      <h1>TD4 BOM — BOM</h1>
+      <p>Bill of Materials · <span id="metaTotal">198 line items</span> · <span id="metaQty">198 pieces</span></p>
+    </div>
+    <div class="stats">
+      <div class="stat"><div class="k">Line items</div><div class="v" id="statLines">198</div></div>
+      <div class="stat"><div class="k">Total qty</div><div class="v" id="statQty">198</div></div>
+      <div class="stat"><div class="k">Unique parts</div><div class="v" id="statUniq">35</div></div>
+    </div>
+  </header>
+
+  <div class="panel">
+    <div class="toolbar">
+      <label class="search">
+        <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+        <input id="q" type="search" placeholder="Search designator, part, description, value…" autocomplete="off">
+      </label>
+      <div class="filters" id="filters"></div>
+      <button class="btn" id="exportCsv" title="Export current view as CSV">⬇ Export CSV</button>
+    </div>
+
+    <div class="table-scroll">
+      <table id="tbl">
+        <thead><tr id="thead"></tr></thead>
+        <tbody id="tbody"></tbody>
+      </table>
+      <div class="empty" id="empty" hidden>No matching components.</div>
+    </div>
+
+    <footer class="foot">
+      <span id="footStatus">Showing all rows.</span>
+      <span>Click a column to sort · click a category chip to filter</span>
+    </footer>
+  </div>
+</div>
+
+<script>
+  const HEADERS = ["Designator", "Comment", "LibRef", "Description", "Quantity", "Value"];
+  const ROWS = [{"cells": ["C1", "Cap Pol1", "Cap Pol1", "Polarized Capacitor (Radial)", "1", "10uF"], "_catKey": "CAPACITORS", "_catLabel": "Capacitors", "_catColor": "#06b6d4", "_search": "c1 cap pol1 cap pol1 polarized capacitor (radial) 1 10uf"}, {"cells": ["C2", "Cap Pol1", "Cap Pol1", "Polarized Capacitor (Radial)", "1", "10uF"], "_catKey": "CAPACITORS", "_catLabel": "Capacitors", "_catColor": "#06b6d4", "_search": "c2 cap pol1 cap pol1 polarized capacitor (radial) 1 10uf"}, {"cells": ["C3", "Cap Pol1", "Cap Pol1", "Polarized Capacitor (Radial)", "1", "10uF"], "_catKey": "CAPACITORS", "_catLabel": "Capacitors", "_catColor": "#06b6d4", "_search": "c3 cap pol1 cap pol1 polarized capacitor (radial) 1 10uf"}, {"cells": ["D1", "Diode 1N4148", "Diode 1N4148", "High Conductance Fast Diode", "1", ""], "_catKey": "DIODES___LEDS", "_catLabel": "Diodes / LEDs", "_catColor": "#ef4444", "_search": "d1 diode 1n4148 diode 1n4148 high conductance fast diode 1 "}, {"cells": ["D2", "Diode 1N4148", "Diode 1N4148", "High Conductance Fast Diode", "1", ""], "_catKey": "DIODES___LEDS", "_catLabel": "Diodes / LEDs", "_catColor": "#ef4444", "_search": "d2 diode 1n4148 diode 1n4148 high conductance fast diode 1 "}, {"cells": ["D3", "Diode 1N4148", "Diode 1N4148", "High Conductance Fast Diode", "1", ""], "_catKey": "DIODES___LEDS", "_catLabel": "Diodes / LEDs", "_catColor": "#ef4444", "_search": "d3 diode 1n4148 diode 1n4148 high conductance fast diode 1 "}, {"cells": ["D4", "Diode 1N4148", "Diode 1N4148", "High Conductance Fast Diode", "1", ""], "_catKey": "DIODES___LEDS", "_catLabel": "Diodes / LEDs", "_catColor": "#ef4444", "_search": "d4 diode 1n4148 diode 1n4148 high conductance fast diode 1 "}, {"cells": ["D5", "Diode 1N4148", "Diode 1N4148", "High Conductance Fast Diode", "1", ""], "_catKey": "DIODES___LEDS", "_catLabel": "Diodes / LEDs", "_catColor": "#ef4444", "_search": "d5 diode 1n4148 diode 1n4148 high conductance fast diode 1 "}, {"cells": ["D6", "Diode 1N4148", "Diode 1N4148", "High Conductance Fast Diode", "1", ""], "_catKey": "DIODES___LEDS", "_catLabel": "Diodes / LEDs", "_catColor": "#ef4444", "_search": "d6 diode 1n4148 diode 1n4148 high conductance fast diode 1 "}, {"cells": ["D7", "Diode 1N4148", "Diode 1N4148", "High Conductance Fast Diode", "1", ""], "_catKey": "DIODES___LEDS", "_catLabel": "Diodes / LEDs", "_catColor": "#ef4444", "_search": "d7 diode 1n4148 diode 1n4148 high conductance fast diode 1 "}, {"cells": ["D8", "Diode 1N4148", "Diode 1N4148", "High Conductance Fast Diode", "1", ""], "_catKey": "DIODES___LEDS", "_catLabel": "Diodes / LEDs", "_catColor": "#ef4444", "_search": "d8 diode 1n4148 diode 1n4148 high conductance fast diode 1 "}, {"cells": ["D9", "Diode 1N4148", "Diode 1N4148", "High Conductance Fast Diode", "1", ""], "_catKey": "DIODES___LEDS", "_catLabel": "Diodes / LEDs", "_catColor": "#ef4444", "_search": "d9 diode 1n4148 diode 1n4148 high conductance fast diode 1 "}, {"cells": ["D10", "Diode 1N4148", "Diode 1N4148", "High Conductance Fast Diode", "1", ""], "_catKey": "DIODES___LEDS", "_catLabel": "Diodes / LEDs", "_catColor": "#ef4444", "_search": "d10 diode 1n4148 diode 1n4148 high conductance fast diode 1 "}, {"cells": ["D11", "Diode 1N4148", "Diode 1N4148", "High Conductance Fast Diode", "1", ""], "_catKey": "DIODES___LEDS", "_catLabel": "Diodes / LEDs", "_catColor": "#ef4444", "_search": "d11 diode 1n4148 diode 1n4148 high conductance fast diode 1 "}, {"cells": ["D12", "Diode 1N4148", "Diode 1N4148", "High Conductance Fast Diode", "1", ""], "_catKey": "DIODES___LEDS", "_catLabel": "Diodes / LEDs", "_catColor": "#ef4444", "_search": "d12 diode 1n4148 diode 1n4148 high conductance fast diode 1 "}, {"cells": ["D13", "Diode 1N4148", "Diode 1N4148", "High Conductance Fast Diode", "1", ""], "_catKey": "DIODES___LEDS", "_catLabel": "Diodes / LEDs", "_catColor": "#ef4444", "_search": "d13 diode 1n4148 diode 1n4148 high conductance fast diode 1 "}, {"cells": ["D14", "Diode 1N4148", "Diode 1N4148", "High Conductance Fast Diode", "1", ""], "_catKey": "DIODES___LEDS", "_catLabel": "Diodes / LEDs", "_catColor": "#ef4444", "_search": "d14 diode 1n4148 diode 1n4148 high conductance fast diode 1 "}, {"cells": ["D15", "Diode 1N4148", "Diode 1N4148", "High Conductance Fast Diode", "1", ""], "_catKey": "DIODES___LEDS", "_catLabel": "Diodes / LEDs", "_catColor": "#ef4444", "_search": "d15 diode 1n4148 diode 1n4148 high conductance fast diode 1 "}, {"cells": ["D16", "Diode 1N4148", "Diode 1N4148", "High Conductance Fast Diode", "1", ""], "_catKey": "DIODES___LEDS", "_catLabel": "Diodes / LEDs", "_catColor": "#ef4444", "_search": "d16 diode 1n4148 diode 1n4148 high conductance fast diode 1 "}, {"cells": ["D17", "Diode 1N4148", "Diode 1N4148", "High Conductance Fast Diode", "1", ""], "_catKey": "DIODES___LEDS", "_catLabel": "Diodes / LEDs", "_catColor": "#ef4444", "_search": "d17 diode 1n4148 diode 1n4148 high conductance fast diode 1 "}, {"cells": ["D18", "Diode 1N4148", "Diode 1N4148", "High Conductance Fast Diode", "1", ""], "_catKey": "DIODES___LEDS", "_catLabel": "Diodes / LEDs", "_catColor": "#ef4444", "_search": "d18 diode 1n4148 diode 1n4148 high conductance fast diode 1 "}, {"cells": ["D19", "Diode 1N4148", "Diode 1N4148", "High Conductance Fast Diode", "1", ""], "_catKey": "DIODES___LEDS", "_catLabel": "Diodes / LEDs", "_catColor": "#ef4444", "_search": "d19 diode 1n4148 diode 1n4148 high conductance fast diode 1 "}, {"cells": ["D20", "Diode 1N4148", "Diode 1N4148", "High Conductance Fast Diode", "1", ""], "_catKey": "DIODES___LEDS", "_catLabel": "Diodes / LEDs", "_catColor": "#ef4444", "_search": "d20 diode 1n4148 diode 1n4148 high conductance fast diode 1 "}, {"cells": ["D21", "Diode 1N4148", "Diode 1N4148", "High Conductance Fast Diode", "1", ""], "_catKey": "DIODES___LEDS", "_catLabel": "Diodes / LEDs", "_catColor": "#ef4444", "_search": "d21 diode 1n4148 diode 1n4148 high conductance fast diode 1 "}, {"cells": ["D22", "Diode 1N4148", "Diode 1N4148", "High Conductance Fast Diode", "1", ""], "_catKey": "DIODES___LEDS", "_catLabel": "Diodes / LEDs", "_catColor": "#ef4444", "_search": "d22 diode 1n4148 diode 1n4148 high conductance fast diode 1 "}, {"cells": ["D23", "Diode 1N4148", "Diode 1N4148", "High Conductance Fast Diode", "1", ""], "_catKey": "DIODES___LEDS", "_catLabel": "Diodes / LEDs", "_catColor": "#ef4444", "_search": "d23 diode 1n4148 diode 1n4148 high conductance fast diode 1 "}, {"cells": ["D24", "Diode 1N4148", "Diode 1N4148", "High Conductance Fast Diode", "1", ""], "_catKey": "DIODES___LEDS", "_catLabel": "Diodes / LEDs", "_catColor": "#ef4444", "_search": "d24 diode 1n4148 diode 1n4148 high conductance fast diode 1 "}, {"cells": ["D25", "Diode 1N4148", "Diode 1N4148", "High Conductance Fast Diode", "1", ""], "_catKey": "DIODES___LEDS", "_catLabel": "Diodes / LEDs", "_catColor": "#ef4444", "_search": "d25 diode 1n4148 diode 1n4148 high conductance fast diode 1 "}, {"cells": ["D26", "Diode 1N4148", "Diode 1N4148", "High Conductance Fast Diode", "1", ""], "_catKey": "DIODES___LEDS", "_catLabel": "Diodes / LEDs", "_catColor": "#ef4444", "_search": "d26 diode 1n4148 diode 1n4148 high conductance fast diode 1 "}, {"cells": ["D27", "Diode 1N4148", "Diode 1N4148", "High Conductance Fast Diode", "1", ""], "_catKey": "DIODES___LEDS", "_catLabel": "Diodes / LEDs", "_catColor": "#ef4444", "_search": "d27 diode 1n4148 diode 1n4148 high conductance fast diode 1 "}, {"cells": ["D28", "Diode 1N4148", "Diode 1N4148", "High Conductance Fast Diode", "1", ""], "_catKey": "DIODES___LEDS", "_catLabel": "Diodes / LEDs", "_catColor": "#ef4444", "_search": "d28 diode 1n4148 diode 1n4148 high conductance fast diode 1 "}, {"cells": ["D29", "Diode 1N4148", "Diode 1N4148", "High Conductance Fast Diode", "1", ""], "_catKey": "DIODES___LEDS", "_catLabel": "Diodes / LEDs", "_catColor": "#ef4444", "_search": "d29 diode 1n4148 diode 1n4148 high conductance fast diode 1 "}, {"cells": ["D30", "Diode 1N4148", "Diode 1N4148", "High Conductance Fast Diode", "1", ""], "_catKey": "DIODES___LEDS", "_catLabel": "Diodes / LEDs", "_catColor": "#ef4444", "_search": "d30 diode 1n4148 diode 1n4148 high conductance fast diode 1 "}, {"cells": ["D31", "Diode 1N4148", "Diode 1N4148", "High Conductance Fast Diode", "1", ""], "_catKey": "DIODES___LEDS", "_catLabel": "Diodes / LEDs", "_catColor": "#ef4444", "_search": "d31 diode 1n4148 diode 1n4148 high conductance fast diode 1 "}, {"cells": ["D32", "Diode 1N4148", "Diode 1N4148", "High Conductance Fast Diode", "1", ""], "_catKey": "DIODES___LEDS", "_catLabel": "Diodes / LEDs", "_catColor": "#ef4444", "_search": "d32 diode 1n4148 diode 1n4148 high conductance fast diode 1 "}, {"cells": ["D33", "Diode 1N4148", "Diode 1N4148", "High Conductance Fast Diode", "1", ""], "_catKey": "DIODES___LEDS", "_catLabel": "Diodes / LEDs", "_catColor": "#ef4444", "_search": "d33 diode 1n4148 diode 1n4148 high conductance fast diode 1 "}, {"cells": ["D34", "Diode 1N4148", "Diode 1N4148", "High Conductance Fast Diode", "1", ""], "_catKey": "DIODES___LEDS", "_catLabel": "Diodes / LEDs", "_catColor": "#ef4444", "_search": "d34 diode 1n4148 diode 1n4148 high conductance fast diode 1 "}, {"cells": ["D35", "Diode 1N4148", "Diode 1N4148", "High Conductance Fast Diode", "1", ""], "_catKey": "DIODES___LEDS", "_catLabel": "Diodes / LEDs", "_catColor": "#ef4444", "_search": "d35 diode 1n4148 diode 1n4148 high conductance fast diode 1 "}, {"cells": ["D36", "Diode 1N4148", "Diode 1N4148", "High Conductance Fast Diode", "1", ""], "_catKey": "DIODES___LEDS", "_catLabel": "Diodes / LEDs", "_catColor": "#ef4444", "_search": "d36 diode 1n4148 diode 1n4148 high conductance fast diode 1 "}, {"cells": ["D37", "Diode 1N4148", "Diode 1N4148", "High Conductance Fast Diode", "1", ""], "_catKey": "DIODES___LEDS", "_catLabel": "Diodes / LEDs", "_catColor": "#ef4444", "_search": "d37 diode 1n4148 diode 1n4148 high conductance fast diode 1 "}, {"cells": ["D38", "Diode 1N4148", "Diode 1N4148", "High Conductance Fast Diode", "1", ""], "_catKey": "DIODES___LEDS", "_catLabel": "Diodes / LEDs", "_catColor": "#ef4444", "_search": "d38 diode 1n4148 diode 1n4148 high conductance fast diode 1 "}, {"cells": ["D39", "Diode 1N4148", "Diode 1N4148", "High Conductance Fast Diode", "1", ""], "_catKey": "DIODES___LEDS", "_catLabel": "Diodes / LEDs", "_catColor": "#ef4444", "_search": "d39 diode 1n4148 diode 1n4148 high conductance fast diode 1 "}, {"cells": ["D40", "Diode 1N4148", "Diode 1N4148", "High Conductance Fast Diode", "1", ""], "_catKey": "DIODES___LEDS", "_catLabel": "Diodes / LEDs", "_catColor": "#ef4444", "_search": "d40 diode 1n4148 diode 1n4148 high conductance fast diode 1 "}, {"cells": ["D41", "Diode 1N4148", "Diode 1N4148", "High Conductance Fast Diode", "1", ""], "_catKey": "DIODES___LEDS", "_catLabel": "Diodes / LEDs", "_catColor": "#ef4444", "_search": "d41 diode 1n4148 diode 1n4148 high conductance fast diode 1 "}, {"cells": ["D42", "Diode 1N4148", "Diode 1N4148", "High Conductance Fast Diode", "1", ""], "_catKey": "DIODES___LEDS", "_catLabel": "Diodes / LEDs", "_catColor": "#ef4444", "_search": "d42 diode 1n4148 diode 1n4148 high conductance fast diode 1 "}, {"cells": ["D43", "Diode 1N4148", "Diode 1N4148", "High Conductance Fast Diode", "1", ""], "_catKey": "DIODES___LEDS", "_catLabel": "Diodes / LEDs", "_catColor": "#ef4444", "_search": "d43 diode 1n4148 diode 1n4148 high conductance fast diode 1 "}, {"cells": ["D44", "Diode 1N4148", "Diode 1N4148", "High Conductance Fast Diode", "1", ""], "_catKey": "DIODES___LEDS", "_catLabel": "Diodes / LEDs", "_catColor": "#ef4444", "_search": "d44 diode 1n4148 diode 1n4148 high conductance fast diode 1 "}, {"cells": ["D45", "Diode 1N4148", "Diode 1N4148", "High Conductance Fast Diode", "1", ""], "_catKey": "DIODES___LEDS", "_catLabel": "Diodes / LEDs", "_catColor": "#ef4444", "_search": "d45 diode 1n4148 diode 1n4148 high conductance fast diode 1 "}, {"cells": ["D46", "Diode 1N4148", "Diode 1N4148", "High Conductance Fast Diode", "1", ""], "_catKey": "DIODES___LEDS", "_catLabel": "Diodes / LEDs", "_catColor": "#ef4444", "_search": "d46 diode 1n4148 diode 1n4148 high conductance fast diode 1 "}, {"cells": ["D47", "Diode 1N4148", "Diode 1N4148", "High Conductance Fast Diode", "1", ""], "_catKey": "DIODES___LEDS", "_catLabel": "Diodes / LEDs", "_catColor": "#ef4444", "_search": "d47 diode 1n4148 diode 1n4148 high conductance fast diode 1 "}, {"cells": ["D48", "Diode 1N4148", "Diode 1N4148", "High Conductance Fast Diode", "1", ""], "_catKey": "DIODES___LEDS", "_catLabel": "Diodes / LEDs", "_catColor": "#ef4444", "_search": "d48 diode 1n4148 diode 1n4148 high conductance fast diode 1 "}, {"cells": ["D49", "Diode 1N4148", "Diode 1N4148", "High Conductance Fast Diode", "1", ""], "_catKey": "DIODES___LEDS", "_catLabel": "Diodes / LEDs", "_catColor": "#ef4444", "_search": "d49 diode 1n4148 diode 1n4148 high conductance fast diode 1 "}, {"cells": ["D50", "Diode 1N4148", "Diode 1N4148", "High Conductance Fast Diode", "1", ""], "_catKey": "DIODES___LEDS", "_catLabel": "Diodes / LEDs", "_catColor": "#ef4444", "_search": "d50 diode 1n4148 diode 1n4148 high conductance fast diode 1 "}, {"cells": ["D51", "Diode 1N4148", "Diode 1N4148", "High Conductance Fast Diode", "1", ""], "_catKey": "DIODES___LEDS", "_catLabel": "Diodes / LEDs", "_catColor": "#ef4444", "_search": "d51 diode 1n4148 diode 1n4148 high conductance fast diode 1 "}, {"cells": ["D52", "Diode 1N4148", "Diode 1N4148", "High Conductance Fast Diode", "1", ""], "_catKey": "DIODES___LEDS", "_catLabel": "Diodes / LEDs", "_catColor": "#ef4444", "_search": "d52 diode 1n4148 diode 1n4148 high conductance fast diode 1 "}, {"cells": ["D53", "Diode 1N4148", "Diode 1N4148", "High Conductance Fast Diode", "1", ""], "_catKey": "DIODES___LEDS", "_catLabel": "Diodes / LEDs", "_catColor": "#ef4444", "_search": "d53 diode 1n4148 diode 1n4148 high conductance fast diode 1 "}, {"cells": ["D54", "Diode 1N4148", "Diode 1N4148", "High Conductance Fast Diode", "1", ""], "_catKey": "DIODES___LEDS", "_catLabel": "Diodes / LEDs", "_catColor": "#ef4444", "_search": "d54 diode 1n4148 diode 1n4148 high conductance fast diode 1 "}, {"cells": ["D55", "Diode 1N4148", "Diode 1N4148", "High Conductance Fast Diode", "1", ""], "_catKey": "DIODES___LEDS", "_catLabel": "Diodes / LEDs", "_catColor": "#ef4444", "_search": "d55 diode 1n4148 diode 1n4148 high conductance fast diode 1 "}, {"cells": ["D56", "Diode 1N4148", "Diode 1N4148", "High Conductance Fast Diode", "1", ""], "_catKey": "DIODES___LEDS", "_catLabel": "Diodes / LEDs", "_catColor": "#ef4444", "_search": "d56 diode 1n4148 diode 1n4148 high conductance fast diode 1 "}, {"cells": ["D57", "Diode 1N4148", "Diode 1N4148", "High Conductance Fast Diode", "1", ""], "_catKey": "DIODES___LEDS", "_catLabel": "Diodes / LEDs", "_catColor": "#ef4444", "_search": "d57 diode 1n4148 diode 1n4148 high conductance fast diode 1 "}, {"cells": ["D58", "Diode 1N4148", "Diode 1N4148", "High Conductance Fast Diode", "1", ""], "_catKey": "DIODES___LEDS", "_catLabel": "Diodes / LEDs", "_catColor": "#ef4444", "_search": "d58 diode 1n4148 diode 1n4148 high conductance fast diode 1 "}, {"cells": ["D59", "Diode 1N4148", "Diode 1N4148", "High Conductance Fast Diode", "1", ""], "_catKey": "DIODES___LEDS", "_catLabel": "Diodes / LEDs", "_catColor": "#ef4444", "_search": "d59 diode 1n4148 diode 1n4148 high conductance fast diode 1 "}, {"cells": ["D60", "Diode 1N4148", "Diode 1N4148", "High Conductance Fast Diode", "1", ""], "_catKey": "DIODES___LEDS", "_catLabel": "Diodes / LEDs", "_catColor": "#ef4444", "_search": "d60 diode 1n4148 diode 1n4148 high conductance fast diode 1 "}, {"cells": ["D61", "Diode 1N4148", "Diode 1N4148", "High Conductance Fast Diode", "1", ""], "_catKey": "DIODES___LEDS", "_catLabel": "Diodes / LEDs", "_catColor": "#ef4444", "_search": "d61 diode 1n4148 diode 1n4148 high conductance fast diode 1 "}, {"cells": ["D62", "Diode 1N4148", "Diode 1N4148", "High Conductance Fast Diode", "1", ""], "_catKey": "DIODES___LEDS", "_catLabel": "Diodes / LEDs", "_catColor": "#ef4444", "_search": "d62 diode 1n4148 diode 1n4148 high conductance fast diode 1 "}, {"cells": ["D63", "Diode 1N4148", "Diode 1N4148", "High Conductance Fast Diode", "1", ""], "_catKey": "DIODES___LEDS", "_catLabel": "Diodes / LEDs", "_catColor": "#ef4444", "_search": "d63 diode 1n4148 diode 1n4148 high conductance fast diode 1 "}, {"cells": ["D64", "Diode 1N4148", "Diode 1N4148", "High Conductance Fast Diode", "1", ""], "_catKey": "DIODES___LEDS", "_catLabel": "Diodes / LEDs", "_catColor": "#ef4444", "_search": "d64 diode 1n4148 diode 1n4148 high conductance fast diode 1 "}, {"cells": ["D65", "Diode 1N4148", "Diode 1N4148", "High Conductance Fast Diode", "1", ""], "_catKey": "DIODES___LEDS", "_catLabel": "Diodes / LEDs", "_catColor": "#ef4444", "_search": "d65 diode 1n4148 diode 1n4148 high conductance fast diode 1 "}, {"cells": ["D66", "Diode 1N4148", "Diode 1N4148", "High Conductance Fast Diode", "1", ""], "_catKey": "DIODES___LEDS", "_catLabel": "Diodes / LEDs", "_catColor": "#ef4444", "_search": "d66 diode 1n4148 diode 1n4148 high conductance fast diode 1 "}, {"cells": ["D67", "Diode 1N4148", "Diode 1N4148", "High Conductance Fast Diode", "1", ""], "_catKey": "DIODES___LEDS", "_catLabel": "Diodes / LEDs", "_catColor": "#ef4444", "_search": "d67 diode 1n4148 diode 1n4148 high conductance fast diode 1 "}, {"cells": ["D68", "Diode 1N4148", "Diode 1N4148", "High Conductance Fast Diode", "1", ""], "_catKey": "DIODES___LEDS", "_catLabel": "Diodes / LEDs", "_catColor": "#ef4444", "_search": "d68 diode 1n4148 diode 1n4148 high conductance fast diode 1 "}, {"cells": ["D69", "Diode 1N4148", "Diode 1N4148", "High Conductance Fast Diode", "1", ""], "_catKey": "DIODES___LEDS", "_catLabel": "Diodes / LEDs", "_catColor": "#ef4444", "_search": "d69 diode 1n4148 diode 1n4148 high conductance fast diode 1 "}, {"cells": ["D70", "Diode 1N4148", "Diode 1N4148", "High Conductance Fast Diode", "1", ""], "_catKey": "DIODES___LEDS", "_catLabel": "Diodes / LEDs", "_catColor": "#ef4444", "_search": "d70 diode 1n4148 diode 1n4148 high conductance fast diode 1 "}, {"cells": ["D71", "Diode 1N4148", "Diode 1N4148", "High Conductance Fast Diode", "1", ""], "_catKey": "DIODES___LEDS", "_catLabel": "Diodes / LEDs", "_catColor": "#ef4444", "_search": "d71 diode 1n4148 diode 1n4148 high conductance fast diode 1 "}, {"cells": ["D72", "Diode 1N4148", "Diode 1N4148", "High Conductance Fast Diode", "1", ""], "_catKey": "DIODES___LEDS", "_catLabel": "Diodes / LEDs", "_catColor": "#ef4444", "_search": "d72 diode 1n4148 diode 1n4148 high conductance fast diode 1 "}, {"cells": ["D73", "Diode 1N4148", "Diode 1N4148", "High Conductance Fast Diode", "1", ""], "_catKey": "DIODES___LEDS", "_catLabel": "Diodes / LEDs", "_catColor": "#ef4444", "_search": "d73 diode 1n4148 diode 1n4148 high conductance fast diode 1 "}, {"cells": ["D74", "Diode 1N4148", "Diode 1N4148", "High Conductance Fast Diode", "1", ""], "_catKey": "DIODES___LEDS", "_catLabel": "Diodes / LEDs", "_catColor": "#ef4444", "_search": "d74 diode 1n4148 diode 1n4148 high conductance fast diode 1 "}, {"cells": ["D75", "Diode 1N4148", "Diode 1N4148", "High Conductance Fast Diode", "1", ""], "_catKey": "DIODES___LEDS", "_catLabel": "Diodes / LEDs", "_catColor": "#ef4444", "_search": "d75 diode 1n4148 diode 1n4148 high conductance fast diode 1 "}, {"cells": ["D76", "Diode 1N4148", "Diode 1N4148", "High Conductance Fast Diode", "1", ""], "_catKey": "DIODES___LEDS", "_catLabel": "Diodes / LEDs", "_catColor": "#ef4444", "_search": "d76 diode 1n4148 diode 1n4148 high conductance fast diode 1 "}, {"cells": ["D77", "Diode 1N4148", "Diode 1N4148", "High Conductance Fast Diode", "1", ""], "_catKey": "DIODES___LEDS", "_catLabel": "Diodes / LEDs", "_catColor": "#ef4444", "_search": "d77 diode 1n4148 diode 1n4148 high conductance fast diode 1 "}, {"cells": ["D78", "Diode 1N4148", "Diode 1N4148", "High Conductance Fast Diode", "1", ""], "_catKey": "DIODES___LEDS", "_catLabel": "Diodes / LEDs", "_catColor": "#ef4444", "_search": "d78 diode 1n4148 diode 1n4148 high conductance fast diode 1 "}, {"cells": ["D79", "Diode 1N4148", "Diode 1N4148", "High Conductance Fast Diode", "1", ""], "_catKey": "DIODES___LEDS", "_catLabel": "Diodes / LEDs", "_catColor": "#ef4444", "_search": "d79 diode 1n4148 diode 1n4148 high conductance fast diode 1 "}, {"cells": ["D80", "Diode 1N4148", "Diode 1N4148", "High Conductance Fast Diode", "1", ""], "_catKey": "DIODES___LEDS", "_catLabel": "Diodes / LEDs", "_catColor": "#ef4444", "_search": "d80 diode 1n4148 diode 1n4148 high conductance fast diode 1 "}, {"cells": ["D81", "Diode 1N4148", "Diode 1N4148", "High Conductance Fast Diode", "1", ""], "_catKey": "DIODES___LEDS", "_catLabel": "Diodes / LEDs", "_catColor": "#ef4444", "_search": "d81 diode 1n4148 diode 1n4148 high conductance fast diode 1 "}, {"cells": ["D82", "Diode 1N4148", "Diode 1N4148", "High Conductance Fast Diode", "1", ""], "_catKey": "DIODES___LEDS", "_catLabel": "Diodes / LEDs", "_catColor": "#ef4444", "_search": "d82 diode 1n4148 diode 1n4148 high conductance fast diode 1 "}, {"cells": ["D83", "Diode 1N4148", "Diode 1N4148", "High Conductance Fast Diode", "1", ""], "_catKey": "DIODES___LEDS", "_catLabel": "Diodes / LEDs", "_catColor": "#ef4444", "_search": "d83 diode 1n4148 diode 1n4148 high conductance fast diode 1 "}, {"cells": ["D84", "Diode 1N4148", "Diode 1N4148", "High Conductance Fast Diode", "1", ""], "_catKey": "DIODES___LEDS", "_catLabel": "Diodes / LEDs", "_catColor": "#ef4444", "_search": "d84 diode 1n4148 diode 1n4148 high conductance fast diode 1 "}, {"cells": ["D85", "Diode 1N4148", "Diode 1N4148", "High Conductance Fast Diode", "1", ""], "_catKey": "DIODES___LEDS", "_catLabel": "Diodes / LEDs", "_catColor": "#ef4444", "_search": "d85 diode 1n4148 diode 1n4148 high conductance fast diode 1 "}, {"cells": ["D86", "Diode 1N4148", "Diode 1N4148", "High Conductance Fast Diode", "1", ""], "_catKey": "DIODES___LEDS", "_catLabel": "Diodes / LEDs", "_catColor": "#ef4444", "_search": "d86 diode 1n4148 diode 1n4148 high conductance fast diode 1 "}, {"cells": ["D87", "Diode 1N4148", "Diode 1N4148", "High Conductance Fast Diode", "1", ""], "_catKey": "DIODES___LEDS", "_catLabel": "Diodes / LEDs", "_catColor": "#ef4444", "_search": "d87 diode 1n4148 diode 1n4148 high conductance fast diode 1 "}, {"cells": ["D88", "Diode 1N4148", "Diode 1N4148", "High Conductance Fast Diode", "1", ""], "_catKey": "DIODES___LEDS", "_catLabel": "Diodes / LEDs", "_catColor": "#ef4444", "_search": "d88 diode 1n4148 diode 1n4148 high conductance fast diode 1 "}, {"cells": ["D89", "Diode 1N4148", "Diode 1N4148", "High Conductance Fast Diode", "1", ""], "_catKey": "DIODES___LEDS", "_catLabel": "Diodes / LEDs", "_catColor": "#ef4444", "_search": "d89 diode 1n4148 diode 1n4148 high conductance fast diode 1 "}, {"cells": ["D90", "Diode 1N4148", "Diode 1N4148", "High Conductance Fast Diode", "1", ""], "_catKey": "DIODES___LEDS", "_catLabel": "Diodes / LEDs", "_catColor": "#ef4444", "_search": "d90 diode 1n4148 diode 1n4148 high conductance fast diode 1 "}, {"cells": ["D91", "Diode 1N4148", "Diode 1N4148", "High Conductance Fast Diode", "1", ""], "_catKey": "DIODES___LEDS", "_catLabel": "Diodes / LEDs", "_catColor": "#ef4444", "_search": "d91 diode 1n4148 diode 1n4148 high conductance fast diode 1 "}, {"cells": ["D92", "Diode 1N4148", "Diode 1N4148", "High Conductance Fast Diode", "1", ""], "_catKey": "DIODES___LEDS", "_catLabel": "Diodes / LEDs", "_catColor": "#ef4444", "_search": "d92 diode 1n4148 diode 1n4148 high conductance fast diode 1 "}, {"cells": ["D93", "Diode 1N4148", "Diode 1N4148", "High Conductance Fast Diode", "1", ""], "_catKey": "DIODES___LEDS", "_catLabel": "Diodes / LEDs", "_catColor": "#ef4444", "_search": "d93 diode 1n4148 diode 1n4148 high conductance fast diode 1 "}, {"cells": ["D94", "Diode 1N4148", "Diode 1N4148", "High Conductance Fast Diode", "1", ""], "_catKey": "DIODES___LEDS", "_catLabel": "Diodes / LEDs", "_catColor": "#ef4444", "_search": "d94 diode 1n4148 diode 1n4148 high conductance fast diode 1 "}, {"cells": ["D95", "Diode 1N4148", "Diode 1N4148", "High Conductance Fast Diode", "1", ""], "_catKey": "DIODES___LEDS", "_catLabel": "Diodes / LEDs", "_catColor": "#ef4444", "_search": "d95 diode 1n4148 diode 1n4148 high conductance fast diode 1 "}, {"cells": ["D96", "Diode 1N4148", "Diode 1N4148", "High Conductance Fast Diode", "1", ""], "_catKey": "DIODES___LEDS", "_catLabel": "Diodes / LEDs", "_catColor": "#ef4444", "_search": "d96 diode 1n4148 diode 1n4148 high conductance fast diode 1 "}, {"cells": ["D97", "Diode 1N4148", "Diode 1N4148", "High Conductance Fast Diode", "1", ""], "_catKey": "DIODES___LEDS", "_catLabel": "Diodes / LEDs", "_catColor": "#ef4444", "_search": "d97 diode 1n4148 diode 1n4148 high conductance fast diode 1 "}, {"cells": ["D98", "Diode 1N4148", "Diode 1N4148", "High Conductance Fast Diode", "1", ""], "_catKey": "DIODES___LEDS", "_catLabel": "Diodes / LEDs", "_catColor": "#ef4444", "_search": "d98 diode 1n4148 diode 1n4148 high conductance fast diode 1 "}, {"cells": ["D99", "Diode 1N4148", "Diode 1N4148", "High Conductance Fast Diode", "1", ""], "_catKey": "DIODES___LEDS", "_catLabel": "Diodes / LEDs", "_catColor": "#ef4444", "_search": "d99 diode 1n4148 diode 1n4148 high conductance fast diode 1 "}, {"cells": ["D100", "Diode 1N4148", "Diode 1N4148", "High Conductance Fast Diode", "1", ""], "_catKey": "DIODES___LEDS", "_catLabel": "Diodes / LEDs", "_catColor": "#ef4444", "_search": "d100 diode 1n4148 diode 1n4148 high conductance fast diode 1 "}, {"cells": ["D101", "Diode 1N4148", "Diode 1N4148", "High Conductance Fast Diode", "1", ""], "_catKey": "DIODES___LEDS", "_catLabel": "Diodes / LEDs", "_catColor": "#ef4444", "_search": "d101 diode 1n4148 diode 1n4148 high conductance fast diode 1 "}, {"cells": ["D102", "Diode 1N4148", "Diode 1N4148", "High Conductance Fast Diode", "1", ""], "_catKey": "DIODES___LEDS", "_catLabel": "Diodes / LEDs", "_catColor": "#ef4444", "_search": "d102 diode 1n4148 diode 1n4148 high conductance fast diode 1 "}, {"cells": ["D103", "Diode 1N4148", "Diode 1N4148", "High Conductance Fast Diode", "1", ""], "_catKey": "DIODES___LEDS", "_catLabel": "Diodes / LEDs", "_catColor": "#ef4444", "_search": "d103 diode 1n4148 diode 1n4148 high conductance fast diode 1 "}, {"cells": ["D104", "Diode 1N4148", "Diode 1N4148", "High Conductance Fast Diode", "1", ""], "_catKey": "DIODES___LEDS", "_catLabel": "Diodes / LEDs", "_catColor": "#ef4444", "_search": "d104 diode 1n4148 diode 1n4148 high conductance fast diode 1 "}, {"cells": ["D105", "Diode 1N4148", "Diode 1N4148", "High Conductance Fast Diode", "1", ""], "_catKey": "DIODES___LEDS", "_catLabel": "Diodes / LEDs", "_catColor": "#ef4444", "_search": "d105 diode 1n4148 diode 1n4148 high conductance fast diode 1 "}, {"cells": ["D106", "Diode 1N4148", "Diode 1N4148", "High Conductance Fast Diode", "1", ""], "_catKey": "DIODES___LEDS", "_catLabel": "Diodes / LEDs", "_catColor": "#ef4444", "_search": "d106 diode 1n4148 diode 1n4148 high conductance fast diode 1 "}, {"cells": ["D107", "Diode 1N4148", "Diode 1N4148", "High Conductance Fast Diode", "1", ""], "_catKey": "DIODES___LEDS", "_catLabel": "Diodes / LEDs", "_catColor": "#ef4444", "_search": "d107 diode 1n4148 diode 1n4148 high conductance fast diode 1 "}, {"cells": ["D108", "Diode 1N4148", "Diode 1N4148", "High Conductance Fast Diode", "1", ""], "_catKey": "DIODES___LEDS", "_catLabel": "Diodes / LEDs", "_catColor": "#ef4444", "_search": "d108 diode 1n4148 diode 1n4148 high conductance fast diode 1 "}, {"cells": ["D109", "Diode 1N4148", "Diode 1N4148", "High Conductance Fast Diode", "1", ""], "_catKey": "DIODES___LEDS", "_catLabel": "Diodes / LEDs", "_catColor": "#ef4444", "_search": "d109 diode 1n4148 diode 1n4148 high conductance fast diode 1 "}, {"cells": ["D110", "Diode 1N4148", "Diode 1N4148", "High Conductance Fast Diode", "1", ""], "_catKey": "DIODES___LEDS", "_catLabel": "Diodes / LEDs", "_catColor": "#ef4444", "_search": "d110 diode 1n4148 diode 1n4148 high conductance fast diode 1 "}, {"cells": ["D111", "Diode 1N4148", "Diode 1N4148", "High Conductance Fast Diode", "1", ""], "_catKey": "DIODES___LEDS", "_catLabel": "Diodes / LEDs", "_catColor": "#ef4444", "_search": "d111 diode 1n4148 diode 1n4148 high conductance fast diode 1 "}, {"cells": ["D112", "Diode 1N4148", "Diode 1N4148", "High Conductance Fast Diode", "1", ""], "_catKey": "DIODES___LEDS", "_catLabel": "Diodes / LEDs", "_catColor": "#ef4444", "_search": "d112 diode 1n4148 diode 1n4148 high conductance fast diode 1 "}, {"cells": ["D113", "Diode 1N4148", "Diode 1N4148", "High Conductance Fast Diode", "1", ""], "_catKey": "DIODES___LEDS", "_catLabel": "Diodes / LEDs", "_catColor": "#ef4444", "_search": "d113 diode 1n4148 diode 1n4148 high conductance fast diode 1 "}, {"cells": ["D114", "Diode 1N4148", "Diode 1N4148", "High Conductance Fast Diode", "1", ""], "_catKey": "DIODES___LEDS", "_catLabel": "Diodes / LEDs", "_catColor": "#ef4444", "_search": "d114 diode 1n4148 diode 1n4148 high conductance fast diode 1 "}, {"cells": ["D115", "Diode 1N4148", "Diode 1N4148", "High Conductance Fast Diode", "1", ""], "_catKey": "DIODES___LEDS", "_catLabel": "Diodes / LEDs", "_catColor": "#ef4444", "_search": "d115 diode 1n4148 diode 1n4148 high conductance fast diode 1 "}, {"cells": ["D116", "Diode 1N4148", "Diode 1N4148", "High Conductance Fast Diode", "1", ""], "_catKey": "DIODES___LEDS", "_catLabel": "Diodes / LEDs", "_catColor": "#ef4444", "_search": "d116 diode 1n4148 diode 1n4148 high conductance fast diode 1 "}, {"cells": ["D117", "Diode 1N4148", "Diode 1N4148", "High Conductance Fast Diode", "1", ""], "_catKey": "DIODES___LEDS", "_catLabel": "Diodes / LEDs", "_catColor": "#ef4444", "_search": "d117 diode 1n4148 diode 1n4148 high conductance fast diode 1 "}, {"cells": ["D118", "Diode 1N4148", "Diode 1N4148", "High Conductance Fast Diode", "1", ""], "_catKey": "DIODES___LEDS", "_catLabel": "Diodes / LEDs", "_catColor": "#ef4444", "_search": "d118 diode 1n4148 diode 1n4148 high conductance fast diode 1 "}, {"cells": ["D119", "Diode 1N4148", "Diode 1N4148", "High Conductance Fast Diode", "1", ""], "_catKey": "DIODES___LEDS", "_catLabel": "Diodes / LEDs", "_catColor": "#ef4444", "_search": "d119 diode 1n4148 diode 1n4148 high conductance fast diode 1 "}, {"cells": ["D120", "Diode 1N4148", "Diode 1N4148", "High Conductance Fast Diode", "1", ""], "_catKey": "DIODES___LEDS", "_catLabel": "Diodes / LEDs", "_catColor": "#ef4444", "_search": "d120 diode 1n4148 diode 1n4148 high conductance fast diode 1 "}, {"cells": ["D121", "Diode 1N4148", "Diode 1N4148", "High Conductance Fast Diode", "1", ""], "_catKey": "DIODES___LEDS", "_catLabel": "Diodes / LEDs", "_catColor": "#ef4444", "_search": "d121 diode 1n4148 diode 1n4148 high conductance fast diode 1 "}, {"cells": ["D122", "Diode 1N4148", "Diode 1N4148", "High Conductance Fast Diode", "1", ""], "_catKey": "DIODES___LEDS", "_catLabel": "Diodes / LEDs", "_catColor": "#ef4444", "_search": "d122 diode 1n4148 diode 1n4148 high conductance fast diode 1 "}, {"cells": ["D123", "Diode 1N4148", "Diode 1N4148", "High Conductance Fast Diode", "1", ""], "_catKey": "DIODES___LEDS", "_catLabel": "Diodes / LEDs", "_catColor": "#ef4444", "_search": "d123 diode 1n4148 diode 1n4148 high conductance fast diode 1 "}, {"cells": ["D124", "Diode 1N4148", "Diode 1N4148", "High Conductance Fast Diode", "1", ""], "_catKey": "DIODES___LEDS", "_catLabel": "Diodes / LEDs", "_catColor": "#ef4444", "_search": "d124 diode 1n4148 diode 1n4148 high conductance fast diode 1 "}, {"cells": ["D125", "Diode 1N4148", "Diode 1N4148", "High Conductance Fast Diode", "1", ""], "_catKey": "DIODES___LEDS", "_catLabel": "Diodes / LEDs", "_catColor": "#ef4444", "_search": "d125 diode 1n4148 diode 1n4148 high conductance fast diode 1 "}, {"cells": ["D126", "Diode 1N4148", "Diode 1N4148", "High Conductance Fast Diode", "1", ""], "_catKey": "DIODES___LEDS", "_catLabel": "Diodes / LEDs", "_catColor": "#ef4444", "_search": "d126 diode 1n4148 diode 1n4148 high conductance fast diode 1 "}, {"cells": ["D127", "Diode 1N4148", "Diode 1N4148", "High Conductance Fast Diode", "1", ""], "_catKey": "DIODES___LEDS", "_catLabel": "Diodes / LEDs", "_catColor": "#ef4444", "_search": "d127 diode 1n4148 diode 1n4148 high conductance fast diode 1 "}, {"cells": ["D128", "Diode 1N4148", "Diode 1N4148", "High Conductance Fast Diode", "1", ""], "_catKey": "DIODES___LEDS", "_catLabel": "Diodes / LEDs", "_catColor": "#ef4444", "_search": "d128 diode 1n4148 diode 1n4148 high conductance fast diode 1 "}, {"cells": ["D129", "LED0", "LED0", "Typical INFRARED GaAs LED", "1", ""], "_catKey": "DIODES___LEDS", "_catLabel": "Diodes / LEDs", "_catColor": "#ef4444", "_search": "d129 led0 led0 typical infrared gaas led 1 "}, {"cells": ["D130", "LED0", "LED0", "Typical INFRARED GaAs LED", "1", ""], "_catKey": "DIODES___LEDS", "_catLabel": "Diodes / LEDs", "_catColor": "#ef4444", "_search": "d130 led0 led0 typical infrared gaas led 1 "}, {"cells": ["D131", "LED0", "LED0", "Typical INFRARED GaAs LED", "1", ""], "_catKey": "DIODES___LEDS", "_catLabel": "Diodes / LEDs", "_catColor": "#ef4444", "_search": "d131 led0 led0 typical infrared gaas led 1 "}, {"cells": ["D132", "LED0", "LED0", "Typical INFRARED GaAs LED", "1", ""], "_catKey": "DIODES___LEDS", "_catLabel": "Diodes / LEDs", "_catColor": "#ef4444", "_search": "d132 led0 led0 typical infrared gaas led 1 "}, {"cells": ["J1", "USB_Micro_5S_B", "USB_Micro_5S_B", "", "1", ""], "_catKey": "CONNECTORS", "_catLabel": "Connectors", "_catColor": "#8b5cf6", "_search": "j1 usb_micro_5s_b usb_micro_5s_b  1 "}, {"cells": ["P0", "Header 2", "Header 2", "Header, 2-Pin", "1", ""], "_catKey": "CONNECTORS", "_catLabel": "Connectors", "_catColor": "#8b5cf6", "_search": "p0 header 2 header 2 header, 2-pin 1 "}, {"cells": ["R1", "Res2", "Res2", "Resistor", "1", "1K"], "_catKey": "RESISTORS", "_catLabel": "Resistors", "_catColor": "#f59e0b", "_search": "r1 res2 res2 resistor 1 1k"}, {"cells": ["R2", "Res2", "Res2", "Resistor", "1", "100K"], "_catKey": "RESISTORS", "_catLabel": "Resistors", "_catColor": "#f59e0b", "_search": "r2 res2 res2 resistor 1 100k"}, {"cells": ["R3", "Res2", "Res2", "Resistor", "1", "10K"], "_catKey": "RESISTORS", "_catLabel": "Resistors", "_catColor": "#f59e0b", "_search": "r3 res2 res2 resistor 1 10k"}, {"cells": ["R4", "Res2", "Res2", "Resistor", "1", "1K"], "_catKey": "RESISTORS", "_catLabel": "Resistors", "_catColor": "#f59e0b", "_search": "r4 res2 res2 resistor 1 1k"}, {"cells": ["R5", "Res2", "Res2", "Resistor", "1", "3.3K"], "_catKey": "RESISTORS", "_catLabel": "Resistors", "_catColor": "#f59e0b", "_search": "r5 res2 res2 resistor 1 3.3k"}, {"cells": ["R6", "Res2", "Res2", "Resistor", "1", "33K"], "_catKey": "RESISTORS", "_catLabel": "Resistors", "_catColor": "#f59e0b", "_search": "r6 res2 res2 resistor 1 33k"}, {"cells": ["R7", "Res2", "Res2", "Resistor", "1", "100K"], "_catKey": "RESISTORS", "_catLabel": "Resistors", "_catColor": "#f59e0b", "_search": "r7 res2 res2 resistor 1 100k"}, {"cells": ["R8", "Res2", "Res2", "Resistor", "1", "100K"], "_catKey": "RESISTORS", "_catLabel": "Resistors", "_catColor": "#f59e0b", "_search": "r8 res2 res2 resistor 1 100k"}, {"cells": ["R9", "Res2", "Res2", "Resistor", "1", "1K"], "_catKey": "RESISTORS", "_catLabel": "Resistors", "_catColor": "#f59e0b", "_search": "r9 res2 res2 resistor 1 1k"}, {"cells": ["R10", "Res2", "Res2", "Resistor", "1", "100"], "_catKey": "RESISTORS", "_catLabel": "Resistors", "_catColor": "#f59e0b", "_search": "r10 res2 res2 resistor 1 100"}, {"cells": ["R11", "Res2", "Res2", "Resistor", "1", "100"], "_catKey": "RESISTORS", "_catLabel": "Resistors", "_catColor": "#f59e0b", "_search": "r11 res2 res2 resistor 1 100"}, {"cells": ["R12", "Res2", "Res2", "Resistor", "1", "1K"], "_catKey": "RESISTORS", "_catLabel": "Resistors", "_catColor": "#f59e0b", "_search": "r12 res2 res2 resistor 1 1k"}, {"cells": ["R13", "Res2", "Res2", "Resistor", "1", "1K"], "_catKey": "RESISTORS", "_catLabel": "Resistors", "_catColor": "#f59e0b", "_search": "r13 res2 res2 resistor 1 1k"}, {"cells": ["R14", "Res2", "Res2", "Resistor", "1", "1K"], "_catKey": "RESISTORS", "_catLabel": "Resistors", "_catColor": "#f59e0b", "_search": "r14 res2 res2 resistor 1 1k"}, {"cells": ["R15", "Res2", "Res2", "Resistor", "1", "1K"], "_catKey": "RESISTORS", "_catLabel": "Resistors", "_catColor": "#f59e0b", "_search": "r15 res2 res2 resistor 1 1k"}, {"cells": ["R16", "Res2", "Res2", "Resistor", "1", "1K"], "_catKey": "RESISTORS", "_catLabel": "Resistors", "_catColor": "#f59e0b", "_search": "r16 res2 res2 resistor 1 1k"}, {"cells": ["R17", "Res2", "Res2", "Resistor", "1", "1K"], "_catKey": "RESISTORS", "_catLabel": "Resistors", "_catColor": "#f59e0b", "_search": "r17 res2 res2 resistor 1 1k"}, {"cells": ["R18", "Res2", "Res2", "Resistor", "1", "1K"], "_catKey": "RESISTORS", "_catLabel": "Resistors", "_catColor": "#f59e0b", "_search": "r18 res2 res2 resistor 1 1k"}, {"cells": ["R19", "Res2", "Res2", "Resistor", "1", "1K"], "_catKey": "RESISTORS", "_catLabel": "Resistors", "_catColor": "#f59e0b", "_search": "r19 res2 res2 resistor 1 1k"}, {"cells": ["R20", "Res2", "Res2", "Resistor", "1", "10K"], "_catKey": "RESISTORS", "_catLabel": "Resistors", "_catColor": "#f59e0b", "_search": "r20 res2 res2 resistor 1 10k"}, {"cells": ["R21", "Res2", "Res2", "Resistor", "1", "10K"], "_catKey": "RESISTORS", "_catLabel": "Resistors", "_catColor": "#f59e0b", "_search": "r21 res2 res2 resistor 1 10k"}, {"cells": ["R22", "Res2", "Res2", "Resistor", "1", "10K"], "_catKey": "RESISTORS", "_catLabel": "Resistors", "_catColor": "#f59e0b", "_search": "r22 res2 res2 resistor 1 10k"}, {"cells": ["R23", "Res2", "Res2", "Resistor", "1", "10K"], "_catKey": "RESISTORS", "_catLabel": "Resistors", "_catColor": "#f59e0b", "_search": "r23 res2 res2 resistor 1 10k"}, {"cells": ["R24", "Res2", "Res2", "Resistor", "1", "10K"], "_catKey": "RESISTORS", "_catLabel": "Resistors", "_catColor": "#f59e0b", "_search": "r24 res2 res2 resistor 1 10k"}, {"cells": ["R25", "Res2", "Res2", "Resistor", "1", "10K"], "_catKey": "RESISTORS", "_catLabel": "Resistors", "_catColor": "#f59e0b", "_search": "r25 res2 res2 resistor 1 10k"}, {"cells": ["R26", "Res2", "Res2", "Resistor", "1", "10K"], "_catKey": "RESISTORS", "_catLabel": "Resistors", "_catColor": "#f59e0b", "_search": "r26 res2 res2 resistor 1 10k"}, {"cells": ["R27", "Res2", "Res2", "Resistor", "1", "10K"], "_catKey": "RESISTORS", "_catLabel": "Resistors", "_catColor": "#f59e0b", "_search": "r27 res2 res2 resistor 1 10k"}, {"cells": ["S1", "A0", "SW DIP-8", "DIP Switch, 8 Position, SPST", "1", ""], "_catKey": "SWITCHES", "_catLabel": "Switches", "_catColor": "#10b981", "_search": "s1 a0 sw dip-8 dip switch, 8 position, spst 1 "}, {"cells": ["S2", "A1", "SW DIP-8", "DIP Switch, 8 Position, SPST", "1", ""], "_catKey": "SWITCHES", "_catLabel": "Switches", "_catColor": "#10b981", "_search": "s2 a1 sw dip-8 dip switch, 8 position, spst 1 "}, {"cells": ["S3", "A2", "SW DIP-8", "DIP Switch, 8 Position, SPST", "1", ""], "_catKey": "SWITCHES", "_catLabel": "Switches", "_catColor": "#10b981", "_search": "s3 a2 sw dip-8 dip switch, 8 position, spst 1 "}, {"cells": ["S4", "A3", "SW DIP-8", "DIP Switch, 8 Position, SPST", "1", ""], "_catKey": "SWITCHES", "_catLabel": "Switches", "_catColor": "#10b981", "_search": "s4 a3 sw dip-8 dip switch, 8 position, spst 1 "}, {"cells": ["S5", "A4", "SW DIP-8", "DIP Switch, 8 Position, SPST", "1", ""], "_catKey": "SWITCHES", "_catLabel": "Switches", "_catColor": "#10b981", "_search": "s5 a4 sw dip-8 dip switch, 8 position, spst 1 "}, {"cells": ["S6", "A5", "SW DIP-8", "DIP Switch, 8 Position, SPST", "1", ""], "_catKey": "SWITCHES", "_catLabel": "Switches", "_catColor": "#10b981", "_search": "s6 a5 sw dip-8 dip switch, 8 position, spst 1 "}, {"cells": ["S7", "A6", "SW DIP-8", "DIP Switch, 8 Position, SPST", "1", ""], "_catKey": "SWITCHES", "_catLabel": "Switches", "_catColor": "#10b981", "_search": "s7 a6 sw dip-8 dip switch, 8 position, spst 1 "}, {"cells": ["S8", "A7", "SW DIP-8", "DIP Switch, 8 Position, SPST", "1", ""], "_catKey": "SWITCHES", "_catLabel": "Switches", "_catColor": "#10b981", "_search": "s8 a7 sw dip-8 dip switch, 8 position, spst 1 "}, {"cells": ["S9", "A8", "SW DIP-8", "DIP Switch, 8 Position, SPST", "1", ""], "_catKey": "SWITCHES", "_catLabel": "Switches", "_catColor": "#10b981", "_search": "s9 a8 sw dip-8 dip switch, 8 position, spst 1 "}, {"cells": ["S10", "A9", "SW DIP-8", "DIP Switch, 8 Position, SPST", "1", ""], "_catKey": "SWITCHES", "_catLabel": "Switches", "_catColor": "#10b981", "_search": "s10 a9 sw dip-8 dip switch, 8 position, spst 1 "}, {"cells": ["S11", "A10", "SW DIP-8", "DIP Switch, 8 Position, SPST", "1", ""], "_catKey": "SWITCHES", "_catLabel": "Switches", "_catColor": "#10b981", "_search": "s11 a10 sw dip-8 dip switch, 8 position, spst 1 "}, {"cells": ["S12", "A11", "SW DIP-8", "DIP Switch, 8 Position, SPST", "1", ""], "_catKey": "SWITCHES", "_catLabel": "Switches", "_catColor": "#10b981", "_search": "s12 a11 sw dip-8 dip switch, 8 position, spst 1 "}, {"cells": ["S13", "A12", "SW DIP-8", "DIP Switch, 8 Position, SPST", "1", ""], "_catKey": "SWITCHES", "_catLabel": "Switches", "_catColor": "#10b981", "_search": "s13 a12 sw dip-8 dip switch, 8 position, spst 1 "}, {"cells": ["S14", "A13", "SW DIP-8", "DIP Switch, 8 Position, SPST", "1", ""], "_catKey": "SWITCHES", "_catLabel": "Switches", "_catColor": "#10b981", "_search": "s14 a13 sw dip-8 dip switch, 8 position, spst 1 "}, {"cells": ["S15", "A14", "SW DIP-8", "DIP Switch, 8 Position, SPST", "1", ""], "_catKey": "SWITCHES", "_catLabel": "Switches", "_catColor": "#10b981", "_search": "s15 a14 sw dip-8 dip switch, 8 position, spst 1 "}, {"cells": ["S16", "A15", "SW DIP-8", "DIP Switch, 8 Position, SPST", "1", ""], "_catKey": "SWITCHES", "_catLabel": "Switches", "_catColor": "#10b981", "_search": "s16 a15 sw dip-8 dip switch, 8 position, spst 1 "}, {"cells": ["S129", "MANUAL", "SW-PB", "Switch", "1", ""], "_catKey": "SWITCHES", "_catLabel": "Switches", "_catColor": "#10b981", "_search": "s129 manual sw-pb switch 1 "}, {"cells": ["S130", "SW-SPDT", "SW-SPDT", "SPDT Subminiature Toggle Switch, Right Angle Mounting, Vertical Actuation", "1", ""], "_catKey": "SWITCHES", "_catLabel": "Switches", "_catColor": "#10b981", "_search": "s130 sw-spdt sw-spdt spdt subminiature toggle switch, right angle mounting, vertical actuation 1 "}, {"cells": ["S131", "RESET", "SW-PB", "Switch", "1", ""], "_catKey": "SWITCHES", "_catLabel": "Switches", "_catColor": "#10b981", "_search": "s131 reset sw-pb switch 1 "}, {"cells": ["S132", "SW-SPDT", "SW-SPDT", "SPDT Subminiature Toggle Switch, Right Angle Mounting, Vertical Actuation", "1", ""], "_catKey": "SWITCHES", "_catLabel": "Switches", "_catColor": "#10b981", "_search": "s132 sw-spdt sw-spdt spdt subminiature toggle switch, right angle mounting, vertical actuation 1 "}, {"cells": ["S133", "SW DIP-4", "SW DIP-4", "DIP Switch, 4 Position, SPST", "1", ""], "_catKey": "SWITCHES", "_catLabel": "Switches", "_catColor": "#10b981", "_search": "s133 sw dip-4 sw dip-4 dip switch, 4 position, spst 1 "}, {"cells": ["U1", "SN74HC74N", "SN74HC74N", "Dual D-Type Positive-Edge-Triggered Flip-Flop with Clear and Preset", "1", ""], "_catKey": "ICS", "_catLabel": "ICs", "_catColor": "#3b82f6", "_search": "u1 sn74hc74n sn74hc74n dual d-type positive-edge-triggered flip-flop with clear and preset 1 "}, {"cells": ["U2", "SN74HC14N", "SN74HC14N", "Hex Schmitt-Trigger Inverter", "1", ""], "_catKey": "ICS", "_catLabel": "ICs", "_catColor": "#3b82f6", "_search": "u2 sn74hc14n sn74hc14n hex schmitt-trigger inverter 1 "}, {"cells": ["U3", "SN74HC161N", "SN74HC161N", "4-Bit Synchronous Binary Counter", "1", ""], "_catKey": "ICS", "_catLabel": "ICs", "_catColor": "#3b82f6", "_search": "u3 sn74hc161n sn74hc161n 4-bit synchronous binary counter 1 "}, {"cells": ["U4", "SN74HC161N", "SN74HC161N", "4-Bit Synchronous Binary Counter", "1", ""], "_catKey": "ICS", "_catLabel": "ICs", "_catColor": "#3b82f6", "_search": "u4 sn74hc161n sn74hc161n 4-bit synchronous binary counter 1 "}, {"cells": ["U5", "SN74HC161N", "SN74HC161N", "4-Bit Synchronous Binary Counter", "1", ""], "_catKey": "ICS", "_catLabel": "ICs", "_catColor": "#3b82f6", "_search": "u5 sn74hc161n sn74hc161n 4-bit synchronous binary counter 1 "}, {"cells": ["U6", "SN74HC161N", "SN74HC161N", "4-Bit Synchronous Binary Counter", "1", ""], "_catKey": "ICS", "_catLabel": "ICs", "_catColor": "#3b82f6", "_search": "u6 sn74hc161n sn74hc161n 4-bit synchronous binary counter 1 "}, {"cells": ["U7", "SN74HC153N", "SN74HC153N", "Dual 4-Line to 1-Line Data Selector/Multiplexer", "1", ""], "_catKey": "ICS", "_catLabel": "ICs", "_catColor": "#3b82f6", "_search": "u7 sn74hc153n sn74hc153n dual 4-line to 1-line data selector/multiplexer 1 "}, {"cells": ["U8", "SN74HC153N", "SN74HC153N", "Dual 4-Line to 1-Line Data Selector/Multiplexer", "1", ""], "_catKey": "ICS", "_catLabel": "ICs", "_catColor": "#3b82f6", "_search": "u8 sn74hc153n sn74hc153n dual 4-line to 1-line data selector/multiplexer 1 "}, {"cells": ["U9", "SN74HC283N", "SN74HC283N", "4-Bit Binary Full Adder with Fast Carry", "1", ""], "_catKey": "ICS", "_catLabel": "ICs", "_catColor": "#3b82f6", "_search": "u9 sn74hc283n sn74hc283n 4-bit binary full adder with fast carry 1 "}, {"cells": ["U10", "SN74HC32N", "SN74HC32N", "Quadruple 2-Input Positive-OR Gate", "1", ""], "_catKey": "ICS", "_catLabel": "ICs", "_catColor": "#3b82f6", "_search": "u10 sn74hc32n sn74hc32n quadruple 2-input positive-or gate 1 "}, {"cells": ["U11", "SN74HC10N", "SN74HC10N", "Triple 3-Input Positive-NAND Gate", "1", ""], "_catKey": "ICS", "_catLabel": "ICs", "_catColor": "#3b82f6", "_search": "u11 sn74hc10n sn74hc10n triple 3-input positive-nand gate 1 "}, {"cells": ["U12", "SN74HC540N", "SN74HC540N", "Octal Buffer and Line Driver with 3-State Outputs", "1", ""], "_catKey": "ICS", "_catLabel": "ICs", "_catColor": "#3b82f6", "_search": "u12 sn74hc540n sn74hc540n octal buffer and line driver with 3-state outputs 1 "}, {"cells": ["U13", "SN74HC154NT", "SN74HC154NT", "4-Line to 16-Line Decoder / Demultiplexer", "1", ""], "_catKey": "ICS", "_catLabel": "ICs", "_catColor": "#3b82f6", "_search": "u13 sn74hc154nt sn74hc154nt 4-line to 16-line decoder / demultiplexer 1 "}];
+  const CATS = [{"key": "DIODES___LEDS", "label": "Diodes / LEDs", "color": "#ef4444", "count": 132}, {"key": "RESISTORS", "label": "Resistors", "color": "#f59e0b", "count": 27}, {"key": "SWITCHES", "label": "Switches", "color": "#10b981", "count": 21}, {"key": "ICS", "label": "ICs", "color": "#3b82f6", "count": 13}, {"key": "CAPACITORS", "label": "Capacitors", "color": "#06b6d4", "count": 3}, {"key": "CONNECTORS", "label": "Connectors", "color": "#8b5cf6", "count": 2}];            // [{key, label, color, count}]
+  const QTY_IDX = 4;           // index of the Quantity column or -1
+  const DESIG_IDX = 0;       // index of the Designator column or 0
+  const DESC_IDX = 3;         // index of the Description column or -1
+
+  // State
+  const state = { sortCol: -1, sortDir: 1, query: "", cat: "ALL" };
+
+  // --- Render header ---
+  const thead = document.getElementById('thead');
+  HEADERS.forEach((h, i) => {
+    const th = document.createElement('th');
+    th.textContent = h;
+    if (i === QTY_IDX) th.classList.add('num');
+    const arrow = document.createElement('span');
+    arrow.className = 'arrow';
+    arrow.textContent = '↕';
+    th.appendChild(arrow);
+    th.addEventListener('click', () => {
+      if (state.sortCol === i) state.sortDir = -state.sortDir;
+      else { state.sortCol = i; state.sortDir = 1; }
+      render();
+    });
+    thead.appendChild(th);
+  });
+  // Add Category column header
+  const thCat = document.createElement('th');
+  thCat.textContent = 'Category';
+  const arrowC = document.createElement('span');
+  arrowC.className = 'arrow';
+  arrowC.textContent = '↕';
+  thCat.appendChild(arrowC);
+  thCat.addEventListener('click', () => {
+    const i = HEADERS.length;
+    if (state.sortCol === i) state.sortDir = -state.sortDir;
+    else { state.sortCol = i; state.sortDir = 1; }
+    render();
+  });
+  thead.appendChild(thCat);
+
+  // --- Filters ---
+  const filtersEl = document.getElementById('filters');
+  function renderChips() {
+    filtersEl.innerHTML = '';
+    const all = document.createElement('button');
+    all.className = 'chip' + (state.cat === 'ALL' ? ' active' : '');
+    all.innerHTML = '<span class="dot"></span>All <span class="count">' + ROWS.length + '</span>';
+    all.addEventListener('click', () => { state.cat = 'ALL'; render(); });
+    filtersEl.appendChild(all);
+    CATS.forEach(c => {
+      const b = document.createElement('button');
+      b.className = 'chip' + (state.cat === c.key ? ' active' : '');
+      b.innerHTML = '<span class="dot" style="background:' + c.color + '"></span>' + escapeHtml(c.label) + ' <span class="count">' + c.count + '</span>';
+      b.addEventListener('click', () => { state.cat = c.key; render(); });
+      filtersEl.appendChild(b);
+    });
+  }
+
+  function escapeHtml(s) {
+    return String(s).replace(/[&<>"']/g, m => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[m]));
+  }
+  function highlight(s, q) {
+    const text = String(s ?? '');
+    if (!q) return escapeHtml(text);
+    const i = text.toLowerCase().indexOf(q.toLowerCase());
+    if (i < 0) return escapeHtml(text);
+    return escapeHtml(text.slice(0, i)) + '<mark>' + escapeHtml(text.slice(i, i + q.length)) + '</mark>' + escapeHtml(text.slice(i + q.length));
+  }
+
+  function compare(a, b, idx) {
+    let av, bv;
+    if (idx === HEADERS.length) { av = a._catLabel; bv = b._catLabel; }
+    else { av = a.cells[idx]; bv = b.cells[idx]; }
+    if (idx === QTY_IDX) {
+      return (parseFloat(av) || 0) - (parseFloat(bv) || 0);
+    }
+    // Natural-ish compare for designators and mixed text
+    return String(av).localeCompare(String(bv), undefined, { numeric: true, sensitivity: 'base' });
+  }
+
+  const tbody = document.getElementById('tbody');
+  const emptyEl = document.getElementById('empty');
+  const footStatus = document.getElementById('footStatus');
+
+  function currentView() {
+    const q = state.query.trim().toLowerCase();
+    let view = ROWS.slice();
+    if (state.cat !== 'ALL') view = view.filter(r => r._catKey === state.cat);
+    if (q) view = view.filter(r => r._search.includes(q));
+    if (state.sortCol >= 0) {
+      view.sort((a, b) => compare(a, b, state.sortCol) * state.sortDir);
+    }
+    return view;
+  }
+
+  function render() {
+    // Update header sort indicators
+    [...thead.children].forEach((th, i) => {
+      th.classList.toggle('sorted', i === state.sortCol);
+      const arr = th.querySelector('.arrow');
+      if (arr) arr.textContent = (i === state.sortCol) ? (state.sortDir > 0 ? '↑' : '↓') : '↕';
+    });
+    renderChips();
+    const view = currentView();
+    tbody.innerHTML = '';
+    const q = state.query.trim();
+    const frag = document.createDocumentFragment();
+    let totalQty = 0;
+    view.forEach(r => {
+      const tr = document.createElement('tr');
+      r.cells.forEach((cell, i) => {
+        const td = document.createElement('td');
+        if (i === QTY_IDX) { td.classList.add('num'); totalQty += parseFloat(cell) || 0; }
+        if (i === DESIG_IDX) {
+          td.innerHTML = '<span class="designator">' + highlight(cell, q) + '</span>';
+        } else {
+          td.innerHTML = highlight(cell, q);
+        }
+        tr.appendChild(td);
+      });
+      const tdC = document.createElement('td');
+      tdC.innerHTML = '<span class="pill"><span class="swatch" style="background:' + r._catColor + '"></span>' + escapeHtml(r._catLabel) + '</span>';
+      tr.appendChild(tdC);
+      frag.appendChild(tr);
+    });
+    tbody.appendChild(frag);
+    emptyEl.hidden = view.length > 0;
+    footStatus.textContent = view.length === ROWS.length
+      ? 'Showing all ' + ROWS.length + ' line items.'
+      : 'Showing ' + view.length + ' of ' + ROWS.length + ' line items · ' + totalQty + ' pcs.';
+  }
+
+  document.getElementById('q').addEventListener('input', e => { state.query = e.target.value; render(); });
+
+  document.getElementById('exportCsv').addEventListener('click', () => {
+    const view = currentView();
+    const head = HEADERS.concat(['Category']);
+    const esc = v => /[",\n]/.test(v) ? '"' + String(v).replace(/"/g, '""') + '"' : String(v ?? '');
+    const lines = [head.map(esc).join(',')];
+    view.forEach(r => {
+      lines.push(r.cells.concat([r._catLabel]).map(esc).join(','));
+    });
+    const blob = new Blob([lines.join('\n')], { type: 'text/csv;charset=utf-8' });
+    const a = document.createElement('a');
+    a.href = URL.createObjectURL(blob);
+    a.download = 'bom-export.csv';
+    document.body.appendChild(a); a.click(); a.remove();
+  });
+
+  render();
+</script>
+</body>
+</html>
