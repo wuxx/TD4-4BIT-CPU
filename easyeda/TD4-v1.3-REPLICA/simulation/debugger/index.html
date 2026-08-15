@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>TD4 实板级仿真与调试器</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="app-header">
+    <div><h1>TD4 实板级仿真与调试器</h1><p>复刻 PCB 的 198 个器件 · 825 个引脚 · 222 个网络</p></div>
+    <div class="header-state"><span id="runStatus" class="status">已就绪</span><span>CLK <b id="clockBadge" class="level low">L</b></span><span>周期 <strong id="cycleValue">0</strong></span></div>
+  </header>
+  <main>
+    <section class="toolbar" aria-label="仿真控制">
+      <button id="assembleBtn" class="primary" type="button">写入 ROM 并复位</button><button id="resetBtn" type="button">RESET</button><button id="stepBtn" type="button">手动时钟</button><button id="runBtn" type="button">连续时钟</button>
+      <label>速度 <input id="speedInput" type="range" min="1" max="30" value="5"><output id="speedValue">5 Hz</output></label>
+      <label>PC 断点 <input id="breakpointInput" type="text" size="9" placeholder="如 2,7,F"></label>
+      <label>缩放 <input id="zoomInput" type="range" min="70" max="200" value="100"><output id="zoomValue">100%</output></label><button id="fitBoardBtn" type="button">适应窗口</button>
+    </section>
+    <div id="message" class="message" role="status" aria-live="polite"></div>
+    <div class="lab-grid">
+      <section class="board-panel panel">
+        <div class="panel-heading">
+          <div><h2>TD4 v1.3 复刻电路板</h2><span id="currentInstruction">PC 0x0 · 等待写入 ROM</span></div>
+          <div class="board-options"><label><input id="showPins" type="checkbox" checked> 显示引脚</label><label><input id="showComponents" type="checkbox" checked> 显示元器件</label><label>查找网络 <input id="netSearch" list="netNames" size="14" placeholder="CLOCK / D0"></label><datalist id="netNames"></datalist></div>
+        </div>
+        <div id="boardViewport" class="board-viewport" title="放大后可按住鼠标拖动电路板"><div id="boardStage" class="board-stage"><img src="../../reference/td4-top-registered.png" alt="TD4 v1.3 复刻 PCB 顶层实物校准图"><svg id="boardSvg" viewBox="0 0 5905.512 3937.008" role="img" aria-label="可交互 TD4 电路板元器件和引脚"></svg></div></div>
+        <div class="legend"><span><i class="dot high"></i>高电平 H（约 5V）</span><span><i class="dot low"></i>低电平 L（约 0V）</span><span><i class="dot unknown"></i>模拟/未建模 X</span><span><i class="dot selected"></i>当前网络</span><span>点击芯片、焊盘、拨码或按键进行操作</span></div>
+      </section>
+      <aside class="side-column">
+        <section class="panel live-state">
+          <div class="panel-heading"><h2>CPU 实时状态</h2><span id="machineCode">0x00</span></div>
+          <div class="register-grid"><div><span>PC</span><strong id="pcValue">0</strong><small id="pcBits">0000</small></div><div><span>A</span><strong id="aValue">0</strong><small id="aBits">0000</small></div><div><span>B</span><strong id="bValue">0</strong><small id="bBits">0000</small></div><div><span>OUT</span><strong id="outValue">0</strong><small id="outBits">0000</small></div><div><span>CARRY</span><strong id="carryValue">0</strong><small>U1 Q</small></div><div><span>INPUT</span><strong id="inputValue">0</strong><small id="inputBits">0000</small></div></div>
+          <div class="io-strip"><span>OUT LED</span><div id="outputLeds" class="leds"></div><span>INPUT DIP</span><div id="inputDips" class="mini-dips"></div></div>
+        </section>
+        <section class="panel inspector">
+          <div class="panel-heading"><h2>器件与引脚探针</h2><span id="selectedNetLabel">未选择网络</span></div>
+          <div id="componentSummary" class="component-summary">点击板上的芯片或焊盘查看真实引脚、电平和网络。</div>
+          <div class="pin-table-wrap"><table class="pin-table"><thead><tr><th>Pin</th><th>网络</th><th>电平</th></tr></thead><tbody id="pinTableBody"></tbody></table></div>
+          <div id="netSummary" class="net-summary"></div>
+        </section>
+        <details class="panel source-panel">
+          <summary>ROM 程序与调试设置</summary>
+          <div class="source-tools"><select id="exampleSelect" aria-label="示例程序"></select><button id="saveSourceBtn" type="button">保存 .s</button><label class="file-button">打开 .s<input id="fileInput" type="file" accept=".s,.asm,.txt"></label></div>
+          <textarea id="sourceEditor" spellcheck="false" aria-label="TD4 汇编源代码"></textarea>
+          <div class="source-actions"><button id="exportJsonBtn" type="button">导出追踪 JSON</button><button id="exportVcdBtn" type="button">导出 VCD</button></div>
+          <p>ROM 总是 16 字节；空余地址按实板的全关拨码解释为 0x00。点击板上蓝色 ROM 开关可以直接改变某一位。</p>
+        </details>
+      </aside>
+    </div>
+    <section class="bottom-grid">
+      <section class="panel waveform-panel"><div class="panel-heading"><h2>逻辑分析仪</h2><button id="clearTraceBtn" type="button">清空采样</button></div><div class="wave-scroll"><svg id="waveform" role="img" aria-label="TD4 数字信号波形"></svg></div></section>
+      <section class="panel trace-panel"><div class="panel-heading"><h2>时钟沿记录</h2><span>最近 64 周期</span></div><div class="trace-wrap"><table><thead><tr><th>周期</th><th>PC</th><th>指令</th><th>A</th><th>B</th><th>OUT</th><th>C</th><th>PC→</th></tr></thead><tbody id="traceBody"></tbody></table></div></section>
+    </section>
+  </main>
+  <script src="core.js"></script><script src="board-data.js"></script><script src="app.js"></script>
+</body>
+</html>

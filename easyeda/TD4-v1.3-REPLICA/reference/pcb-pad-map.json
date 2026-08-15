@@ -1,0 +1,8261 @@
+{
+  "pcbUuid": "ff6e3a59ded5c2d6",
+  "padCount": 825,
+  "units": {
+    "eda": "mil",
+    "image": "px",
+    "pixelsPerMm": 20.0
+  },
+  "pads": [
+    {
+      "id": "td4c_c1e6",
+      "x": 925.6,
+      "y": 3019,
+      "net": "MANUAL_DEBOUNCE",
+      "padNumber": "1",
+      "designator": "C1",
+      "name": "10uF",
+      "componentId": "td4c_c1"
+    },
+    {
+      "id": "td4c_c1e5",
+      "x": 1004.4,
+      "y": 3019,
+      "net": "GND",
+      "padNumber": "2",
+      "designator": "C1",
+      "name": "10uF",
+      "componentId": "td4c_c1"
+    },
+    {
+      "id": "td4c_c2e6",
+      "x": 933.6,
+      "y": 3700,
+      "net": "RESET_DEBOUNCE",
+      "padNumber": "1",
+      "designator": "C2",
+      "name": "10uF",
+      "componentId": "td4c_c2"
+    },
+    {
+      "id": "td4c_c2e5",
+      "x": 1012.4,
+      "y": 3700,
+      "net": "GND",
+      "padNumber": "2",
+      "designator": "C2",
+      "name": "10uF",
+      "componentId": "td4c_c2"
+    },
+    {
+      "id": "td4c_c3e6",
+      "x": 1122.6,
+      "y": 3700,
+      "net": "OSC_OUT",
+      "padNumber": "1",
+      "designator": "C3",
+      "name": "10uF",
+      "componentId": "td4c_c3"
+    },
+    {
+      "id": "td4c_c3e5",
+      "x": 1201.4,
+      "y": 3700,
+      "net": "OSC_SELECT",
+      "padNumber": "2",
+      "designator": "C3",
+      "name": "10uF",
+      "componentId": "td4c_c3"
+    },
+    {
+      "id": "td4c_d1e9",
+      "x": 2361,
+      "y": 85.5,
+      "net": "CELL_0_0",
+      "padNumber": "1",
+      "designator": "D1",
+      "name": "1N4148",
+      "componentId": "td4c_d1"
+    },
+    {
+      "id": "td4c_d1e10",
+      "x": 2361,
+      "y": 396.5,
+      "net": "ROM_COL0",
+      "padNumber": "2",
+      "designator": "D1",
+      "name": "1N4148",
+      "componentId": "td4c_d1"
+    },
+    {
+      "id": "td4c_d10e9",
+      "x": 3369,
+      "y": 85.5,
+      "net": "CELL_1_1",
+      "padNumber": "1",
+      "designator": "D10",
+      "name": "1N4148",
+      "componentId": "td4c_d10"
+    },
+    {
+      "id": "td4c_d10e10",
+      "x": 3369,
+      "y": 396.5,
+      "net": "ROM_COL1",
+      "padNumber": "2",
+      "designator": "D10",
+      "name": "1N4148",
+      "componentId": "td4c_d10"
+    },
+    {
+      "id": "td4c_d100e9",
+      "x": 2662,
+      "y": 2778.5,
+      "net": "CELL_12_3",
+      "padNumber": "1",
+      "designator": "D100",
+      "name": "1N4148",
+      "componentId": "td4c_d100"
+    },
+    {
+      "id": "td4c_d100e10",
+      "x": 2662,
+      "y": 3089.5,
+      "net": "ROM_COL3",
+      "padNumber": "2",
+      "designator": "D100",
+      "name": "1N4148",
+      "componentId": "td4c_d100"
+    },
+    {
+      "id": "td4c_d101e9",
+      "x": 2761,
+      "y": 2778.5,
+      "net": "CELL_12_4",
+      "padNumber": "1",
+      "designator": "D101",
+      "name": "1N4148",
+      "componentId": "td4c_d101"
+    },
+    {
+      "id": "td4c_d101e10",
+      "x": 2761,
+      "y": 3089.5,
+      "net": "ROM_COL4",
+      "padNumber": "2",
+      "designator": "D101",
+      "name": "1N4148",
+      "componentId": "td4c_d101"
+    },
+    {
+      "id": "td4c_d102e9",
+      "x": 2862,
+      "y": 2778.5,
+      "net": "CELL_12_5",
+      "padNumber": "1",
+      "designator": "D102",
+      "name": "1N4148",
+      "componentId": "td4c_d102"
+    },
+    {
+      "id": "td4c_d102e10",
+      "x": 2862,
+      "y": 3089.5,
+      "net": "ROM_COL5",
+      "padNumber": "2",
+      "designator": "D102",
+      "name": "1N4148",
+      "componentId": "td4c_d102"
+    },
+    {
+      "id": "td4c_d103e9",
+      "x": 2961,
+      "y": 2778.5,
+      "net": "CELL_12_6",
+      "padNumber": "1",
+      "designator": "D103",
+      "name": "1N4148",
+      "componentId": "td4c_d103"
+    },
+    {
+      "id": "td4c_d103e10",
+      "x": 2961,
+      "y": 3089.5,
+      "net": "ROM_COL6",
+      "padNumber": "2",
+      "designator": "D103",
+      "name": "1N4148",
+      "componentId": "td4c_d103"
+    },
+    {
+      "id": "td4c_d104e9",
+      "x": 3061,
+      "y": 2778.5,
+      "net": "CELL_12_7",
+      "padNumber": "1",
+      "designator": "D104",
+      "name": "1N4148",
+      "componentId": "td4c_d104"
+    },
+    {
+      "id": "td4c_d104e10",
+      "x": 3061,
+      "y": 3089.5,
+      "net": "ROM_COL7",
+      "padNumber": "2",
+      "designator": "D104",
+      "name": "1N4148",
+      "componentId": "td4c_d104"
+    },
+    {
+      "id": "td4c_d105e9",
+      "x": 3270,
+      "y": 2778.5,
+      "net": "CELL_13_0",
+      "padNumber": "1",
+      "designator": "D105",
+      "name": "1N4148",
+      "componentId": "td4c_d105"
+    },
+    {
+      "id": "td4c_d105e10",
+      "x": 3270,
+      "y": 3089.5,
+      "net": "ROM_COL0",
+      "padNumber": "2",
+      "designator": "D105",
+      "name": "1N4148",
+      "componentId": "td4c_d105"
+    },
+    {
+      "id": "td4c_d106e9",
+      "x": 3369,
+      "y": 2778.5,
+      "net": "CELL_13_1",
+      "padNumber": "1",
+      "designator": "D106",
+      "name": "1N4148",
+      "componentId": "td4c_d106"
+    },
+    {
+      "id": "td4c_d106e10",
+      "x": 3369,
+      "y": 3089.5,
+      "net": "ROM_COL1",
+      "padNumber": "2",
+      "designator": "D106",
+      "name": "1N4148",
+      "componentId": "td4c_d106"
+    },
+    {
+      "id": "td4c_d107e9",
+      "x": 3470,
+      "y": 2778.5,
+      "net": "CELL_13_2",
+      "padNumber": "1",
+      "designator": "D107",
+      "name": "1N4148",
+      "componentId": "td4c_d107"
+    },
+    {
+      "id": "td4c_d107e10",
+      "x": 3470,
+      "y": 3089.5,
+      "net": "ROM_COL2",
+      "padNumber": "2",
+      "designator": "D107",
+      "name": "1N4148",
+      "componentId": "td4c_d107"
+    },
+    {
+      "id": "td4c_d108e9",
+      "x": 3569,
+      "y": 2778.5,
+      "net": "CELL_13_3",
+      "padNumber": "1",
+      "designator": "D108",
+      "name": "1N4148",
+      "componentId": "td4c_d108"
+    },
+    {
+      "id": "td4c_d108e10",
+      "x": 3569,
+      "y": 3089.5,
+      "net": "ROM_COL3",
+      "padNumber": "2",
+      "designator": "D108",
+      "name": "1N4148",
+      "componentId": "td4c_d108"
+    },
+    {
+      "id": "td4c_d109e9",
+      "x": 3670,
+      "y": 2778.5,
+      "net": "CELL_13_4",
+      "padNumber": "1",
+      "designator": "D109",
+      "name": "1N4148",
+      "componentId": "td4c_d109"
+    },
+    {
+      "id": "td4c_d109e10",
+      "x": 3670,
+      "y": 3089.5,
+      "net": "ROM_COL4",
+      "padNumber": "2",
+      "designator": "D109",
+      "name": "1N4148",
+      "componentId": "td4c_d109"
+    },
+    {
+      "id": "td4c_d11e9",
+      "x": 3470,
+      "y": 85.5,
+      "net": "CELL_1_2",
+      "padNumber": "1",
+      "designator": "D11",
+      "name": "1N4148",
+      "componentId": "td4c_d11"
+    },
+    {
+      "id": "td4c_d11e10",
+      "x": 3470,
+      "y": 396.5,
+      "net": "ROM_COL2",
+      "padNumber": "2",
+      "designator": "D11",
+      "name": "1N4148",
+      "componentId": "td4c_d11"
+    },
+    {
+      "id": "td4c_d110e9",
+      "x": 3769,
+      "y": 2778.5,
+      "net": "CELL_13_5",
+      "padNumber": "1",
+      "designator": "D110",
+      "name": "1N4148",
+      "componentId": "td4c_d110"
+    },
+    {
+      "id": "td4c_d110e10",
+      "x": 3769,
+      "y": 3089.5,
+      "net": "ROM_COL5",
+      "padNumber": "2",
+      "designator": "D110",
+      "name": "1N4148",
+      "componentId": "td4c_d110"
+    },
+    {
+      "id": "td4c_d111e9",
+      "x": 3870,
+      "y": 2778.5,
+      "net": "CELL_13_6",
+      "padNumber": "1",
+      "designator": "D111",
+      "name": "1N4148",
+      "componentId": "td4c_d111"
+    },
+    {
+      "id": "td4c_d111e10",
+      "x": 3870,
+      "y": 3089.5,
+      "net": "ROM_COL6",
+      "padNumber": "2",
+      "designator": "D111",
+      "name": "1N4148",
+      "componentId": "td4c_d111"
+    },
+    {
+      "id": "td4c_d112e9",
+      "x": 3969,
+      "y": 2778.5,
+      "net": "CELL_13_7",
+      "padNumber": "1",
+      "designator": "D112",
+      "name": "1N4148",
+      "componentId": "td4c_d112"
+    },
+    {
+      "id": "td4c_d112e10",
+      "x": 3969,
+      "y": 3089.5,
+      "net": "ROM_COL7",
+      "padNumber": "2",
+      "designator": "D112",
+      "name": "1N4148",
+      "componentId": "td4c_d112"
+    },
+    {
+      "id": "td4c_d113e9",
+      "x": 4179,
+      "y": 2778.5,
+      "net": "CELL_14_0",
+      "padNumber": "1",
+      "designator": "D113",
+      "name": "1N4148",
+      "componentId": "td4c_d113"
+    },
+    {
+      "id": "td4c_d113e10",
+      "x": 4179,
+      "y": 3089.5,
+      "net": "ROM_COL0",
+      "padNumber": "2",
+      "designator": "D113",
+      "name": "1N4148",
+      "componentId": "td4c_d113"
+    },
+    {
+      "id": "td4c_d114e9",
+      "x": 4278,
+      "y": 2778.5,
+      "net": "CELL_14_1",
+      "padNumber": "1",
+      "designator": "D114",
+      "name": "1N4148",
+      "componentId": "td4c_d114"
+    },
+    {
+      "id": "td4c_d114e10",
+      "x": 4278,
+      "y": 3089.5,
+      "net": "ROM_COL1",
+      "padNumber": "2",
+      "designator": "D114",
+      "name": "1N4148",
+      "componentId": "td4c_d114"
+    },
+    {
+      "id": "td4c_d115e9",
+      "x": 4379,
+      "y": 2778.5,
+      "net": "CELL_14_2",
+      "padNumber": "1",
+      "designator": "D115",
+      "name": "1N4148",
+      "componentId": "td4c_d115"
+    },
+    {
+      "id": "td4c_d115e10",
+      "x": 4379,
+      "y": 3089.5,
+      "net": "ROM_COL2",
+      "padNumber": "2",
+      "designator": "D115",
+      "name": "1N4148",
+      "componentId": "td4c_d115"
+    },
+    {
+      "id": "td4c_d116e9",
+      "x": 4478,
+      "y": 2778.5,
+      "net": "CELL_14_3",
+      "padNumber": "1",
+      "designator": "D116",
+      "name": "1N4148",
+      "componentId": "td4c_d116"
+    },
+    {
+      "id": "td4c_d116e10",
+      "x": 4478,
+      "y": 3089.5,
+      "net": "ROM_COL3",
+      "padNumber": "2",
+      "designator": "D116",
+      "name": "1N4148",
+      "componentId": "td4c_d116"
+    },
+    {
+      "id": "td4c_d117e9",
+      "x": 4576,
+      "y": 2778.5,
+      "net": "CELL_14_4",
+      "padNumber": "1",
+      "designator": "D117",
+      "name": "1N4148",
+      "componentId": "td4c_d117"
+    },
+    {
+      "id": "td4c_d117e10",
+      "x": 4576,
+      "y": 3089.5,
+      "net": "ROM_COL4",
+      "padNumber": "2",
+      "designator": "D117",
+      "name": "1N4148",
+      "componentId": "td4c_d117"
+    },
+    {
+      "id": "td4c_d118e9",
+      "x": 4678,
+      "y": 2778.5,
+      "net": "CELL_14_5",
+      "padNumber": "1",
+      "designator": "D118",
+      "name": "1N4148",
+      "componentId": "td4c_d118"
+    },
+    {
+      "id": "td4c_d118e10",
+      "x": 4678,
+      "y": 3089.5,
+      "net": "ROM_COL5",
+      "padNumber": "2",
+      "designator": "D118",
+      "name": "1N4148",
+      "componentId": "td4c_d118"
+    },
+    {
+      "id": "td4c_d119e9",
+      "x": 4776,
+      "y": 2778.5,
+      "net": "CELL_14_6",
+      "padNumber": "1",
+      "designator": "D119",
+      "name": "1N4148",
+      "componentId": "td4c_d119"
+    },
+    {
+      "id": "td4c_d119e10",
+      "x": 4776,
+      "y": 3089.5,
+      "net": "ROM_COL6",
+      "padNumber": "2",
+      "designator": "D119",
+      "name": "1N4148",
+      "componentId": "td4c_d119"
+    },
+    {
+      "id": "td4c_d12e9",
+      "x": 3569,
+      "y": 85.5,
+      "net": "CELL_1_3",
+      "padNumber": "1",
+      "designator": "D12",
+      "name": "1N4148",
+      "componentId": "td4c_d12"
+    },
+    {
+      "id": "td4c_d12e10",
+      "x": 3569,
+      "y": 396.5,
+      "net": "ROM_COL3",
+      "padNumber": "2",
+      "designator": "D12",
+      "name": "1N4148",
+      "componentId": "td4c_d12"
+    },
+    {
+      "id": "td4c_d120e9",
+      "x": 4878,
+      "y": 2778.5,
+      "net": "CELL_14_7",
+      "padNumber": "1",
+      "designator": "D120",
+      "name": "1N4148",
+      "componentId": "td4c_d120"
+    },
+    {
+      "id": "td4c_d120e10",
+      "x": 4878,
+      "y": 3089.5,
+      "net": "ROM_COL7",
+      "padNumber": "2",
+      "designator": "D120",
+      "name": "1N4148",
+      "componentId": "td4c_d120"
+    },
+    {
+      "id": "td4c_d121e9",
+      "x": 5086,
+      "y": 2778.5,
+      "net": "CELL_15_0",
+      "padNumber": "1",
+      "designator": "D121",
+      "name": "1N4148",
+      "componentId": "td4c_d121"
+    },
+    {
+      "id": "td4c_d121e10",
+      "x": 5086,
+      "y": 3089.5,
+      "net": "ROM_COL0",
+      "padNumber": "2",
+      "designator": "D121",
+      "name": "1N4148",
+      "componentId": "td4c_d121"
+    },
+    {
+      "id": "td4c_d122e9",
+      "x": 5187,
+      "y": 2778.5,
+      "net": "CELL_15_1",
+      "padNumber": "1",
+      "designator": "D122",
+      "name": "1N4148",
+      "componentId": "td4c_d122"
+    },
+    {
+      "id": "td4c_d122e10",
+      "x": 5187,
+      "y": 3089.5,
+      "net": "ROM_COL1",
+      "padNumber": "2",
+      "designator": "D122",
+      "name": "1N4148",
+      "componentId": "td4c_d122"
+    },
+    {
+      "id": "td4c_d123e9",
+      "x": 5286,
+      "y": 2778.5,
+      "net": "CELL_15_2",
+      "padNumber": "1",
+      "designator": "D123",
+      "name": "1N4148",
+      "componentId": "td4c_d123"
+    },
+    {
+      "id": "td4c_d123e10",
+      "x": 5286,
+      "y": 3089.5,
+      "net": "ROM_COL2",
+      "padNumber": "2",
+      "designator": "D123",
+      "name": "1N4148",
+      "componentId": "td4c_d123"
+    },
+    {
+      "id": "td4c_d124e9",
+      "x": 5387,
+      "y": 2778.5,
+      "net": "CELL_15_3",
+      "padNumber": "1",
+      "designator": "D124",
+      "name": "1N4148",
+      "componentId": "td4c_d124"
+    },
+    {
+      "id": "td4c_d124e10",
+      "x": 5387,
+      "y": 3089.5,
+      "net": "ROM_COL3",
+      "padNumber": "2",
+      "designator": "D124",
+      "name": "1N4148",
+      "componentId": "td4c_d124"
+    },
+    {
+      "id": "td4c_d125e9",
+      "x": 5486,
+      "y": 2778.5,
+      "net": "CELL_15_4",
+      "padNumber": "1",
+      "designator": "D125",
+      "name": "1N4148",
+      "componentId": "td4c_d125"
+    },
+    {
+      "id": "td4c_d125e10",
+      "x": 5486,
+      "y": 3089.5,
+      "net": "ROM_COL4",
+      "padNumber": "2",
+      "designator": "D125",
+      "name": "1N4148",
+      "componentId": "td4c_d125"
+    },
+    {
+      "id": "td4c_d126e9",
+      "x": 5587,
+      "y": 2778.5,
+      "net": "CELL_15_5",
+      "padNumber": "1",
+      "designator": "D126",
+      "name": "1N4148",
+      "componentId": "td4c_d126"
+    },
+    {
+      "id": "td4c_d126e10",
+      "x": 5587,
+      "y": 3089.5,
+      "net": "ROM_COL5",
+      "padNumber": "2",
+      "designator": "D126",
+      "name": "1N4148",
+      "componentId": "td4c_d126"
+    },
+    {
+      "id": "td4c_d127e9",
+      "x": 5686,
+      "y": 2778.5,
+      "net": "CELL_15_6",
+      "padNumber": "1",
+      "designator": "D127",
+      "name": "1N4148",
+      "componentId": "td4c_d127"
+    },
+    {
+      "id": "td4c_d127e10",
+      "x": 5686,
+      "y": 3089.5,
+      "net": "ROM_COL6",
+      "padNumber": "2",
+      "designator": "D127",
+      "name": "1N4148",
+      "componentId": "td4c_d127"
+    },
+    {
+      "id": "td4c_d128e9",
+      "x": 5787,
+      "y": 2778.5,
+      "net": "CELL_15_7",
+      "padNumber": "1",
+      "designator": "D128",
+      "name": "1N4148",
+      "componentId": "td4c_d128"
+    },
+    {
+      "id": "td4c_d128e10",
+      "x": 5787,
+      "y": 3089.5,
+      "net": "ROM_COL7",
+      "padNumber": "2",
+      "designator": "D128",
+      "name": "1N4148",
+      "componentId": "td4c_d128"
+    },
+    {
+      "id": "td4c_d129e9",
+      "x": 945,
+      "y": 2471,
+      "net": "OUT3_LED_A",
+      "padNumber": "1",
+      "designator": "D129",
+      "name": "OUT3_LED",
+      "componentId": "td4c_d129"
+    },
+    {
+      "id": "td4c_d129e10",
+      "x": 945,
+      "y": 2571,
+      "net": "GND",
+      "padNumber": "2",
+      "designator": "D129",
+      "name": "OUT3_LED",
+      "componentId": "td4c_d129"
+    },
+    {
+      "id": "td4c_d13e9",
+      "x": 3670,
+      "y": 85.5,
+      "net": "CELL_1_4",
+      "padNumber": "1",
+      "designator": "D13",
+      "name": "1N4148",
+      "componentId": "td4c_d13"
+    },
+    {
+      "id": "td4c_d13e10",
+      "x": 3670,
+      "y": 396.5,
+      "net": "ROM_COL4",
+      "padNumber": "2",
+      "designator": "D13",
+      "name": "1N4148",
+      "componentId": "td4c_d13"
+    },
+    {
+      "id": "td4c_d130e9",
+      "x": 1049,
+      "y": 2471,
+      "net": "OUT2_LED_A",
+      "padNumber": "1",
+      "designator": "D130",
+      "name": "OUT2_LED",
+      "componentId": "td4c_d130"
+    },
+    {
+      "id": "td4c_d130e10",
+      "x": 1049,
+      "y": 2571,
+      "net": "GND",
+      "padNumber": "2",
+      "designator": "D130",
+      "name": "OUT2_LED",
+      "componentId": "td4c_d130"
+    },
+    {
+      "id": "td4c_d131e9",
+      "x": 1153,
+      "y": 2471,
+      "net": "OUT1_LED_A",
+      "padNumber": "1",
+      "designator": "D131",
+      "name": "OUT1_LED",
+      "componentId": "td4c_d131"
+    },
+    {
+      "id": "td4c_d131e10",
+      "x": 1153,
+      "y": 2571,
+      "net": "GND",
+      "padNumber": "2",
+      "designator": "D131",
+      "name": "OUT1_LED",
+      "componentId": "td4c_d131"
+    },
+    {
+      "id": "td4c_d132e9",
+      "x": 1257,
+      "y": 2471,
+      "net": "OUT0_LED_A",
+      "padNumber": "1",
+      "designator": "D132",
+      "name": "OUT0_LED",
+      "componentId": "td4c_d132"
+    },
+    {
+      "id": "td4c_d132e10",
+      "x": 1257,
+      "y": 2571,
+      "net": "GND",
+      "padNumber": "2",
+      "designator": "D132",
+      "name": "OUT0_LED",
+      "componentId": "td4c_d132"
+    },
+    {
+      "id": "td4c_d14e9",
+      "x": 3769,
+      "y": 85.5,
+      "net": "CELL_1_5",
+      "padNumber": "1",
+      "designator": "D14",
+      "name": "1N4148",
+      "componentId": "td4c_d14"
+    },
+    {
+      "id": "td4c_d14e10",
+      "x": 3769,
+      "y": 396.5,
+      "net": "ROM_COL5",
+      "padNumber": "2",
+      "designator": "D14",
+      "name": "1N4148",
+      "componentId": "td4c_d14"
+    },
+    {
+      "id": "td4c_d15e9",
+      "x": 3870,
+      "y": 85.5,
+      "net": "CELL_1_6",
+      "padNumber": "1",
+      "designator": "D15",
+      "name": "1N4148",
+      "componentId": "td4c_d15"
+    },
+    {
+      "id": "td4c_d15e10",
+      "x": 3870,
+      "y": 396.5,
+      "net": "ROM_COL6",
+      "padNumber": "2",
+      "designator": "D15",
+      "name": "1N4148",
+      "componentId": "td4c_d15"
+    },
+    {
+      "id": "td4c_d16e9",
+      "x": 3969,
+      "y": 85.5,
+      "net": "CELL_1_7",
+      "padNumber": "1",
+      "designator": "D16",
+      "name": "1N4148",
+      "componentId": "td4c_d16"
+    },
+    {
+      "id": "td4c_d16e10",
+      "x": 3969,
+      "y": 396.5,
+      "net": "ROM_COL7",
+      "padNumber": "2",
+      "designator": "D16",
+      "name": "1N4148",
+      "componentId": "td4c_d16"
+    },
+    {
+      "id": "td4c_d17e9",
+      "x": 4179,
+      "y": 85.5,
+      "net": "CELL_2_0",
+      "padNumber": "1",
+      "designator": "D17",
+      "name": "1N4148",
+      "componentId": "td4c_d17"
+    },
+    {
+      "id": "td4c_d17e10",
+      "x": 4179,
+      "y": 396.5,
+      "net": "ROM_COL0",
+      "padNumber": "2",
+      "designator": "D17",
+      "name": "1N4148",
+      "componentId": "td4c_d17"
+    },
+    {
+      "id": "td4c_d18e9",
+      "x": 4278,
+      "y": 85.5,
+      "net": "CELL_2_1",
+      "padNumber": "1",
+      "designator": "D18",
+      "name": "1N4148",
+      "componentId": "td4c_d18"
+    },
+    {
+      "id": "td4c_d18e10",
+      "x": 4278,
+      "y": 396.5,
+      "net": "ROM_COL1",
+      "padNumber": "2",
+      "designator": "D18",
+      "name": "1N4148",
+      "componentId": "td4c_d18"
+    },
+    {
+      "id": "td4c_d19e9",
+      "x": 4379,
+      "y": 85.5,
+      "net": "CELL_2_2",
+      "padNumber": "1",
+      "designator": "D19",
+      "name": "1N4148",
+      "componentId": "td4c_d19"
+    },
+    {
+      "id": "td4c_d19e10",
+      "x": 4379,
+      "y": 396.5,
+      "net": "ROM_COL2",
+      "padNumber": "2",
+      "designator": "D19",
+      "name": "1N4148",
+      "componentId": "td4c_d19"
+    },
+    {
+      "id": "td4c_d2e9",
+      "x": 2462,
+      "y": 85.5,
+      "net": "CELL_0_1",
+      "padNumber": "1",
+      "designator": "D2",
+      "name": "1N4148",
+      "componentId": "td4c_d2"
+    },
+    {
+      "id": "td4c_d2e10",
+      "x": 2462,
+      "y": 396.5,
+      "net": "ROM_COL1",
+      "padNumber": "2",
+      "designator": "D2",
+      "name": "1N4148",
+      "componentId": "td4c_d2"
+    },
+    {
+      "id": "td4c_d20e9",
+      "x": 4478,
+      "y": 85.5,
+      "net": "CELL_2_3",
+      "padNumber": "1",
+      "designator": "D20",
+      "name": "1N4148",
+      "componentId": "td4c_d20"
+    },
+    {
+      "id": "td4c_d20e10",
+      "x": 4478,
+      "y": 396.5,
+      "net": "ROM_COL3",
+      "padNumber": "2",
+      "designator": "D20",
+      "name": "1N4148",
+      "componentId": "td4c_d20"
+    },
+    {
+      "id": "td4c_d21e9",
+      "x": 4576,
+      "y": 85.5,
+      "net": "CELL_2_4",
+      "padNumber": "1",
+      "designator": "D21",
+      "name": "1N4148",
+      "componentId": "td4c_d21"
+    },
+    {
+      "id": "td4c_d21e10",
+      "x": 4576,
+      "y": 396.5,
+      "net": "ROM_COL4",
+      "padNumber": "2",
+      "designator": "D21",
+      "name": "1N4148",
+      "componentId": "td4c_d21"
+    },
+    {
+      "id": "td4c_d22e9",
+      "x": 4678,
+      "y": 85.5,
+      "net": "CELL_2_5",
+      "padNumber": "1",
+      "designator": "D22",
+      "name": "1N4148",
+      "componentId": "td4c_d22"
+    },
+    {
+      "id": "td4c_d22e10",
+      "x": 4678,
+      "y": 396.5,
+      "net": "ROM_COL5",
+      "padNumber": "2",
+      "designator": "D22",
+      "name": "1N4148",
+      "componentId": "td4c_d22"
+    },
+    {
+      "id": "td4c_d23e9",
+      "x": 4776,
+      "y": 85.5,
+      "net": "CELL_2_6",
+      "padNumber": "1",
+      "designator": "D23",
+      "name": "1N4148",
+      "componentId": "td4c_d23"
+    },
+    {
+      "id": "td4c_d23e10",
+      "x": 4776,
+      "y": 396.5,
+      "net": "ROM_COL6",
+      "padNumber": "2",
+      "designator": "D23",
+      "name": "1N4148",
+      "componentId": "td4c_d23"
+    },
+    {
+      "id": "td4c_d24e9",
+      "x": 4878,
+      "y": 85.5,
+      "net": "CELL_2_7",
+      "padNumber": "1",
+      "designator": "D24",
+      "name": "1N4148",
+      "componentId": "td4c_d24"
+    },
+    {
+      "id": "td4c_d24e10",
+      "x": 4878,
+      "y": 396.5,
+      "net": "ROM_COL7",
+      "padNumber": "2",
+      "designator": "D24",
+      "name": "1N4148",
+      "componentId": "td4c_d24"
+    },
+    {
+      "id": "td4c_d25e9",
+      "x": 5086,
+      "y": 85.5,
+      "net": "CELL_3_0",
+      "padNumber": "1",
+      "designator": "D25",
+      "name": "1N4148",
+      "componentId": "td4c_d25"
+    },
+    {
+      "id": "td4c_d25e10",
+      "x": 5086,
+      "y": 396.5,
+      "net": "ROM_COL0",
+      "padNumber": "2",
+      "designator": "D25",
+      "name": "1N4148",
+      "componentId": "td4c_d25"
+    },
+    {
+      "id": "td4c_d26e9",
+      "x": 5187,
+      "y": 85.5,
+      "net": "CELL_3_1",
+      "padNumber": "1",
+      "designator": "D26",
+      "name": "1N4148",
+      "componentId": "td4c_d26"
+    },
+    {
+      "id": "td4c_d26e10",
+      "x": 5187,
+      "y": 396.5,
+      "net": "ROM_COL1",
+      "padNumber": "2",
+      "designator": "D26",
+      "name": "1N4148",
+      "componentId": "td4c_d26"
+    },
+    {
+      "id": "td4c_d27e9",
+      "x": 5286,
+      "y": 85.5,
+      "net": "CELL_3_2",
+      "padNumber": "1",
+      "designator": "D27",
+      "name": "1N4148",
+      "componentId": "td4c_d27"
+    },
+    {
+      "id": "td4c_d27e10",
+      "x": 5286,
+      "y": 396.5,
+      "net": "ROM_COL2",
+      "padNumber": "2",
+      "designator": "D27",
+      "name": "1N4148",
+      "componentId": "td4c_d27"
+    },
+    {
+      "id": "td4c_d28e9",
+      "x": 5387,
+      "y": 85.5,
+      "net": "CELL_3_3",
+      "padNumber": "1",
+      "designator": "D28",
+      "name": "1N4148",
+      "componentId": "td4c_d28"
+    },
+    {
+      "id": "td4c_d28e10",
+      "x": 5387,
+      "y": 396.5,
+      "net": "ROM_COL3",
+      "padNumber": "2",
+      "designator": "D28",
+      "name": "1N4148",
+      "componentId": "td4c_d28"
+    },
+    {
+      "id": "td4c_d29e9",
+      "x": 5486,
+      "y": 85.5,
+      "net": "CELL_3_4",
+      "padNumber": "1",
+      "designator": "D29",
+      "name": "1N4148",
+      "componentId": "td4c_d29"
+    },
+    {
+      "id": "td4c_d29e10",
+      "x": 5486,
+      "y": 396.5,
+      "net": "ROM_COL4",
+      "padNumber": "2",
+      "designator": "D29",
+      "name": "1N4148",
+      "componentId": "td4c_d29"
+    },
+    {
+      "id": "td4c_d3e9",
+      "x": 2561,
+      "y": 85.5,
+      "net": "CELL_0_2",
+      "padNumber": "1",
+      "designator": "D3",
+      "name": "1N4148",
+      "componentId": "td4c_d3"
+    },
+    {
+      "id": "td4c_d3e10",
+      "x": 2561,
+      "y": 396.5,
+      "net": "ROM_COL2",
+      "padNumber": "2",
+      "designator": "D3",
+      "name": "1N4148",
+      "componentId": "td4c_d3"
+    },
+    {
+      "id": "td4c_d30e9",
+      "x": 5587,
+      "y": 85.5,
+      "net": "CELL_3_5",
+      "padNumber": "1",
+      "designator": "D30",
+      "name": "1N4148",
+      "componentId": "td4c_d30"
+    },
+    {
+      "id": "td4c_d30e10",
+      "x": 5587,
+      "y": 396.5,
+      "net": "ROM_COL5",
+      "padNumber": "2",
+      "designator": "D30",
+      "name": "1N4148",
+      "componentId": "td4c_d30"
+    },
+    {
+      "id": "td4c_d31e9",
+      "x": 5686,
+      "y": 85.5,
+      "net": "CELL_3_6",
+      "padNumber": "1",
+      "designator": "D31",
+      "name": "1N4148",
+      "componentId": "td4c_d31"
+    },
+    {
+      "id": "td4c_d31e10",
+      "x": 5686,
+      "y": 396.5,
+      "net": "ROM_COL6",
+      "padNumber": "2",
+      "designator": "D31",
+      "name": "1N4148",
+      "componentId": "td4c_d31"
+    },
+    {
+      "id": "td4c_d32e9",
+      "x": 5787,
+      "y": 85.5,
+      "net": "CELL_3_7",
+      "padNumber": "1",
+      "designator": "D32",
+      "name": "1N4148",
+      "componentId": "td4c_d32"
+    },
+    {
+      "id": "td4c_d32e10",
+      "x": 5787,
+      "y": 396.5,
+      "net": "ROM_COL7",
+      "padNumber": "2",
+      "designator": "D32",
+      "name": "1N4148",
+      "componentId": "td4c_d32"
+    },
+    {
+      "id": "td4c_d33e9",
+      "x": 2361,
+      "y": 983.5,
+      "net": "CELL_4_0",
+      "padNumber": "1",
+      "designator": "D33",
+      "name": "1N4148",
+      "componentId": "td4c_d33"
+    },
+    {
+      "id": "td4c_d33e10",
+      "x": 2361,
+      "y": 1294.5,
+      "net": "ROM_COL0",
+      "padNumber": "2",
+      "designator": "D33",
+      "name": "1N4148",
+      "componentId": "td4c_d33"
+    },
+    {
+      "id": "td4c_d34e9",
+      "x": 2462,
+      "y": 983.5,
+      "net": "CELL_4_1",
+      "padNumber": "1",
+      "designator": "D34",
+      "name": "1N4148",
+      "componentId": "td4c_d34"
+    },
+    {
+      "id": "td4c_d34e10",
+      "x": 2462,
+      "y": 1294.5,
+      "net": "ROM_COL1",
+      "padNumber": "2",
+      "designator": "D34",
+      "name": "1N4148",
+      "componentId": "td4c_d34"
+    },
+    {
+      "id": "td4c_d35e9",
+      "x": 2561,
+      "y": 983.5,
+      "net": "CELL_4_2",
+      "padNumber": "1",
+      "designator": "D35",
+      "name": "1N4148",
+      "componentId": "td4c_d35"
+    },
+    {
+      "id": "td4c_d35e10",
+      "x": 2561,
+      "y": 1294.5,
+      "net": "ROM_COL2",
+      "padNumber": "2",
+      "designator": "D35",
+      "name": "1N4148",
+      "componentId": "td4c_d35"
+    },
+    {
+      "id": "td4c_d36e9",
+      "x": 2662,
+      "y": 983.5,
+      "net": "CELL_4_3",
+      "padNumber": "1",
+      "designator": "D36",
+      "name": "1N4148",
+      "componentId": "td4c_d36"
+    },
+    {
+      "id": "td4c_d36e10",
+      "x": 2662,
+      "y": 1294.5,
+      "net": "ROM_COL3",
+      "padNumber": "2",
+      "designator": "D36",
+      "name": "1N4148",
+      "componentId": "td4c_d36"
+    },
+    {
+      "id": "td4c_d37e9",
+      "x": 2761,
+      "y": 983.5,
+      "net": "CELL_4_4",
+      "padNumber": "1",
+      "designator": "D37",
+      "name": "1N4148",
+      "componentId": "td4c_d37"
+    },
+    {
+      "id": "td4c_d37e10",
+      "x": 2761,
+      "y": 1294.5,
+      "net": "ROM_COL4",
+      "padNumber": "2",
+      "designator": "D37",
+      "name": "1N4148",
+      "componentId": "td4c_d37"
+    },
+    {
+      "id": "td4c_d38e9",
+      "x": 2862,
+      "y": 983.5,
+      "net": "CELL_4_5",
+      "padNumber": "1",
+      "designator": "D38",
+      "name": "1N4148",
+      "componentId": "td4c_d38"
+    },
+    {
+      "id": "td4c_d38e10",
+      "x": 2862,
+      "y": 1294.5,
+      "net": "ROM_COL5",
+      "padNumber": "2",
+      "designator": "D38",
+      "name": "1N4148",
+      "componentId": "td4c_d38"
+    },
+    {
+      "id": "td4c_d39e9",
+      "x": 2961,
+      "y": 983.5,
+      "net": "CELL_4_6",
+      "padNumber": "1",
+      "designator": "D39",
+      "name": "1N4148",
+      "componentId": "td4c_d39"
+    },
+    {
+      "id": "td4c_d39e10",
+      "x": 2961,
+      "y": 1294.5,
+      "net": "ROM_COL6",
+      "padNumber": "2",
+      "designator": "D39",
+      "name": "1N4148",
+      "componentId": "td4c_d39"
+    },
+    {
+      "id": "td4c_d4e9",
+      "x": 2662,
+      "y": 85.5,
+      "net": "CELL_0_3",
+      "padNumber": "1",
+      "designator": "D4",
+      "name": "1N4148",
+      "componentId": "td4c_d4"
+    },
+    {
+      "id": "td4c_d4e10",
+      "x": 2662,
+      "y": 396.5,
+      "net": "ROM_COL3",
+      "padNumber": "2",
+      "designator": "D4",
+      "name": "1N4148",
+      "componentId": "td4c_d4"
+    },
+    {
+      "id": "td4c_d40e9",
+      "x": 3061,
+      "y": 983.5,
+      "net": "CELL_4_7",
+      "padNumber": "1",
+      "designator": "D40",
+      "name": "1N4148",
+      "componentId": "td4c_d40"
+    },
+    {
+      "id": "td4c_d40e10",
+      "x": 3061,
+      "y": 1294.5,
+      "net": "ROM_COL7",
+      "padNumber": "2",
+      "designator": "D40",
+      "name": "1N4148",
+      "componentId": "td4c_d40"
+    },
+    {
+      "id": "td4c_d41e9",
+      "x": 3270,
+      "y": 983.5,
+      "net": "CELL_5_0",
+      "padNumber": "1",
+      "designator": "D41",
+      "name": "1N4148",
+      "componentId": "td4c_d41"
+    },
+    {
+      "id": "td4c_d41e10",
+      "x": 3270,
+      "y": 1294.5,
+      "net": "ROM_COL0",
+      "padNumber": "2",
+      "designator": "D41",
+      "name": "1N4148",
+      "componentId": "td4c_d41"
+    },
+    {
+      "id": "td4c_d42e9",
+      "x": 3369,
+      "y": 983.5,
+      "net": "CELL_5_1",
+      "padNumber": "1",
+      "designator": "D42",
+      "name": "1N4148",
+      "componentId": "td4c_d42"
+    },
+    {
+      "id": "td4c_d42e10",
+      "x": 3369,
+      "y": 1294.5,
+      "net": "ROM_COL1",
+      "padNumber": "2",
+      "designator": "D42",
+      "name": "1N4148",
+      "componentId": "td4c_d42"
+    },
+    {
+      "id": "td4c_d43e9",
+      "x": 3470,
+      "y": 983.5,
+      "net": "CELL_5_2",
+      "padNumber": "1",
+      "designator": "D43",
+      "name": "1N4148",
+      "componentId": "td4c_d43"
+    },
+    {
+      "id": "td4c_d43e10",
+      "x": 3470,
+      "y": 1294.5,
+      "net": "ROM_COL2",
+      "padNumber": "2",
+      "designator": "D43",
+      "name": "1N4148",
+      "componentId": "td4c_d43"
+    },
+    {
+      "id": "td4c_d44e9",
+      "x": 3569,
+      "y": 983.5,
+      "net": "CELL_5_3",
+      "padNumber": "1",
+      "designator": "D44",
+      "name": "1N4148",
+      "componentId": "td4c_d44"
+    },
+    {
+      "id": "td4c_d44e10",
+      "x": 3569,
+      "y": 1294.5,
+      "net": "ROM_COL3",
+      "padNumber": "2",
+      "designator": "D44",
+      "name": "1N4148",
+      "componentId": "td4c_d44"
+    },
+    {
+      "id": "td4c_d45e9",
+      "x": 3670,
+      "y": 983.5,
+      "net": "CELL_5_4",
+      "padNumber": "1",
+      "designator": "D45",
+      "name": "1N4148",
+      "componentId": "td4c_d45"
+    },
+    {
+      "id": "td4c_d45e10",
+      "x": 3670,
+      "y": 1294.5,
+      "net": "ROM_COL4",
+      "padNumber": "2",
+      "designator": "D45",
+      "name": "1N4148",
+      "componentId": "td4c_d45"
+    },
+    {
+      "id": "td4c_d46e9",
+      "x": 3769,
+      "y": 983.5,
+      "net": "CELL_5_5",
+      "padNumber": "1",
+      "designator": "D46",
+      "name": "1N4148",
+      "componentId": "td4c_d46"
+    },
+    {
+      "id": "td4c_d46e10",
+      "x": 3769,
+      "y": 1294.5,
+      "net": "ROM_COL5",
+      "padNumber": "2",
+      "designator": "D46",
+      "name": "1N4148",
+      "componentId": "td4c_d46"
+    },
+    {
+      "id": "td4c_d47e9",
+      "x": 3870,
+      "y": 983.5,
+      "net": "CELL_5_6",
+      "padNumber": "1",
+      "designator": "D47",
+      "name": "1N4148",
+      "componentId": "td4c_d47"
+    },
+    {
+      "id": "td4c_d47e10",
+      "x": 3870,
+      "y": 1294.5,
+      "net": "ROM_COL6",
+      "padNumber": "2",
+      "designator": "D47",
+      "name": "1N4148",
+      "componentId": "td4c_d47"
+    },
+    {
+      "id": "td4c_d48e9",
+      "x": 3969,
+      "y": 983.5,
+      "net": "CELL_5_7",
+      "padNumber": "1",
+      "designator": "D48",
+      "name": "1N4148",
+      "componentId": "td4c_d48"
+    },
+    {
+      "id": "td4c_d48e10",
+      "x": 3969,
+      "y": 1294.5,
+      "net": "ROM_COL7",
+      "padNumber": "2",
+      "designator": "D48",
+      "name": "1N4148",
+      "componentId": "td4c_d48"
+    },
+    {
+      "id": "td4c_d49e9",
+      "x": 4179,
+      "y": 983.5,
+      "net": "CELL_6_0",
+      "padNumber": "1",
+      "designator": "D49",
+      "name": "1N4148",
+      "componentId": "td4c_d49"
+    },
+    {
+      "id": "td4c_d49e10",
+      "x": 4179,
+      "y": 1294.5,
+      "net": "ROM_COL0",
+      "padNumber": "2",
+      "designator": "D49",
+      "name": "1N4148",
+      "componentId": "td4c_d49"
+    },
+    {
+      "id": "td4c_d5e9",
+      "x": 2761,
+      "y": 85.5,
+      "net": "CELL_0_4",
+      "padNumber": "1",
+      "designator": "D5",
+      "name": "1N4148",
+      "componentId": "td4c_d5"
+    },
+    {
+      "id": "td4c_d5e10",
+      "x": 2761,
+      "y": 396.5,
+      "net": "ROM_COL4",
+      "padNumber": "2",
+      "designator": "D5",
+      "name": "1N4148",
+      "componentId": "td4c_d5"
+    },
+    {
+      "id": "td4c_d50e9",
+      "x": 4278,
+      "y": 983.5,
+      "net": "CELL_6_1",
+      "padNumber": "1",
+      "designator": "D50",
+      "name": "1N4148",
+      "componentId": "td4c_d50"
+    },
+    {
+      "id": "td4c_d50e10",
+      "x": 4278,
+      "y": 1294.5,
+      "net": "ROM_COL1",
+      "padNumber": "2",
+      "designator": "D50",
+      "name": "1N4148",
+      "componentId": "td4c_d50"
+    },
+    {
+      "id": "td4c_d51e9",
+      "x": 4379,
+      "y": 983.5,
+      "net": "CELL_6_2",
+      "padNumber": "1",
+      "designator": "D51",
+      "name": "1N4148",
+      "componentId": "td4c_d51"
+    },
+    {
+      "id": "td4c_d51e10",
+      "x": 4379,
+      "y": 1294.5,
+      "net": "ROM_COL2",
+      "padNumber": "2",
+      "designator": "D51",
+      "name": "1N4148",
+      "componentId": "td4c_d51"
+    },
+    {
+      "id": "td4c_d52e9",
+      "x": 4478,
+      "y": 983.5,
+      "net": "CELL_6_3",
+      "padNumber": "1",
+      "designator": "D52",
+      "name": "1N4148",
+      "componentId": "td4c_d52"
+    },
+    {
+      "id": "td4c_d52e10",
+      "x": 4478,
+      "y": 1294.5,
+      "net": "ROM_COL3",
+      "padNumber": "2",
+      "designator": "D52",
+      "name": "1N4148",
+      "componentId": "td4c_d52"
+    },
+    {
+      "id": "td4c_d53e9",
+      "x": 4576,
+      "y": 983.5,
+      "net": "CELL_6_4",
+      "padNumber": "1",
+      "designator": "D53",
+      "name": "1N4148",
+      "componentId": "td4c_d53"
+    },
+    {
+      "id": "td4c_d53e10",
+      "x": 4576,
+      "y": 1294.5,
+      "net": "ROM_COL4",
+      "padNumber": "2",
+      "designator": "D53",
+      "name": "1N4148",
+      "componentId": "td4c_d53"
+    },
+    {
+      "id": "td4c_d54e9",
+      "x": 4678,
+      "y": 983.5,
+      "net": "CELL_6_5",
+      "padNumber": "1",
+      "designator": "D54",
+      "name": "1N4148",
+      "componentId": "td4c_d54"
+    },
+    {
+      "id": "td4c_d54e10",
+      "x": 4678,
+      "y": 1294.5,
+      "net": "ROM_COL5",
+      "padNumber": "2",
+      "designator": "D54",
+      "name": "1N4148",
+      "componentId": "td4c_d54"
+    },
+    {
+      "id": "td4c_d55e9",
+      "x": 4776,
+      "y": 983.5,
+      "net": "CELL_6_6",
+      "padNumber": "1",
+      "designator": "D55",
+      "name": "1N4148",
+      "componentId": "td4c_d55"
+    },
+    {
+      "id": "td4c_d55e10",
+      "x": 4776,
+      "y": 1294.5,
+      "net": "ROM_COL6",
+      "padNumber": "2",
+      "designator": "D55",
+      "name": "1N4148",
+      "componentId": "td4c_d55"
+    },
+    {
+      "id": "td4c_d56e9",
+      "x": 4878,
+      "y": 983.5,
+      "net": "CELL_6_7",
+      "padNumber": "1",
+      "designator": "D56",
+      "name": "1N4148",
+      "componentId": "td4c_d56"
+    },
+    {
+      "id": "td4c_d56e10",
+      "x": 4878,
+      "y": 1294.5,
+      "net": "ROM_COL7",
+      "padNumber": "2",
+      "designator": "D56",
+      "name": "1N4148",
+      "componentId": "td4c_d56"
+    },
+    {
+      "id": "td4c_d57e9",
+      "x": 5086,
+      "y": 983.5,
+      "net": "CELL_7_0",
+      "padNumber": "1",
+      "designator": "D57",
+      "name": "1N4148",
+      "componentId": "td4c_d57"
+    },
+    {
+      "id": "td4c_d57e10",
+      "x": 5086,
+      "y": 1294.5,
+      "net": "ROM_COL0",
+      "padNumber": "2",
+      "designator": "D57",
+      "name": "1N4148",
+      "componentId": "td4c_d57"
+    },
+    {
+      "id": "td4c_d58e9",
+      "x": 5187,
+      "y": 983.5,
+      "net": "CELL_7_1",
+      "padNumber": "1",
+      "designator": "D58",
+      "name": "1N4148",
+      "componentId": "td4c_d58"
+    },
+    {
+      "id": "td4c_d58e10",
+      "x": 5187,
+      "y": 1294.5,
+      "net": "ROM_COL1",
+      "padNumber": "2",
+      "designator": "D58",
+      "name": "1N4148",
+      "componentId": "td4c_d58"
+    },
+    {
+      "id": "td4c_d59e9",
+      "x": 5286,
+      "y": 983.5,
+      "net": "CELL_7_2",
+      "padNumber": "1",
+      "designator": "D59",
+      "name": "1N4148",
+      "componentId": "td4c_d59"
+    },
+    {
+      "id": "td4c_d59e10",
+      "x": 5286,
+      "y": 1294.5,
+      "net": "ROM_COL2",
+      "padNumber": "2",
+      "designator": "D59",
+      "name": "1N4148",
+      "componentId": "td4c_d59"
+    },
+    {
+      "id": "td4c_d6e9",
+      "x": 2862,
+      "y": 85.5,
+      "net": "CELL_0_5",
+      "padNumber": "1",
+      "designator": "D6",
+      "name": "1N4148",
+      "componentId": "td4c_d6"
+    },
+    {
+      "id": "td4c_d6e10",
+      "x": 2862,
+      "y": 396.5,
+      "net": "ROM_COL5",
+      "padNumber": "2",
+      "designator": "D6",
+      "name": "1N4148",
+      "componentId": "td4c_d6"
+    },
+    {
+      "id": "td4c_d60e9",
+      "x": 5387,
+      "y": 983.5,
+      "net": "CELL_7_3",
+      "padNumber": "1",
+      "designator": "D60",
+      "name": "1N4148",
+      "componentId": "td4c_d60"
+    },
+    {
+      "id": "td4c_d60e10",
+      "x": 5387,
+      "y": 1294.5,
+      "net": "ROM_COL3",
+      "padNumber": "2",
+      "designator": "D60",
+      "name": "1N4148",
+      "componentId": "td4c_d60"
+    },
+    {
+      "id": "td4c_d61e9",
+      "x": 5486,
+      "y": 983.5,
+      "net": "CELL_7_4",
+      "padNumber": "1",
+      "designator": "D61",
+      "name": "1N4148",
+      "componentId": "td4c_d61"
+    },
+    {
+      "id": "td4c_d61e10",
+      "x": 5486,
+      "y": 1294.5,
+      "net": "ROM_COL4",
+      "padNumber": "2",
+      "designator": "D61",
+      "name": "1N4148",
+      "componentId": "td4c_d61"
+    },
+    {
+      "id": "td4c_d62e9",
+      "x": 5587,
+      "y": 983.5,
+      "net": "CELL_7_5",
+      "padNumber": "1",
+      "designator": "D62",
+      "name": "1N4148",
+      "componentId": "td4c_d62"
+    },
+    {
+      "id": "td4c_d62e10",
+      "x": 5587,
+      "y": 1294.5,
+      "net": "ROM_COL5",
+      "padNumber": "2",
+      "designator": "D62",
+      "name": "1N4148",
+      "componentId": "td4c_d62"
+    },
+    {
+      "id": "td4c_d63e9",
+      "x": 5686,
+      "y": 983.5,
+      "net": "CELL_7_6",
+      "padNumber": "1",
+      "designator": "D63",
+      "name": "1N4148",
+      "componentId": "td4c_d63"
+    },
+    {
+      "id": "td4c_d63e10",
+      "x": 5686,
+      "y": 1294.5,
+      "net": "ROM_COL6",
+      "padNumber": "2",
+      "designator": "D63",
+      "name": "1N4148",
+      "componentId": "td4c_d63"
+    },
+    {
+      "id": "td4c_d64e9",
+      "x": 5787,
+      "y": 983.5,
+      "net": "CELL_7_7",
+      "padNumber": "1",
+      "designator": "D64",
+      "name": "1N4148",
+      "componentId": "td4c_d64"
+    },
+    {
+      "id": "td4c_d64e10",
+      "x": 5787,
+      "y": 1294.5,
+      "net": "ROM_COL7",
+      "padNumber": "2",
+      "designator": "D64",
+      "name": "1N4148",
+      "componentId": "td4c_d64"
+    },
+    {
+      "id": "td4c_d65e9",
+      "x": 2361,
+      "y": 1881.5,
+      "net": "CELL_8_0",
+      "padNumber": "1",
+      "designator": "D65",
+      "name": "1N4148",
+      "componentId": "td4c_d65"
+    },
+    {
+      "id": "td4c_d65e10",
+      "x": 2361,
+      "y": 2192.5,
+      "net": "ROM_COL0",
+      "padNumber": "2",
+      "designator": "D65",
+      "name": "1N4148",
+      "componentId": "td4c_d65"
+    },
+    {
+      "id": "td4c_d66e9",
+      "x": 2462,
+      "y": 1881.5,
+      "net": "CELL_8_1",
+      "padNumber": "1",
+      "designator": "D66",
+      "name": "1N4148",
+      "componentId": "td4c_d66"
+    },
+    {
+      "id": "td4c_d66e10",
+      "x": 2462,
+      "y": 2192.5,
+      "net": "ROM_COL1",
+      "padNumber": "2",
+      "designator": "D66",
+      "name": "1N4148",
+      "componentId": "td4c_d66"
+    },
+    {
+      "id": "td4c_d67e9",
+      "x": 2561,
+      "y": 1881.5,
+      "net": "CELL_8_2",
+      "padNumber": "1",
+      "designator": "D67",
+      "name": "1N4148",
+      "componentId": "td4c_d67"
+    },
+    {
+      "id": "td4c_d67e10",
+      "x": 2561,
+      "y": 2192.5,
+      "net": "ROM_COL2",
+      "padNumber": "2",
+      "designator": "D67",
+      "name": "1N4148",
+      "componentId": "td4c_d67"
+    },
+    {
+      "id": "td4c_d68e9",
+      "x": 2662,
+      "y": 1881.5,
+      "net": "CELL_8_3",
+      "padNumber": "1",
+      "designator": "D68",
+      "name": "1N4148",
+      "componentId": "td4c_d68"
+    },
+    {
+      "id": "td4c_d68e10",
+      "x": 2662,
+      "y": 2192.5,
+      "net": "ROM_COL3",
+      "padNumber": "2",
+      "designator": "D68",
+      "name": "1N4148",
+      "componentId": "td4c_d68"
+    },
+    {
+      "id": "td4c_d69e9",
+      "x": 2761,
+      "y": 1881.5,
+      "net": "CELL_8_4",
+      "padNumber": "1",
+      "designator": "D69",
+      "name": "1N4148",
+      "componentId": "td4c_d69"
+    },
+    {
+      "id": "td4c_d69e10",
+      "x": 2761,
+      "y": 2192.5,
+      "net": "ROM_COL4",
+      "padNumber": "2",
+      "designator": "D69",
+      "name": "1N4148",
+      "componentId": "td4c_d69"
+    },
+    {
+      "id": "td4c_d7e9",
+      "x": 2961,
+      "y": 85.5,
+      "net": "CELL_0_6",
+      "padNumber": "1",
+      "designator": "D7",
+      "name": "1N4148",
+      "componentId": "td4c_d7"
+    },
+    {
+      "id": "td4c_d7e10",
+      "x": 2961,
+      "y": 396.5,
+      "net": "ROM_COL6",
+      "padNumber": "2",
+      "designator": "D7",
+      "name": "1N4148",
+      "componentId": "td4c_d7"
+    },
+    {
+      "id": "td4c_d70e9",
+      "x": 2862,
+      "y": 1881.5,
+      "net": "CELL_8_5",
+      "padNumber": "1",
+      "designator": "D70",
+      "name": "1N4148",
+      "componentId": "td4c_d70"
+    },
+    {
+      "id": "td4c_d70e10",
+      "x": 2862,
+      "y": 2192.5,
+      "net": "ROM_COL5",
+      "padNumber": "2",
+      "designator": "D70",
+      "name": "1N4148",
+      "componentId": "td4c_d70"
+    },
+    {
+      "id": "td4c_d71e9",
+      "x": 2961,
+      "y": 1881.5,
+      "net": "CELL_8_6",
+      "padNumber": "1",
+      "designator": "D71",
+      "name": "1N4148",
+      "componentId": "td4c_d71"
+    },
+    {
+      "id": "td4c_d71e10",
+      "x": 2961,
+      "y": 2192.5,
+      "net": "ROM_COL6",
+      "padNumber": "2",
+      "designator": "D71",
+      "name": "1N4148",
+      "componentId": "td4c_d71"
+    },
+    {
+      "id": "td4c_d72e9",
+      "x": 3061,
+      "y": 1881.5,
+      "net": "CELL_8_7",
+      "padNumber": "1",
+      "designator": "D72",
+      "name": "1N4148",
+      "componentId": "td4c_d72"
+    },
+    {
+      "id": "td4c_d72e10",
+      "x": 3061,
+      "y": 2192.5,
+      "net": "ROM_COL7",
+      "padNumber": "2",
+      "designator": "D72",
+      "name": "1N4148",
+      "componentId": "td4c_d72"
+    },
+    {
+      "id": "td4c_d73e9",
+      "x": 3270,
+      "y": 1881.5,
+      "net": "CELL_9_0",
+      "padNumber": "1",
+      "designator": "D73",
+      "name": "1N4148",
+      "componentId": "td4c_d73"
+    },
+    {
+      "id": "td4c_d73e10",
+      "x": 3270,
+      "y": 2192.5,
+      "net": "ROM_COL0",
+      "padNumber": "2",
+      "designator": "D73",
+      "name": "1N4148",
+      "componentId": "td4c_d73"
+    },
+    {
+      "id": "td4c_d74e9",
+      "x": 3369,
+      "y": 1881.5,
+      "net": "CELL_9_1",
+      "padNumber": "1",
+      "designator": "D74",
+      "name": "1N4148",
+      "componentId": "td4c_d74"
+    },
+    {
+      "id": "td4c_d74e10",
+      "x": 3369,
+      "y": 2192.5,
+      "net": "ROM_COL1",
+      "padNumber": "2",
+      "designator": "D74",
+      "name": "1N4148",
+      "componentId": "td4c_d74"
+    },
+    {
+      "id": "td4c_d75e9",
+      "x": 3470,
+      "y": 1881.5,
+      "net": "CELL_9_2",
+      "padNumber": "1",
+      "designator": "D75",
+      "name": "1N4148",
+      "componentId": "td4c_d75"
+    },
+    {
+      "id": "td4c_d75e10",
+      "x": 3470,
+      "y": 2192.5,
+      "net": "ROM_COL2",
+      "padNumber": "2",
+      "designator": "D75",
+      "name": "1N4148",
+      "componentId": "td4c_d75"
+    },
+    {
+      "id": "td4c_d76e9",
+      "x": 3569,
+      "y": 1881.5,
+      "net": "CELL_9_3",
+      "padNumber": "1",
+      "designator": "D76",
+      "name": "1N4148",
+      "componentId": "td4c_d76"
+    },
+    {
+      "id": "td4c_d76e10",
+      "x": 3569,
+      "y": 2192.5,
+      "net": "ROM_COL3",
+      "padNumber": "2",
+      "designator": "D76",
+      "name": "1N4148",
+      "componentId": "td4c_d76"
+    },
+    {
+      "id": "td4c_d77e9",
+      "x": 3670,
+      "y": 1881.5,
+      "net": "CELL_9_4",
+      "padNumber": "1",
+      "designator": "D77",
+      "name": "1N4148",
+      "componentId": "td4c_d77"
+    },
+    {
+      "id": "td4c_d77e10",
+      "x": 3670,
+      "y": 2192.5,
+      "net": "ROM_COL4",
+      "padNumber": "2",
+      "designator": "D77",
+      "name": "1N4148",
+      "componentId": "td4c_d77"
+    },
+    {
+      "id": "td4c_d78e9",
+      "x": 3769,
+      "y": 1881.5,
+      "net": "CELL_9_5",
+      "padNumber": "1",
+      "designator": "D78",
+      "name": "1N4148",
+      "componentId": "td4c_d78"
+    },
+    {
+      "id": "td4c_d78e10",
+      "x": 3769,
+      "y": 2192.5,
+      "net": "ROM_COL5",
+      "padNumber": "2",
+      "designator": "D78",
+      "name": "1N4148",
+      "componentId": "td4c_d78"
+    },
+    {
+      "id": "td4c_d79e9",
+      "x": 3870,
+      "y": 1881.5,
+      "net": "CELL_9_6",
+      "padNumber": "1",
+      "designator": "D79",
+      "name": "1N4148",
+      "componentId": "td4c_d79"
+    },
+    {
+      "id": "td4c_d79e10",
+      "x": 3870,
+      "y": 2192.5,
+      "net": "ROM_COL6",
+      "padNumber": "2",
+      "designator": "D79",
+      "name": "1N4148",
+      "componentId": "td4c_d79"
+    },
+    {
+      "id": "td4c_d8e9",
+      "x": 3061,
+      "y": 85.5,
+      "net": "CELL_0_7",
+      "padNumber": "1",
+      "designator": "D8",
+      "name": "1N4148",
+      "componentId": "td4c_d8"
+    },
+    {
+      "id": "td4c_d8e10",
+      "x": 3061,
+      "y": 396.5,
+      "net": "ROM_COL7",
+      "padNumber": "2",
+      "designator": "D8",
+      "name": "1N4148",
+      "componentId": "td4c_d8"
+    },
+    {
+      "id": "td4c_d80e9",
+      "x": 3969,
+      "y": 1881.5,
+      "net": "CELL_9_7",
+      "padNumber": "1",
+      "designator": "D80",
+      "name": "1N4148",
+      "componentId": "td4c_d80"
+    },
+    {
+      "id": "td4c_d80e10",
+      "x": 3969,
+      "y": 2192.5,
+      "net": "ROM_COL7",
+      "padNumber": "2",
+      "designator": "D80",
+      "name": "1N4148",
+      "componentId": "td4c_d80"
+    },
+    {
+      "id": "td4c_d81e9",
+      "x": 4179,
+      "y": 1881.5,
+      "net": "CELL_10_0",
+      "padNumber": "1",
+      "designator": "D81",
+      "name": "1N4148",
+      "componentId": "td4c_d81"
+    },
+    {
+      "id": "td4c_d81e10",
+      "x": 4179,
+      "y": 2192.5,
+      "net": "ROM_COL0",
+      "padNumber": "2",
+      "designator": "D81",
+      "name": "1N4148",
+      "componentId": "td4c_d81"
+    },
+    {
+      "id": "td4c_d82e9",
+      "x": 4278,
+      "y": 1881.5,
+      "net": "CELL_10_1",
+      "padNumber": "1",
+      "designator": "D82",
+      "name": "1N4148",
+      "componentId": "td4c_d82"
+    },
+    {
+      "id": "td4c_d82e10",
+      "x": 4278,
+      "y": 2192.5,
+      "net": "ROM_COL1",
+      "padNumber": "2",
+      "designator": "D82",
+      "name": "1N4148",
+      "componentId": "td4c_d82"
+    },
+    {
+      "id": "td4c_d83e9",
+      "x": 4379,
+      "y": 1881.5,
+      "net": "CELL_10_2",
+      "padNumber": "1",
+      "designator": "D83",
+      "name": "1N4148",
+      "componentId": "td4c_d83"
+    },
+    {
+      "id": "td4c_d83e10",
+      "x": 4379,
+      "y": 2192.5,
+      "net": "ROM_COL2",
+      "padNumber": "2",
+      "designator": "D83",
+      "name": "1N4148",
+      "componentId": "td4c_d83"
+    },
+    {
+      "id": "td4c_d84e9",
+      "x": 4478,
+      "y": 1881.5,
+      "net": "CELL_10_3",
+      "padNumber": "1",
+      "designator": "D84",
+      "name": "1N4148",
+      "componentId": "td4c_d84"
+    },
+    {
+      "id": "td4c_d84e10",
+      "x": 4478,
+      "y": 2192.5,
+      "net": "ROM_COL3",
+      "padNumber": "2",
+      "designator": "D84",
+      "name": "1N4148",
+      "componentId": "td4c_d84"
+    },
+    {
+      "id": "td4c_d85e9",
+      "x": 4576,
+      "y": 1881.5,
+      "net": "CELL_10_4",
+      "padNumber": "1",
+      "designator": "D85",
+      "name": "1N4148",
+      "componentId": "td4c_d85"
+    },
+    {
+      "id": "td4c_d85e10",
+      "x": 4576,
+      "y": 2192.5,
+      "net": "ROM_COL4",
+      "padNumber": "2",
+      "designator": "D85",
+      "name": "1N4148",
+      "componentId": "td4c_d85"
+    },
+    {
+      "id": "td4c_d86e9",
+      "x": 4678,
+      "y": 1881.5,
+      "net": "CELL_10_5",
+      "padNumber": "1",
+      "designator": "D86",
+      "name": "1N4148",
+      "componentId": "td4c_d86"
+    },
+    {
+      "id": "td4c_d86e10",
+      "x": 4678,
+      "y": 2192.5,
+      "net": "ROM_COL5",
+      "padNumber": "2",
+      "designator": "D86",
+      "name": "1N4148",
+      "componentId": "td4c_d86"
+    },
+    {
+      "id": "td4c_d87e9",
+      "x": 4776,
+      "y": 1881.5,
+      "net": "CELL_10_6",
+      "padNumber": "1",
+      "designator": "D87",
+      "name": "1N4148",
+      "componentId": "td4c_d87"
+    },
+    {
+      "id": "td4c_d87e10",
+      "x": 4776,
+      "y": 2192.5,
+      "net": "ROM_COL6",
+      "padNumber": "2",
+      "designator": "D87",
+      "name": "1N4148",
+      "componentId": "td4c_d87"
+    },
+    {
+      "id": "td4c_d88e9",
+      "x": 4878,
+      "y": 1881.5,
+      "net": "CELL_10_7",
+      "padNumber": "1",
+      "designator": "D88",
+      "name": "1N4148",
+      "componentId": "td4c_d88"
+    },
+    {
+      "id": "td4c_d88e10",
+      "x": 4878,
+      "y": 2192.5,
+      "net": "ROM_COL7",
+      "padNumber": "2",
+      "designator": "D88",
+      "name": "1N4148",
+      "componentId": "td4c_d88"
+    },
+    {
+      "id": "td4c_d89e9",
+      "x": 5086,
+      "y": 1881.5,
+      "net": "CELL_11_0",
+      "padNumber": "1",
+      "designator": "D89",
+      "name": "1N4148",
+      "componentId": "td4c_d89"
+    },
+    {
+      "id": "td4c_d89e10",
+      "x": 5086,
+      "y": 2192.5,
+      "net": "ROM_COL0",
+      "padNumber": "2",
+      "designator": "D89",
+      "name": "1N4148",
+      "componentId": "td4c_d89"
+    },
+    {
+      "id": "td4c_d9e9",
+      "x": 3270,
+      "y": 85.5,
+      "net": "CELL_1_0",
+      "padNumber": "1",
+      "designator": "D9",
+      "name": "1N4148",
+      "componentId": "td4c_d9"
+    },
+    {
+      "id": "td4c_d9e10",
+      "x": 3270,
+      "y": 396.5,
+      "net": "ROM_COL0",
+      "padNumber": "2",
+      "designator": "D9",
+      "name": "1N4148",
+      "componentId": "td4c_d9"
+    },
+    {
+      "id": "td4c_d90e9",
+      "x": 5187,
+      "y": 1881.5,
+      "net": "CELL_11_1",
+      "padNumber": "1",
+      "designator": "D90",
+      "name": "1N4148",
+      "componentId": "td4c_d90"
+    },
+    {
+      "id": "td4c_d90e10",
+      "x": 5187,
+      "y": 2192.5,
+      "net": "ROM_COL1",
+      "padNumber": "2",
+      "designator": "D90",
+      "name": "1N4148",
+      "componentId": "td4c_d90"
+    },
+    {
+      "id": "td4c_d91e9",
+      "x": 5286,
+      "y": 1881.5,
+      "net": "CELL_11_2",
+      "padNumber": "1",
+      "designator": "D91",
+      "name": "1N4148",
+      "componentId": "td4c_d91"
+    },
+    {
+      "id": "td4c_d91e10",
+      "x": 5286,
+      "y": 2192.5,
+      "net": "ROM_COL2",
+      "padNumber": "2",
+      "designator": "D91",
+      "name": "1N4148",
+      "componentId": "td4c_d91"
+    },
+    {
+      "id": "td4c_d92e9",
+      "x": 5387,
+      "y": 1881.5,
+      "net": "CELL_11_3",
+      "padNumber": "1",
+      "designator": "D92",
+      "name": "1N4148",
+      "componentId": "td4c_d92"
+    },
+    {
+      "id": "td4c_d92e10",
+      "x": 5387,
+      "y": 2192.5,
+      "net": "ROM_COL3",
+      "padNumber": "2",
+      "designator": "D92",
+      "name": "1N4148",
+      "componentId": "td4c_d92"
+    },
+    {
+      "id": "td4c_d93e9",
+      "x": 5486,
+      "y": 1881.5,
+      "net": "CELL_11_4",
+      "padNumber": "1",
+      "designator": "D93",
+      "name": "1N4148",
+      "componentId": "td4c_d93"
+    },
+    {
+      "id": "td4c_d93e10",
+      "x": 5486,
+      "y": 2192.5,
+      "net": "ROM_COL4",
+      "padNumber": "2",
+      "designator": "D93",
+      "name": "1N4148",
+      "componentId": "td4c_d93"
+    },
+    {
+      "id": "td4c_d94e9",
+      "x": 5587,
+      "y": 1881.5,
+      "net": "CELL_11_5",
+      "padNumber": "1",
+      "designator": "D94",
+      "name": "1N4148",
+      "componentId": "td4c_d94"
+    },
+    {
+      "id": "td4c_d94e10",
+      "x": 5587,
+      "y": 2192.5,
+      "net": "ROM_COL5",
+      "padNumber": "2",
+      "designator": "D94",
+      "name": "1N4148",
+      "componentId": "td4c_d94"
+    },
+    {
+      "id": "td4c_d95e9",
+      "x": 5686,
+      "y": 1881.5,
+      "net": "CELL_11_6",
+      "padNumber": "1",
+      "designator": "D95",
+      "name": "1N4148",
+      "componentId": "td4c_d95"
+    },
+    {
+      "id": "td4c_d95e10",
+      "x": 5686,
+      "y": 2192.5,
+      "net": "ROM_COL6",
+      "padNumber": "2",
+      "designator": "D95",
+      "name": "1N4148",
+      "componentId": "td4c_d95"
+    },
+    {
+      "id": "td4c_d96e9",
+      "x": 5787,
+      "y": 1881.5,
+      "net": "CELL_11_7",
+      "padNumber": "1",
+      "designator": "D96",
+      "name": "1N4148",
+      "componentId": "td4c_d96"
+    },
+    {
+      "id": "td4c_d96e10",
+      "x": 5787,
+      "y": 2192.5,
+      "net": "ROM_COL7",
+      "padNumber": "2",
+      "designator": "D96",
+      "name": "1N4148",
+      "componentId": "td4c_d96"
+    },
+    {
+      "id": "td4c_d97e9",
+      "x": 2361,
+      "y": 2778.5,
+      "net": "CELL_12_0",
+      "padNumber": "1",
+      "designator": "D97",
+      "name": "1N4148",
+      "componentId": "td4c_d97"
+    },
+    {
+      "id": "td4c_d97e10",
+      "x": 2361,
+      "y": 3089.5,
+      "net": "ROM_COL0",
+      "padNumber": "2",
+      "designator": "D97",
+      "name": "1N4148",
+      "componentId": "td4c_d97"
+    },
+    {
+      "id": "td4c_d98e9",
+      "x": 2462,
+      "y": 2778.5,
+      "net": "CELL_12_1",
+      "padNumber": "1",
+      "designator": "D98",
+      "name": "1N4148",
+      "componentId": "td4c_d98"
+    },
+    {
+      "id": "td4c_d98e10",
+      "x": 2462,
+      "y": 3089.5,
+      "net": "ROM_COL1",
+      "padNumber": "2",
+      "designator": "D98",
+      "name": "1N4148",
+      "componentId": "td4c_d98"
+    },
+    {
+      "id": "td4c_d99e9",
+      "x": 2561,
+      "y": 2778.5,
+      "net": "CELL_12_2",
+      "padNumber": "1",
+      "designator": "D99",
+      "name": "1N4148",
+      "componentId": "td4c_d99"
+    },
+    {
+      "id": "td4c_d99e10",
+      "x": 2561,
+      "y": 3089.5,
+      "net": "ROM_COL2",
+      "padNumber": "2",
+      "designator": "D99",
+      "name": "1N4148",
+      "componentId": "td4c_d99"
+    },
+    {
+      "id": "td4c_j1e48",
+      "x": 160.8,
+      "y": 3342.8,
+      "net": "VCC",
+      "padNumber": "1",
+      "designator": "J1",
+      "name": "USB_Micro_5S_B",
+      "componentId": "td4c_j1"
+    },
+    {
+      "id": "td4c_j1e49",
+      "x": 160.8,
+      "y": 3368.4,
+      "net": "",
+      "padNumber": "2",
+      "designator": "J1",
+      "name": "USB_Micro_5S_B",
+      "componentId": "td4c_j1"
+    },
+    {
+      "id": "td4c_j1e50",
+      "x": 160.8,
+      "y": 3394,
+      "net": "",
+      "padNumber": "3",
+      "designator": "J1",
+      "name": "USB_Micro_5S_B",
+      "componentId": "td4c_j1"
+    },
+    {
+      "id": "td4c_j1e51",
+      "x": 160.8,
+      "y": 3419.6,
+      "net": "",
+      "padNumber": "4",
+      "designator": "J1",
+      "name": "USB_Micro_5S_B",
+      "componentId": "td4c_j1"
+    },
+    {
+      "id": "td4c_j1e52",
+      "x": 160.8,
+      "y": 3445.2,
+      "net": "GND",
+      "padNumber": "5",
+      "designator": "J1",
+      "name": "USB_Micro_5S_B",
+      "componentId": "td4c_j1"
+    },
+    {
+      "id": "td4c_j1e59",
+      "x": 141.1,
+      "y": 3253.3,
+      "net": "GND",
+      "padNumber": "6",
+      "designator": "J1",
+      "name": "USB_Micro_5S_B",
+      "componentId": "td4c_j1"
+    },
+    {
+      "id": "td4c_j1e56",
+      "x": 276.9,
+      "y": 3253.3,
+      "net": "GND",
+      "padNumber": "7",
+      "designator": "J1",
+      "name": "USB_Micro_5S_B",
+      "componentId": "td4c_j1"
+    },
+    {
+      "id": "td4c_j1e57",
+      "x": 141.1,
+      "y": 3534.7,
+      "net": "GND",
+      "padNumber": "8",
+      "designator": "J1",
+      "name": "USB_Micro_5S_B",
+      "componentId": "td4c_j1"
+    },
+    {
+      "id": "td4c_j1e58",
+      "x": 275,
+      "y": 3534.7,
+      "net": "GND",
+      "padNumber": "9",
+      "designator": "J1",
+      "name": "USB_Micro_5S_B",
+      "componentId": "td4c_j1"
+    },
+    {
+      "id": "td4c_p0e10",
+      "x": 2070,
+      "y": 3468,
+      "net": "GND",
+      "padNumber": "1",
+      "designator": "P0",
+      "name": "POWER_2P",
+      "componentId": "td4c_p0"
+    },
+    {
+      "id": "td4c_p0e11",
+      "x": 2070,
+      "y": 3568,
+      "net": "VCC",
+      "padNumber": "2",
+      "designator": "P0",
+      "name": "POWER_2P",
+      "componentId": "td4c_p0"
+    },
+    {
+      "id": "td4c_r1e11",
+      "x": 435.2,
+      "y": 3066,
+      "net": "VCC",
+      "padNumber": "1",
+      "designator": "R1",
+      "name": "1K",
+      "componentId": "td4c_r1"
+    },
+    {
+      "id": "td4c_r1e12",
+      "x": 836.8,
+      "y": 3066,
+      "net": "MANUAL_RAW",
+      "padNumber": "2",
+      "designator": "R1",
+      "name": "1K",
+      "componentId": "td4c_r1"
+    },
+    {
+      "id": "td4c_r10e11",
+      "x": 1291.2,
+      "y": 3282,
+      "net": "MANUAL_SHAPED",
+      "padNumber": "1",
+      "designator": "R10",
+      "name": "100R",
+      "componentId": "td4c_r10"
+    },
+    {
+      "id": "td4c_r10e12",
+      "x": 1692.8,
+      "y": 3282,
+      "net": "CLK_MANUAL",
+      "padNumber": "2",
+      "designator": "R10",
+      "name": "100R",
+      "componentId": "td4c_r10"
+    },
+    {
+      "id": "td4c_r11e11",
+      "x": 1291.2,
+      "y": 3394,
+      "net": "OSC_OUT",
+      "padNumber": "1",
+      "designator": "R11",
+      "name": "100R",
+      "componentId": "td4c_r11"
+    },
+    {
+      "id": "td4c_r11e12",
+      "x": 1692.8,
+      "y": 3394,
+      "net": "CLK_NORMAL",
+      "padNumber": "2",
+      "designator": "R11",
+      "name": "100R",
+      "componentId": "td4c_r11"
+    },
+    {
+      "id": "td4c_r12e11",
+      "x": 942,
+      "y": 1924.2,
+      "net": "OUT3",
+      "padNumber": "1",
+      "designator": "R12",
+      "name": "1K",
+      "componentId": "td4c_r12"
+    },
+    {
+      "id": "td4c_r12e12",
+      "x": 942,
+      "y": 2325.8,
+      "net": "OUT3_LED_A",
+      "padNumber": "2",
+      "designator": "R12",
+      "name": "1K",
+      "componentId": "td4c_r12"
+    },
+    {
+      "id": "td4c_r13e11",
+      "x": 1049,
+      "y": 1924.2,
+      "net": "OUT2",
+      "padNumber": "1",
+      "designator": "R13",
+      "name": "1K",
+      "componentId": "td4c_r13"
+    },
+    {
+      "id": "td4c_r13e12",
+      "x": 1049,
+      "y": 2325.8,
+      "net": "OUT2_LED_A",
+      "padNumber": "2",
+      "designator": "R13",
+      "name": "1K",
+      "componentId": "td4c_r13"
+    },
+    {
+      "id": "td4c_r14e11",
+      "x": 1153,
+      "y": 1924.2,
+      "net": "OUT1",
+      "padNumber": "1",
+      "designator": "R14",
+      "name": "1K",
+      "componentId": "td4c_r14"
+    },
+    {
+      "id": "td4c_r14e12",
+      "x": 1153,
+      "y": 2325.8,
+      "net": "OUT1_LED_A",
+      "padNumber": "2",
+      "designator": "R14",
+      "name": "1K",
+      "componentId": "td4c_r14"
+    },
+    {
+      "id": "td4c_r15e11",
+      "x": 1260,
+      "y": 1924.2,
+      "net": "OUT0",
+      "padNumber": "1",
+      "designator": "R15",
+      "name": "1K",
+      "componentId": "td4c_r15"
+    },
+    {
+      "id": "td4c_r15e12",
+      "x": 1260,
+      "y": 2325.8,
+      "net": "OUT0_LED_A",
+      "padNumber": "2",
+      "designator": "R15",
+      "name": "1K",
+      "componentId": "td4c_r15"
+    },
+    {
+      "id": "td4c_r16e11",
+      "x": 1737,
+      "y": 1924.2,
+      "net": "IN0",
+      "padNumber": "1",
+      "designator": "R16",
+      "name": "1K",
+      "componentId": "td4c_r16"
+    },
+    {
+      "id": "td4c_r16e12",
+      "x": 1737,
+      "y": 2325.8,
+      "net": "GND",
+      "padNumber": "2",
+      "designator": "R16",
+      "name": "1K",
+      "componentId": "td4c_r16"
+    },
+    {
+      "id": "td4c_r17e11",
+      "x": 1620,
+      "y": 1924.2,
+      "net": "IN1",
+      "padNumber": "1",
+      "designator": "R17",
+      "name": "1K",
+      "componentId": "td4c_r17"
+    },
+    {
+      "id": "td4c_r17e12",
+      "x": 1620,
+      "y": 2325.8,
+      "net": "GND",
+      "padNumber": "2",
+      "designator": "R17",
+      "name": "1K",
+      "componentId": "td4c_r17"
+    },
+    {
+      "id": "td4c_r18e11",
+      "x": 1505,
+      "y": 1924.2,
+      "net": "IN2",
+      "padNumber": "1",
+      "designator": "R18",
+      "name": "1K",
+      "componentId": "td4c_r18"
+    },
+    {
+      "id": "td4c_r18e12",
+      "x": 1505,
+      "y": 2325.8,
+      "net": "GND",
+      "padNumber": "2",
+      "designator": "R18",
+      "name": "1K",
+      "componentId": "td4c_r18"
+    },
+    {
+      "id": "td4c_r19e11",
+      "x": 1390,
+      "y": 1924.2,
+      "net": "IN3",
+      "padNumber": "1",
+      "designator": "R19",
+      "name": "1K",
+      "componentId": "td4c_r19"
+    },
+    {
+      "id": "td4c_r19e12",
+      "x": 1390,
+      "y": 2325.8,
+      "net": "GND",
+      "padNumber": "2",
+      "designator": "R19",
+      "name": "1K",
+      "componentId": "td4c_r19"
+    },
+    {
+      "id": "td4c_r2e11",
+      "x": 1291.2,
+      "y": 3173,
+      "net": "OSC_SELECT",
+      "padNumber": "1",
+      "designator": "R2",
+      "name": "100K",
+      "componentId": "td4c_r2"
+    },
+    {
+      "id": "td4c_r2e12",
+      "x": 1692.8,
+      "y": 3173,
+      "net": "OSC_RC_IN",
+      "padNumber": "2",
+      "designator": "R2",
+      "name": "100K",
+      "componentId": "td4c_r2"
+    },
+    {
+      "id": "td4c_r20e11",
+      "x": 3765.2,
+      "y": 3813,
+      "net": "ROM_COL0",
+      "padNumber": "1",
+      "designator": "R20",
+      "name": "10K",
+      "componentId": "td4c_r20"
+    },
+    {
+      "id": "td4c_r20e12",
+      "x": 4166.8,
+      "y": 3813,
+      "net": "VCC",
+      "padNumber": "2",
+      "designator": "R20",
+      "name": "10K",
+      "componentId": "td4c_r20"
+    },
+    {
+      "id": "td4c_r21e11",
+      "x": 3765.2,
+      "y": 3716,
+      "net": "ROM_COL1",
+      "padNumber": "1",
+      "designator": "R21",
+      "name": "10K",
+      "componentId": "td4c_r21"
+    },
+    {
+      "id": "td4c_r21e12",
+      "x": 4166.8,
+      "y": 3716,
+      "net": "VCC",
+      "padNumber": "2",
+      "designator": "R21",
+      "name": "10K",
+      "componentId": "td4c_r21"
+    },
+    {
+      "id": "td4c_r22e11",
+      "x": 4299.2,
+      "y": 3813,
+      "net": "ROM_COL2",
+      "padNumber": "1",
+      "designator": "R22",
+      "name": "10K",
+      "componentId": "td4c_r22"
+    },
+    {
+      "id": "td4c_r22e12",
+      "x": 4700.8,
+      "y": 3813,
+      "net": "VCC",
+      "padNumber": "2",
+      "designator": "R22",
+      "name": "10K",
+      "componentId": "td4c_r22"
+    },
+    {
+      "id": "td4c_r23e11",
+      "x": 4299.2,
+      "y": 3712,
+      "net": "ROM_COL3",
+      "padNumber": "1",
+      "designator": "R23",
+      "name": "10K",
+      "componentId": "td4c_r23"
+    },
+    {
+      "id": "td4c_r23e12",
+      "x": 4700.8,
+      "y": 3712,
+      "net": "VCC",
+      "padNumber": "2",
+      "designator": "R23",
+      "name": "10K",
+      "componentId": "td4c_r23"
+    },
+    {
+      "id": "td4c_r24e11",
+      "x": 4834.2,
+      "y": 3813,
+      "net": "ROM_COL4",
+      "padNumber": "1",
+      "designator": "R24",
+      "name": "10K",
+      "componentId": "td4c_r24"
+    },
+    {
+      "id": "td4c_r24e12",
+      "x": 5235.8,
+      "y": 3813,
+      "net": "VCC",
+      "padNumber": "2",
+      "designator": "R24",
+      "name": "10K",
+      "componentId": "td4c_r24"
+    },
+    {
+      "id": "td4c_r25e11",
+      "x": 4834.2,
+      "y": 3708,
+      "net": "ROM_COL5",
+      "padNumber": "1",
+      "designator": "R25",
+      "name": "10K",
+      "componentId": "td4c_r25"
+    },
+    {
+      "id": "td4c_r25e12",
+      "x": 5235.8,
+      "y": 3708,
+      "net": "VCC",
+      "padNumber": "2",
+      "designator": "R25",
+      "name": "10K",
+      "componentId": "td4c_r25"
+    },
+    {
+      "id": "td4c_r26e11",
+      "x": 5369.2,
+      "y": 3813,
+      "net": "ROM_COL6",
+      "padNumber": "1",
+      "designator": "R26",
+      "name": "10K",
+      "componentId": "td4c_r26"
+    },
+    {
+      "id": "td4c_r26e12",
+      "x": 5770.8,
+      "y": 3813,
+      "net": "VCC",
+      "padNumber": "2",
+      "designator": "R26",
+      "name": "10K",
+      "componentId": "td4c_r26"
+    },
+    {
+      "id": "td4c_r27e11",
+      "x": 5369.2,
+      "y": 3712,
+      "net": "ROM_COL7",
+      "padNumber": "1",
+      "designator": "R27",
+      "name": "10K",
+      "componentId": "td4c_r27"
+    },
+    {
+      "id": "td4c_r27e12",
+      "x": 5770.8,
+      "y": 3712,
+      "net": "VCC",
+      "padNumber": "2",
+      "designator": "R27",
+      "name": "10K",
+      "componentId": "td4c_r27"
+    },
+    {
+      "id": "td4c_r3e11",
+      "x": 435.2,
+      "y": 2970,
+      "net": "MANUAL_RAW",
+      "padNumber": "1",
+      "designator": "R3",
+      "name": "10K",
+      "componentId": "td4c_r3"
+    },
+    {
+      "id": "td4c_r3e12",
+      "x": 836.8,
+      "y": 2970,
+      "net": "MANUAL_DEBOUNCE",
+      "padNumber": "2",
+      "designator": "R3",
+      "name": "10K",
+      "componentId": "td4c_r3"
+    },
+    {
+      "id": "td4c_r4e11",
+      "x": 435.2,
+      "y": 3613,
+      "net": "VCC",
+      "padNumber": "1",
+      "designator": "R4",
+      "name": "1K",
+      "componentId": "td4c_r4"
+    },
+    {
+      "id": "td4c_r4e12",
+      "x": 836.8,
+      "y": 3613,
+      "net": "RESET_RAW",
+      "padNumber": "2",
+      "designator": "R4",
+      "name": "1K",
+      "componentId": "td4c_r4"
+    },
+    {
+      "id": "td4c_r5e11",
+      "x": 1291.2,
+      "y": 3504,
+      "net": "OSC_10HZ_R",
+      "padNumber": "1",
+      "designator": "R5",
+      "name": "3.3K",
+      "componentId": "td4c_r5"
+    },
+    {
+      "id": "td4c_r5e12",
+      "x": 1692.8,
+      "y": 3504,
+      "net": "OSC_MID",
+      "padNumber": "2",
+      "designator": "R5",
+      "name": "3.3K",
+      "componentId": "td4c_r5"
+    },
+    {
+      "id": "td4c_r6e11",
+      "x": 1291.2,
+      "y": 3613,
+      "net": "OSC_1HZ_R",
+      "padNumber": "1",
+      "designator": "R6",
+      "name": "33K",
+      "componentId": "td4c_r6"
+    },
+    {
+      "id": "td4c_r6e12",
+      "x": 1692.8,
+      "y": 3613,
+      "net": "OSC_MID",
+      "padNumber": "2",
+      "designator": "R6",
+      "name": "33K",
+      "componentId": "td4c_r6"
+    },
+    {
+      "id": "td4c_r7e11",
+      "x": 1296.2,
+      "y": 3063,
+      "net": "MANUAL_DEBOUNCE",
+      "padNumber": "1",
+      "designator": "R7",
+      "name": "100K",
+      "componentId": "td4c_r7"
+    },
+    {
+      "id": "td4c_r7e12",
+      "x": 1697.8,
+      "y": 3063,
+      "net": "MANUAL_RC_IN",
+      "padNumber": "2",
+      "designator": "R7",
+      "name": "100K",
+      "componentId": "td4c_r7"
+    },
+    {
+      "id": "td4c_r8e11",
+      "x": 435.2,
+      "y": 3714,
+      "net": "RESET_RAW",
+      "padNumber": "1",
+      "designator": "R8",
+      "name": "100K",
+      "componentId": "td4c_r8"
+    },
+    {
+      "id": "td4c_r8e12",
+      "x": 836.8,
+      "y": 3714,
+      "net": "RESET_DEBOUNCE",
+      "padNumber": "2",
+      "designator": "R8",
+      "name": "100K",
+      "componentId": "td4c_r8"
+    },
+    {
+      "id": "td4c_r9e11",
+      "x": 435.2,
+      "y": 3813,
+      "net": "RESET_DEBOUNCE",
+      "padNumber": "1",
+      "designator": "R9",
+      "name": "1K",
+      "componentId": "td4c_r9"
+    },
+    {
+      "id": "td4c_r9e12",
+      "x": 836.8,
+      "y": 3813,
+      "net": "RESET_BUF_IN",
+      "padNumber": "2",
+      "designator": "R9",
+      "name": "1K",
+      "componentId": "td4c_r9"
+    },
+    {
+      "id": "td4c_s1e41",
+      "x": 2360,
+      "y": 509.5,
+      "net": "ROW0_N",
+      "padNumber": "1",
+      "designator": "S1",
+      "name": "A0",
+      "componentId": "td4c_s1"
+    },
+    {
+      "id": "td4c_s1e50",
+      "x": 2960,
+      "y": 816.5,
+      "net": "CELL_0_6",
+      "padNumber": "10",
+      "designator": "S1",
+      "name": "A0",
+      "componentId": "td4c_s1"
+    },
+    {
+      "id": "td4c_s1e51",
+      "x": 2860,
+      "y": 816.5,
+      "net": "CELL_0_5",
+      "padNumber": "11",
+      "designator": "S1",
+      "name": "A0",
+      "componentId": "td4c_s1"
+    },
+    {
+      "id": "td4c_s1e52",
+      "x": 2760,
+      "y": 816.5,
+      "net": "CELL_0_4",
+      "padNumber": "12",
+      "designator": "S1",
+      "name": "A0",
+      "componentId": "td4c_s1"
+    },
+    {
+      "id": "td4c_s1e53",
+      "x": 2660,
+      "y": 816.5,
+      "net": "CELL_0_3",
+      "padNumber": "13",
+      "designator": "S1",
+      "name": "A0",
+      "componentId": "td4c_s1"
+    },
+    {
+      "id": "td4c_s1e54",
+      "x": 2560,
+      "y": 816.5,
+      "net": "CELL_0_2",
+      "padNumber": "14",
+      "designator": "S1",
+      "name": "A0",
+      "componentId": "td4c_s1"
+    },
+    {
+      "id": "td4c_s1e55",
+      "x": 2460,
+      "y": 816.5,
+      "net": "CELL_0_1",
+      "padNumber": "15",
+      "designator": "S1",
+      "name": "A0",
+      "componentId": "td4c_s1"
+    },
+    {
+      "id": "td4c_s1e56",
+      "x": 2360,
+      "y": 816.5,
+      "net": "CELL_0_0",
+      "padNumber": "16",
+      "designator": "S1",
+      "name": "A0",
+      "componentId": "td4c_s1"
+    },
+    {
+      "id": "td4c_s1e42",
+      "x": 2460,
+      "y": 509.5,
+      "net": "ROW0_N",
+      "padNumber": "2",
+      "designator": "S1",
+      "name": "A0",
+      "componentId": "td4c_s1"
+    },
+    {
+      "id": "td4c_s1e43",
+      "x": 2560,
+      "y": 509.5,
+      "net": "ROW0_N",
+      "padNumber": "3",
+      "designator": "S1",
+      "name": "A0",
+      "componentId": "td4c_s1"
+    },
+    {
+      "id": "td4c_s1e44",
+      "x": 2660,
+      "y": 509.5,
+      "net": "ROW0_N",
+      "padNumber": "4",
+      "designator": "S1",
+      "name": "A0",
+      "componentId": "td4c_s1"
+    },
+    {
+      "id": "td4c_s1e45",
+      "x": 2760,
+      "y": 509.5,
+      "net": "ROW0_N",
+      "padNumber": "5",
+      "designator": "S1",
+      "name": "A0",
+      "componentId": "td4c_s1"
+    },
+    {
+      "id": "td4c_s1e46",
+      "x": 2860,
+      "y": 509.5,
+      "net": "ROW0_N",
+      "padNumber": "6",
+      "designator": "S1",
+      "name": "A0",
+      "componentId": "td4c_s1"
+    },
+    {
+      "id": "td4c_s1e47",
+      "x": 2960,
+      "y": 509.5,
+      "net": "ROW0_N",
+      "padNumber": "7",
+      "designator": "S1",
+      "name": "A0",
+      "componentId": "td4c_s1"
+    },
+    {
+      "id": "td4c_s1e48",
+      "x": 3060,
+      "y": 509.5,
+      "net": "ROW0_N",
+      "padNumber": "8",
+      "designator": "S1",
+      "name": "A0",
+      "componentId": "td4c_s1"
+    },
+    {
+      "id": "td4c_s1e49",
+      "x": 3060,
+      "y": 816.5,
+      "net": "CELL_0_7",
+      "padNumber": "9",
+      "designator": "S1",
+      "name": "A0",
+      "componentId": "td4c_s1"
+    },
+    {
+      "id": "td4c_s10e41",
+      "x": 3269,
+      "y": 2303.5,
+      "net": "ROW9_N",
+      "padNumber": "1",
+      "designator": "S10",
+      "name": "A9",
+      "componentId": "td4c_s10"
+    },
+    {
+      "id": "td4c_s10e50",
+      "x": 3869,
+      "y": 2610.5,
+      "net": "CELL_9_6",
+      "padNumber": "10",
+      "designator": "S10",
+      "name": "A9",
+      "componentId": "td4c_s10"
+    },
+    {
+      "id": "td4c_s10e51",
+      "x": 3769,
+      "y": 2610.5,
+      "net": "CELL_9_5",
+      "padNumber": "11",
+      "designator": "S10",
+      "name": "A9",
+      "componentId": "td4c_s10"
+    },
+    {
+      "id": "td4c_s10e52",
+      "x": 3669,
+      "y": 2610.5,
+      "net": "CELL_9_4",
+      "padNumber": "12",
+      "designator": "S10",
+      "name": "A9",
+      "componentId": "td4c_s10"
+    },
+    {
+      "id": "td4c_s10e53",
+      "x": 3569,
+      "y": 2610.5,
+      "net": "CELL_9_3",
+      "padNumber": "13",
+      "designator": "S10",
+      "name": "A9",
+      "componentId": "td4c_s10"
+    },
+    {
+      "id": "td4c_s10e54",
+      "x": 3469,
+      "y": 2610.5,
+      "net": "CELL_9_2",
+      "padNumber": "14",
+      "designator": "S10",
+      "name": "A9",
+      "componentId": "td4c_s10"
+    },
+    {
+      "id": "td4c_s10e55",
+      "x": 3369,
+      "y": 2610.5,
+      "net": "CELL_9_1",
+      "padNumber": "15",
+      "designator": "S10",
+      "name": "A9",
+      "componentId": "td4c_s10"
+    },
+    {
+      "id": "td4c_s10e56",
+      "x": 3269,
+      "y": 2610.5,
+      "net": "CELL_9_0",
+      "padNumber": "16",
+      "designator": "S10",
+      "name": "A9",
+      "componentId": "td4c_s10"
+    },
+    {
+      "id": "td4c_s10e42",
+      "x": 3369,
+      "y": 2303.5,
+      "net": "ROW9_N",
+      "padNumber": "2",
+      "designator": "S10",
+      "name": "A9",
+      "componentId": "td4c_s10"
+    },
+    {
+      "id": "td4c_s10e43",
+      "x": 3469,
+      "y": 2303.5,
+      "net": "ROW9_N",
+      "padNumber": "3",
+      "designator": "S10",
+      "name": "A9",
+      "componentId": "td4c_s10"
+    },
+    {
+      "id": "td4c_s10e44",
+      "x": 3569,
+      "y": 2303.5,
+      "net": "ROW9_N",
+      "padNumber": "4",
+      "designator": "S10",
+      "name": "A9",
+      "componentId": "td4c_s10"
+    },
+    {
+      "id": "td4c_s10e45",
+      "x": 3669,
+      "y": 2303.5,
+      "net": "ROW9_N",
+      "padNumber": "5",
+      "designator": "S10",
+      "name": "A9",
+      "componentId": "td4c_s10"
+    },
+    {
+      "id": "td4c_s10e46",
+      "x": 3769,
+      "y": 2303.5,
+      "net": "ROW9_N",
+      "padNumber": "6",
+      "designator": "S10",
+      "name": "A9",
+      "componentId": "td4c_s10"
+    },
+    {
+      "id": "td4c_s10e47",
+      "x": 3869,
+      "y": 2303.5,
+      "net": "ROW9_N",
+      "padNumber": "7",
+      "designator": "S10",
+      "name": "A9",
+      "componentId": "td4c_s10"
+    },
+    {
+      "id": "td4c_s10e48",
+      "x": 3969,
+      "y": 2303.5,
+      "net": "ROW9_N",
+      "padNumber": "8",
+      "designator": "S10",
+      "name": "A9",
+      "componentId": "td4c_s10"
+    },
+    {
+      "id": "td4c_s10e49",
+      "x": 3969,
+      "y": 2610.5,
+      "net": "CELL_9_7",
+      "padNumber": "9",
+      "designator": "S10",
+      "name": "A9",
+      "componentId": "td4c_s10"
+    },
+    {
+      "id": "td4c_s11e41",
+      "x": 4178,
+      "y": 2303.5,
+      "net": "ROW10_N",
+      "padNumber": "1",
+      "designator": "S11",
+      "name": "A10",
+      "componentId": "td4c_s11"
+    },
+    {
+      "id": "td4c_s11e50",
+      "x": 4778,
+      "y": 2610.5,
+      "net": "CELL_10_6",
+      "padNumber": "10",
+      "designator": "S11",
+      "name": "A10",
+      "componentId": "td4c_s11"
+    },
+    {
+      "id": "td4c_s11e51",
+      "x": 4678,
+      "y": 2610.5,
+      "net": "CELL_10_5",
+      "padNumber": "11",
+      "designator": "S11",
+      "name": "A10",
+      "componentId": "td4c_s11"
+    },
+    {
+      "id": "td4c_s11e52",
+      "x": 4578,
+      "y": 2610.5,
+      "net": "CELL_10_4",
+      "padNumber": "12",
+      "designator": "S11",
+      "name": "A10",
+      "componentId": "td4c_s11"
+    },
+    {
+      "id": "td4c_s11e53",
+      "x": 4478,
+      "y": 2610.5,
+      "net": "CELL_10_3",
+      "padNumber": "13",
+      "designator": "S11",
+      "name": "A10",
+      "componentId": "td4c_s11"
+    },
+    {
+      "id": "td4c_s11e54",
+      "x": 4378,
+      "y": 2610.5,
+      "net": "CELL_10_2",
+      "padNumber": "14",
+      "designator": "S11",
+      "name": "A10",
+      "componentId": "td4c_s11"
+    },
+    {
+      "id": "td4c_s11e55",
+      "x": 4278,
+      "y": 2610.5,
+      "net": "CELL_10_1",
+      "padNumber": "15",
+      "designator": "S11",
+      "name": "A10",
+      "componentId": "td4c_s11"
+    },
+    {
+      "id": "td4c_s11e56",
+      "x": 4178,
+      "y": 2610.5,
+      "net": "CELL_10_0",
+      "padNumber": "16",
+      "designator": "S11",
+      "name": "A10",
+      "componentId": "td4c_s11"
+    },
+    {
+      "id": "td4c_s11e42",
+      "x": 4278,
+      "y": 2303.5,
+      "net": "ROW10_N",
+      "padNumber": "2",
+      "designator": "S11",
+      "name": "A10",
+      "componentId": "td4c_s11"
+    },
+    {
+      "id": "td4c_s11e43",
+      "x": 4378,
+      "y": 2303.5,
+      "net": "ROW10_N",
+      "padNumber": "3",
+      "designator": "S11",
+      "name": "A10",
+      "componentId": "td4c_s11"
+    },
+    {
+      "id": "td4c_s11e44",
+      "x": 4478,
+      "y": 2303.5,
+      "net": "ROW10_N",
+      "padNumber": "4",
+      "designator": "S11",
+      "name": "A10",
+      "componentId": "td4c_s11"
+    },
+    {
+      "id": "td4c_s11e45",
+      "x": 4578,
+      "y": 2303.5,
+      "net": "ROW10_N",
+      "padNumber": "5",
+      "designator": "S11",
+      "name": "A10",
+      "componentId": "td4c_s11"
+    },
+    {
+      "id": "td4c_s11e46",
+      "x": 4678,
+      "y": 2303.5,
+      "net": "ROW10_N",
+      "padNumber": "6",
+      "designator": "S11",
+      "name": "A10",
+      "componentId": "td4c_s11"
+    },
+    {
+      "id": "td4c_s11e47",
+      "x": 4778,
+      "y": 2303.5,
+      "net": "ROW10_N",
+      "padNumber": "7",
+      "designator": "S11",
+      "name": "A10",
+      "componentId": "td4c_s11"
+    },
+    {
+      "id": "td4c_s11e48",
+      "x": 4878,
+      "y": 2303.5,
+      "net": "ROW10_N",
+      "padNumber": "8",
+      "designator": "S11",
+      "name": "A10",
+      "componentId": "td4c_s11"
+    },
+    {
+      "id": "td4c_s11e49",
+      "x": 4878,
+      "y": 2610.5,
+      "net": "CELL_10_7",
+      "padNumber": "9",
+      "designator": "S11",
+      "name": "A10",
+      "componentId": "td4c_s11"
+    },
+    {
+      "id": "td4c_s12e41",
+      "x": 5086,
+      "y": 2303.5,
+      "net": "ROW11_N",
+      "padNumber": "1",
+      "designator": "S12",
+      "name": "A11",
+      "componentId": "td4c_s12"
+    },
+    {
+      "id": "td4c_s12e50",
+      "x": 5686,
+      "y": 2610.5,
+      "net": "CELL_11_6",
+      "padNumber": "10",
+      "designator": "S12",
+      "name": "A11",
+      "componentId": "td4c_s12"
+    },
+    {
+      "id": "td4c_s12e51",
+      "x": 5586,
+      "y": 2610.5,
+      "net": "CELL_11_5",
+      "padNumber": "11",
+      "designator": "S12",
+      "name": "A11",
+      "componentId": "td4c_s12"
+    },
+    {
+      "id": "td4c_s12e52",
+      "x": 5486,
+      "y": 2610.5,
+      "net": "CELL_11_4",
+      "padNumber": "12",
+      "designator": "S12",
+      "name": "A11",
+      "componentId": "td4c_s12"
+    },
+    {
+      "id": "td4c_s12e53",
+      "x": 5386,
+      "y": 2610.5,
+      "net": "CELL_11_3",
+      "padNumber": "13",
+      "designator": "S12",
+      "name": "A11",
+      "componentId": "td4c_s12"
+    },
+    {
+      "id": "td4c_s12e54",
+      "x": 5286,
+      "y": 2610.5,
+      "net": "CELL_11_2",
+      "padNumber": "14",
+      "designator": "S12",
+      "name": "A11",
+      "componentId": "td4c_s12"
+    },
+    {
+      "id": "td4c_s12e55",
+      "x": 5186,
+      "y": 2610.5,
+      "net": "CELL_11_1",
+      "padNumber": "15",
+      "designator": "S12",
+      "name": "A11",
+      "componentId": "td4c_s12"
+    },
+    {
+      "id": "td4c_s12e56",
+      "x": 5086,
+      "y": 2610.5,
+      "net": "CELL_11_0",
+      "padNumber": "16",
+      "designator": "S12",
+      "name": "A11",
+      "componentId": "td4c_s12"
+    },
+    {
+      "id": "td4c_s12e42",
+      "x": 5186,
+      "y": 2303.5,
+      "net": "ROW11_N",
+      "padNumber": "2",
+      "designator": "S12",
+      "name": "A11",
+      "componentId": "td4c_s12"
+    },
+    {
+      "id": "td4c_s12e43",
+      "x": 5286,
+      "y": 2303.5,
+      "net": "ROW11_N",
+      "padNumber": "3",
+      "designator": "S12",
+      "name": "A11",
+      "componentId": "td4c_s12"
+    },
+    {
+      "id": "td4c_s12e44",
+      "x": 5386,
+      "y": 2303.5,
+      "net": "ROW11_N",
+      "padNumber": "4",
+      "designator": "S12",
+      "name": "A11",
+      "componentId": "td4c_s12"
+    },
+    {
+      "id": "td4c_s12e45",
+      "x": 5486,
+      "y": 2303.5,
+      "net": "ROW11_N",
+      "padNumber": "5",
+      "designator": "S12",
+      "name": "A11",
+      "componentId": "td4c_s12"
+    },
+    {
+      "id": "td4c_s12e46",
+      "x": 5586,
+      "y": 2303.5,
+      "net": "ROW11_N",
+      "padNumber": "6",
+      "designator": "S12",
+      "name": "A11",
+      "componentId": "td4c_s12"
+    },
+    {
+      "id": "td4c_s12e47",
+      "x": 5686,
+      "y": 2303.5,
+      "net": "ROW11_N",
+      "padNumber": "7",
+      "designator": "S12",
+      "name": "A11",
+      "componentId": "td4c_s12"
+    },
+    {
+      "id": "td4c_s12e48",
+      "x": 5786,
+      "y": 2303.5,
+      "net": "ROW11_N",
+      "padNumber": "8",
+      "designator": "S12",
+      "name": "A11",
+      "componentId": "td4c_s12"
+    },
+    {
+      "id": "td4c_s12e49",
+      "x": 5786,
+      "y": 2610.5,
+      "net": "CELL_11_7",
+      "padNumber": "9",
+      "designator": "S12",
+      "name": "A11",
+      "componentId": "td4c_s12"
+    },
+    {
+      "id": "td4c_s129e20",
+      "x": 81.1,
+      "y": 3154.6,
+      "net": "MANUAL_RAW",
+      "padNumber": "1",
+      "designator": "S129",
+      "name": "MANUAL",
+      "componentId": "td4c_s129"
+    },
+    {
+      "id": "td4c_s129e21",
+      "x": 337,
+      "y": 3154.6,
+      "net": "GND",
+      "padNumber": "2",
+      "designator": "S129",
+      "name": "MANUAL",
+      "componentId": "td4c_s129"
+    },
+    {
+      "id": "td4c_s129e22",
+      "x": 81.1,
+      "y": 2977.4,
+      "net": "MANUAL_RAW",
+      "padNumber": "3",
+      "designator": "S129",
+      "name": "MANUAL",
+      "componentId": "td4c_s129"
+    },
+    {
+      "id": "td4c_s129e23",
+      "x": 337,
+      "y": 2977.4,
+      "net": "GND",
+      "padNumber": "4",
+      "designator": "S129",
+      "name": "MANUAL",
+      "componentId": "td4c_s129"
+    },
+    {
+      "id": "td4c_s13e41",
+      "x": 2360,
+      "y": 3200.5,
+      "net": "ROW12_N",
+      "padNumber": "1",
+      "designator": "S13",
+      "name": "A12",
+      "componentId": "td4c_s13"
+    },
+    {
+      "id": "td4c_s13e50",
+      "x": 2960,
+      "y": 3507.5,
+      "net": "CELL_12_6",
+      "padNumber": "10",
+      "designator": "S13",
+      "name": "A12",
+      "componentId": "td4c_s13"
+    },
+    {
+      "id": "td4c_s13e51",
+      "x": 2860,
+      "y": 3507.5,
+      "net": "CELL_12_5",
+      "padNumber": "11",
+      "designator": "S13",
+      "name": "A12",
+      "componentId": "td4c_s13"
+    },
+    {
+      "id": "td4c_s13e52",
+      "x": 2760,
+      "y": 3507.5,
+      "net": "CELL_12_4",
+      "padNumber": "12",
+      "designator": "S13",
+      "name": "A12",
+      "componentId": "td4c_s13"
+    },
+    {
+      "id": "td4c_s13e53",
+      "x": 2660,
+      "y": 3507.5,
+      "net": "CELL_12_3",
+      "padNumber": "13",
+      "designator": "S13",
+      "name": "A12",
+      "componentId": "td4c_s13"
+    },
+    {
+      "id": "td4c_s13e54",
+      "x": 2560,
+      "y": 3507.5,
+      "net": "CELL_12_2",
+      "padNumber": "14",
+      "designator": "S13",
+      "name": "A12",
+      "componentId": "td4c_s13"
+    },
+    {
+      "id": "td4c_s13e55",
+      "x": 2460,
+      "y": 3507.5,
+      "net": "CELL_12_1",
+      "padNumber": "15",
+      "designator": "S13",
+      "name": "A12",
+      "componentId": "td4c_s13"
+    },
+    {
+      "id": "td4c_s13e56",
+      "x": 2360,
+      "y": 3507.5,
+      "net": "CELL_12_0",
+      "padNumber": "16",
+      "designator": "S13",
+      "name": "A12",
+      "componentId": "td4c_s13"
+    },
+    {
+      "id": "td4c_s13e42",
+      "x": 2460,
+      "y": 3200.5,
+      "net": "ROW12_N",
+      "padNumber": "2",
+      "designator": "S13",
+      "name": "A12",
+      "componentId": "td4c_s13"
+    },
+    {
+      "id": "td4c_s13e43",
+      "x": 2560,
+      "y": 3200.5,
+      "net": "ROW12_N",
+      "padNumber": "3",
+      "designator": "S13",
+      "name": "A12",
+      "componentId": "td4c_s13"
+    },
+    {
+      "id": "td4c_s13e44",
+      "x": 2660,
+      "y": 3200.5,
+      "net": "ROW12_N",
+      "padNumber": "4",
+      "designator": "S13",
+      "name": "A12",
+      "componentId": "td4c_s13"
+    },
+    {
+      "id": "td4c_s13e45",
+      "x": 2760,
+      "y": 3200.5,
+      "net": "ROW12_N",
+      "padNumber": "5",
+      "designator": "S13",
+      "name": "A12",
+      "componentId": "td4c_s13"
+    },
+    {
+      "id": "td4c_s13e46",
+      "x": 2860,
+      "y": 3200.5,
+      "net": "ROW12_N",
+      "padNumber": "6",
+      "designator": "S13",
+      "name": "A12",
+      "componentId": "td4c_s13"
+    },
+    {
+      "id": "td4c_s13e47",
+      "x": 2960,
+      "y": 3200.5,
+      "net": "ROW12_N",
+      "padNumber": "7",
+      "designator": "S13",
+      "name": "A12",
+      "componentId": "td4c_s13"
+    },
+    {
+      "id": "td4c_s13e48",
+      "x": 3060,
+      "y": 3200.5,
+      "net": "ROW12_N",
+      "padNumber": "8",
+      "designator": "S13",
+      "name": "A12",
+      "componentId": "td4c_s13"
+    },
+    {
+      "id": "td4c_s13e49",
+      "x": 3060,
+      "y": 3507.5,
+      "net": "CELL_12_7",
+      "padNumber": "9",
+      "designator": "S13",
+      "name": "A12",
+      "componentId": "td4c_s13"
+    },
+    {
+      "id": "td4c_s130e33",
+      "x": 1387.9,
+      "y": 3839,
+      "net": "OSC_1HZ_R",
+      "padNumber": "1",
+      "designator": "S130",
+      "name": "10HZ_1HZ",
+      "componentId": "td4c_s130"
+    },
+    {
+      "id": "td4c_s130e34",
+      "x": 1506,
+      "y": 3839,
+      "net": "OSC_SELECT",
+      "padNumber": "2",
+      "designator": "S130",
+      "name": "10HZ_1HZ",
+      "componentId": "td4c_s130"
+    },
+    {
+      "id": "td4c_s130e35",
+      "x": 1624.1,
+      "y": 3839,
+      "net": "OSC_10HZ_R",
+      "padNumber": "3",
+      "designator": "S130",
+      "name": "10HZ_1HZ",
+      "componentId": "td4c_s130"
+    },
+    {
+      "id": "td4c_s131e20",
+      "x": 81.1,
+      "y": 3802.6,
+      "net": "RESET_RAW",
+      "padNumber": "1",
+      "designator": "S131",
+      "name": "RESET",
+      "componentId": "td4c_s131"
+    },
+    {
+      "id": "td4c_s131e21",
+      "x": 337,
+      "y": 3802.6,
+      "net": "GND",
+      "padNumber": "2",
+      "designator": "S131",
+      "name": "RESET",
+      "componentId": "td4c_s131"
+    },
+    {
+      "id": "td4c_s131e22",
+      "x": 81.1,
+      "y": 3625.4,
+      "net": "RESET_RAW",
+      "padNumber": "3",
+      "designator": "S131",
+      "name": "RESET",
+      "componentId": "td4c_s131"
+    },
+    {
+      "id": "td4c_s131e23",
+      "x": 337,
+      "y": 3625.4,
+      "net": "GND",
+      "padNumber": "4",
+      "designator": "S131",
+      "name": "RESET",
+      "componentId": "td4c_s131"
+    },
+    {
+      "id": "td4c_s132e33",
+      "x": 2119.9,
+      "y": 3839,
+      "net": "CLK_MANUAL",
+      "padNumber": "1",
+      "designator": "S132",
+      "name": "NORMAL_MANUAL",
+      "componentId": "td4c_s132"
+    },
+    {
+      "id": "td4c_s132e34",
+      "x": 2238,
+      "y": 3839,
+      "net": "CLOCK",
+      "padNumber": "2",
+      "designator": "S132",
+      "name": "NORMAL_MANUAL",
+      "componentId": "td4c_s132"
+    },
+    {
+      "id": "td4c_s132e35",
+      "x": 2356.1,
+      "y": 3839,
+      "net": "CLK_NORMAL",
+      "padNumber": "3",
+      "designator": "S132",
+      "name": "NORMAL_MANUAL",
+      "componentId": "td4c_s132"
+    },
+    {
+      "id": "td4c_s133e25",
+      "x": 1408,
+      "y": 2415,
+      "net": "IN0",
+      "padNumber": "1",
+      "designator": "S133",
+      "name": "INPUT_DIP4",
+      "componentId": "td4c_s133"
+    },
+    {
+      "id": "td4c_s133e26",
+      "x": 1508,
+      "y": 2415,
+      "net": "IN1",
+      "padNumber": "2",
+      "designator": "S133",
+      "name": "INPUT_DIP4",
+      "componentId": "td4c_s133"
+    },
+    {
+      "id": "td4c_s133e27",
+      "x": 1608,
+      "y": 2415,
+      "net": "IN2",
+      "padNumber": "3",
+      "designator": "S133",
+      "name": "INPUT_DIP4",
+      "componentId": "td4c_s133"
+    },
+    {
+      "id": "td4c_s133e28",
+      "x": 1708,
+      "y": 2415,
+      "net": "IN3",
+      "padNumber": "4",
+      "designator": "S133",
+      "name": "INPUT_DIP4",
+      "componentId": "td4c_s133"
+    },
+    {
+      "id": "td4c_s133e29",
+      "x": 1708,
+      "y": 2715,
+      "net": "VCC",
+      "padNumber": "5",
+      "designator": "S133",
+      "name": "INPUT_DIP4",
+      "componentId": "td4c_s133"
+    },
+    {
+      "id": "td4c_s133e30",
+      "x": 1608,
+      "y": 2715,
+      "net": "VCC",
+      "padNumber": "6",
+      "designator": "S133",
+      "name": "INPUT_DIP4",
+      "componentId": "td4c_s133"
+    },
+    {
+      "id": "td4c_s133e31",
+      "x": 1508,
+      "y": 2715,
+      "net": "VCC",
+      "padNumber": "7",
+      "designator": "S133",
+      "name": "INPUT_DIP4",
+      "componentId": "td4c_s133"
+    },
+    {
+      "id": "td4c_s133e32",
+      "x": 1408,
+      "y": 2715,
+      "net": "VCC",
+      "padNumber": "8",
+      "designator": "S133",
+      "name": "INPUT_DIP4",
+      "componentId": "td4c_s133"
+    },
+    {
+      "id": "td4c_s14e41",
+      "x": 3269,
+      "y": 3200.5,
+      "net": "ROW13_N",
+      "padNumber": "1",
+      "designator": "S14",
+      "name": "A13",
+      "componentId": "td4c_s14"
+    },
+    {
+      "id": "td4c_s14e50",
+      "x": 3869,
+      "y": 3507.5,
+      "net": "CELL_13_6",
+      "padNumber": "10",
+      "designator": "S14",
+      "name": "A13",
+      "componentId": "td4c_s14"
+    },
+    {
+      "id": "td4c_s14e51",
+      "x": 3769,
+      "y": 3507.5,
+      "net": "CELL_13_5",
+      "padNumber": "11",
+      "designator": "S14",
+      "name": "A13",
+      "componentId": "td4c_s14"
+    },
+    {
+      "id": "td4c_s14e52",
+      "x": 3669,
+      "y": 3507.5,
+      "net": "CELL_13_4",
+      "padNumber": "12",
+      "designator": "S14",
+      "name": "A13",
+      "componentId": "td4c_s14"
+    },
+    {
+      "id": "td4c_s14e53",
+      "x": 3569,
+      "y": 3507.5,
+      "net": "CELL_13_3",
+      "padNumber": "13",
+      "designator": "S14",
+      "name": "A13",
+      "componentId": "td4c_s14"
+    },
+    {
+      "id": "td4c_s14e54",
+      "x": 3469,
+      "y": 3507.5,
+      "net": "CELL_13_2",
+      "padNumber": "14",
+      "designator": "S14",
+      "name": "A13",
+      "componentId": "td4c_s14"
+    },
+    {
+      "id": "td4c_s14e55",
+      "x": 3369,
+      "y": 3507.5,
+      "net": "CELL_13_1",
+      "padNumber": "15",
+      "designator": "S14",
+      "name": "A13",
+      "componentId": "td4c_s14"
+    },
+    {
+      "id": "td4c_s14e56",
+      "x": 3269,
+      "y": 3507.5,
+      "net": "CELL_13_0",
+      "padNumber": "16",
+      "designator": "S14",
+      "name": "A13",
+      "componentId": "td4c_s14"
+    },
+    {
+      "id": "td4c_s14e42",
+      "x": 3369,
+      "y": 3200.5,
+      "net": "ROW13_N",
+      "padNumber": "2",
+      "designator": "S14",
+      "name": "A13",
+      "componentId": "td4c_s14"
+    },
+    {
+      "id": "td4c_s14e43",
+      "x": 3469,
+      "y": 3200.5,
+      "net": "ROW13_N",
+      "padNumber": "3",
+      "designator": "S14",
+      "name": "A13",
+      "componentId": "td4c_s14"
+    },
+    {
+      "id": "td4c_s14e44",
+      "x": 3569,
+      "y": 3200.5,
+      "net": "ROW13_N",
+      "padNumber": "4",
+      "designator": "S14",
+      "name": "A13",
+      "componentId": "td4c_s14"
+    },
+    {
+      "id": "td4c_s14e45",
+      "x": 3669,
+      "y": 3200.5,
+      "net": "ROW13_N",
+      "padNumber": "5",
+      "designator": "S14",
+      "name": "A13",
+      "componentId": "td4c_s14"
+    },
+    {
+      "id": "td4c_s14e46",
+      "x": 3769,
+      "y": 3200.5,
+      "net": "ROW13_N",
+      "padNumber": "6",
+      "designator": "S14",
+      "name": "A13",
+      "componentId": "td4c_s14"
+    },
+    {
+      "id": "td4c_s14e47",
+      "x": 3869,
+      "y": 3200.5,
+      "net": "ROW13_N",
+      "padNumber": "7",
+      "designator": "S14",
+      "name": "A13",
+      "componentId": "td4c_s14"
+    },
+    {
+      "id": "td4c_s14e48",
+      "x": 3969,
+      "y": 3200.5,
+      "net": "ROW13_N",
+      "padNumber": "8",
+      "designator": "S14",
+      "name": "A13",
+      "componentId": "td4c_s14"
+    },
+    {
+      "id": "td4c_s14e49",
+      "x": 3969,
+      "y": 3507.5,
+      "net": "CELL_13_7",
+      "padNumber": "9",
+      "designator": "S14",
+      "name": "A13",
+      "componentId": "td4c_s14"
+    },
+    {
+      "id": "td4c_s15e41",
+      "x": 4178,
+      "y": 3200.5,
+      "net": "ROW14_N",
+      "padNumber": "1",
+      "designator": "S15",
+      "name": "A14",
+      "componentId": "td4c_s15"
+    },
+    {
+      "id": "td4c_s15e50",
+      "x": 4778,
+      "y": 3507.5,
+      "net": "CELL_14_6",
+      "padNumber": "10",
+      "designator": "S15",
+      "name": "A14",
+      "componentId": "td4c_s15"
+    },
+    {
+      "id": "td4c_s15e51",
+      "x": 4678,
+      "y": 3507.5,
+      "net": "CELL_14_5",
+      "padNumber": "11",
+      "designator": "S15",
+      "name": "A14",
+      "componentId": "td4c_s15"
+    },
+    {
+      "id": "td4c_s15e52",
+      "x": 4578,
+      "y": 3507.5,
+      "net": "CELL_14_4",
+      "padNumber": "12",
+      "designator": "S15",
+      "name": "A14",
+      "componentId": "td4c_s15"
+    },
+    {
+      "id": "td4c_s15e53",
+      "x": 4478,
+      "y": 3507.5,
+      "net": "CELL_14_3",
+      "padNumber": "13",
+      "designator": "S15",
+      "name": "A14",
+      "componentId": "td4c_s15"
+    },
+    {
+      "id": "td4c_s15e54",
+      "x": 4378,
+      "y": 3507.5,
+      "net": "CELL_14_2",
+      "padNumber": "14",
+      "designator": "S15",
+      "name": "A14",
+      "componentId": "td4c_s15"
+    },
+    {
+      "id": "td4c_s15e55",
+      "x": 4278,
+      "y": 3507.5,
+      "net": "CELL_14_1",
+      "padNumber": "15",
+      "designator": "S15",
+      "name": "A14",
+      "componentId": "td4c_s15"
+    },
+    {
+      "id": "td4c_s15e56",
+      "x": 4178,
+      "y": 3507.5,
+      "net": "CELL_14_0",
+      "padNumber": "16",
+      "designator": "S15",
+      "name": "A14",
+      "componentId": "td4c_s15"
+    },
+    {
+      "id": "td4c_s15e42",
+      "x": 4278,
+      "y": 3200.5,
+      "net": "ROW14_N",
+      "padNumber": "2",
+      "designator": "S15",
+      "name": "A14",
+      "componentId": "td4c_s15"
+    },
+    {
+      "id": "td4c_s15e43",
+      "x": 4378,
+      "y": 3200.5,
+      "net": "ROW14_N",
+      "padNumber": "3",
+      "designator": "S15",
+      "name": "A14",
+      "componentId": "td4c_s15"
+    },
+    {
+      "id": "td4c_s15e44",
+      "x": 4478,
+      "y": 3200.5,
+      "net": "ROW14_N",
+      "padNumber": "4",
+      "designator": "S15",
+      "name": "A14",
+      "componentId": "td4c_s15"
+    },
+    {
+      "id": "td4c_s15e45",
+      "x": 4578,
+      "y": 3200.5,
+      "net": "ROW14_N",
+      "padNumber": "5",
+      "designator": "S15",
+      "name": "A14",
+      "componentId": "td4c_s15"
+    },
+    {
+      "id": "td4c_s15e46",
+      "x": 4678,
+      "y": 3200.5,
+      "net": "ROW14_N",
+      "padNumber": "6",
+      "designator": "S15",
+      "name": "A14",
+      "componentId": "td4c_s15"
+    },
+    {
+      "id": "td4c_s15e47",
+      "x": 4778,
+      "y": 3200.5,
+      "net": "ROW14_N",
+      "padNumber": "7",
+      "designator": "S15",
+      "name": "A14",
+      "componentId": "td4c_s15"
+    },
+    {
+      "id": "td4c_s15e48",
+      "x": 4878,
+      "y": 3200.5,
+      "net": "ROW14_N",
+      "padNumber": "8",
+      "designator": "S15",
+      "name": "A14",
+      "componentId": "td4c_s15"
+    },
+    {
+      "id": "td4c_s15e49",
+      "x": 4878,
+      "y": 3507.5,
+      "net": "CELL_14_7",
+      "padNumber": "9",
+      "designator": "S15",
+      "name": "A14",
+      "componentId": "td4c_s15"
+    },
+    {
+      "id": "td4c_s16e41",
+      "x": 5086,
+      "y": 3200.5,
+      "net": "ROW15_N",
+      "padNumber": "1",
+      "designator": "S16",
+      "name": "A15",
+      "componentId": "td4c_s16"
+    },
+    {
+      "id": "td4c_s16e50",
+      "x": 5686,
+      "y": 3507.5,
+      "net": "CELL_15_6",
+      "padNumber": "10",
+      "designator": "S16",
+      "name": "A15",
+      "componentId": "td4c_s16"
+    },
+    {
+      "id": "td4c_s16e51",
+      "x": 5586,
+      "y": 3507.5,
+      "net": "CELL_15_5",
+      "padNumber": "11",
+      "designator": "S16",
+      "name": "A15",
+      "componentId": "td4c_s16"
+    },
+    {
+      "id": "td4c_s16e52",
+      "x": 5486,
+      "y": 3507.5,
+      "net": "CELL_15_4",
+      "padNumber": "12",
+      "designator": "S16",
+      "name": "A15",
+      "componentId": "td4c_s16"
+    },
+    {
+      "id": "td4c_s16e53",
+      "x": 5386,
+      "y": 3507.5,
+      "net": "CELL_15_3",
+      "padNumber": "13",
+      "designator": "S16",
+      "name": "A15",
+      "componentId": "td4c_s16"
+    },
+    {
+      "id": "td4c_s16e54",
+      "x": 5286,
+      "y": 3507.5,
+      "net": "CELL_15_2",
+      "padNumber": "14",
+      "designator": "S16",
+      "name": "A15",
+      "componentId": "td4c_s16"
+    },
+    {
+      "id": "td4c_s16e55",
+      "x": 5186,
+      "y": 3507.5,
+      "net": "CELL_15_1",
+      "padNumber": "15",
+      "designator": "S16",
+      "name": "A15",
+      "componentId": "td4c_s16"
+    },
+    {
+      "id": "td4c_s16e56",
+      "x": 5086,
+      "y": 3507.5,
+      "net": "CELL_15_0",
+      "padNumber": "16",
+      "designator": "S16",
+      "name": "A15",
+      "componentId": "td4c_s16"
+    },
+    {
+      "id": "td4c_s16e42",
+      "x": 5186,
+      "y": 3200.5,
+      "net": "ROW15_N",
+      "padNumber": "2",
+      "designator": "S16",
+      "name": "A15",
+      "componentId": "td4c_s16"
+    },
+    {
+      "id": "td4c_s16e43",
+      "x": 5286,
+      "y": 3200.5,
+      "net": "ROW15_N",
+      "padNumber": "3",
+      "designator": "S16",
+      "name": "A15",
+      "componentId": "td4c_s16"
+    },
+    {
+      "id": "td4c_s16e44",
+      "x": 5386,
+      "y": 3200.5,
+      "net": "ROW15_N",
+      "padNumber": "4",
+      "designator": "S16",
+      "name": "A15",
+      "componentId": "td4c_s16"
+    },
+    {
+      "id": "td4c_s16e45",
+      "x": 5486,
+      "y": 3200.5,
+      "net": "ROW15_N",
+      "padNumber": "5",
+      "designator": "S16",
+      "name": "A15",
+      "componentId": "td4c_s16"
+    },
+    {
+      "id": "td4c_s16e46",
+      "x": 5586,
+      "y": 3200.5,
+      "net": "ROW15_N",
+      "padNumber": "6",
+      "designator": "S16",
+      "name": "A15",
+      "componentId": "td4c_s16"
+    },
+    {
+      "id": "td4c_s16e47",
+      "x": 5686,
+      "y": 3200.5,
+      "net": "ROW15_N",
+      "padNumber": "7",
+      "designator": "S16",
+      "name": "A15",
+      "componentId": "td4c_s16"
+    },
+    {
+      "id": "td4c_s16e48",
+      "x": 5786,
+      "y": 3200.5,
+      "net": "ROW15_N",
+      "padNumber": "8",
+      "designator": "S16",
+      "name": "A15",
+      "componentId": "td4c_s16"
+    },
+    {
+      "id": "td4c_s16e49",
+      "x": 5786,
+      "y": 3507.5,
+      "net": "CELL_15_7",
+      "padNumber": "9",
+      "designator": "S16",
+      "name": "A15",
+      "componentId": "td4c_s16"
+    },
+    {
+      "id": "td4c_s2e41",
+      "x": 3269,
+      "y": 509.5,
+      "net": "ROW1_N",
+      "padNumber": "1",
+      "designator": "S2",
+      "name": "A1",
+      "componentId": "td4c_s2"
+    },
+    {
+      "id": "td4c_s2e50",
+      "x": 3869,
+      "y": 816.5,
+      "net": "CELL_1_6",
+      "padNumber": "10",
+      "designator": "S2",
+      "name": "A1",
+      "componentId": "td4c_s2"
+    },
+    {
+      "id": "td4c_s2e51",
+      "x": 3769,
+      "y": 816.5,
+      "net": "CELL_1_5",
+      "padNumber": "11",
+      "designator": "S2",
+      "name": "A1",
+      "componentId": "td4c_s2"
+    },
+    {
+      "id": "td4c_s2e52",
+      "x": 3669,
+      "y": 816.5,
+      "net": "CELL_1_4",
+      "padNumber": "12",
+      "designator": "S2",
+      "name": "A1",
+      "componentId": "td4c_s2"
+    },
+    {
+      "id": "td4c_s2e53",
+      "x": 3569,
+      "y": 816.5,
+      "net": "CELL_1_3",
+      "padNumber": "13",
+      "designator": "S2",
+      "name": "A1",
+      "componentId": "td4c_s2"
+    },
+    {
+      "id": "td4c_s2e54",
+      "x": 3469,
+      "y": 816.5,
+      "net": "CELL_1_2",
+      "padNumber": "14",
+      "designator": "S2",
+      "name": "A1",
+      "componentId": "td4c_s2"
+    },
+    {
+      "id": "td4c_s2e55",
+      "x": 3369,
+      "y": 816.5,
+      "net": "CELL_1_1",
+      "padNumber": "15",
+      "designator": "S2",
+      "name": "A1",
+      "componentId": "td4c_s2"
+    },
+    {
+      "id": "td4c_s2e56",
+      "x": 3269,
+      "y": 816.5,
+      "net": "CELL_1_0",
+      "padNumber": "16",
+      "designator": "S2",
+      "name": "A1",
+      "componentId": "td4c_s2"
+    },
+    {
+      "id": "td4c_s2e42",
+      "x": 3369,
+      "y": 509.5,
+      "net": "ROW1_N",
+      "padNumber": "2",
+      "designator": "S2",
+      "name": "A1",
+      "componentId": "td4c_s2"
+    },
+    {
+      "id": "td4c_s2e43",
+      "x": 3469,
+      "y": 509.5,
+      "net": "ROW1_N",
+      "padNumber": "3",
+      "designator": "S2",
+      "name": "A1",
+      "componentId": "td4c_s2"
+    },
+    {
+      "id": "td4c_s2e44",
+      "x": 3569,
+      "y": 509.5,
+      "net": "ROW1_N",
+      "padNumber": "4",
+      "designator": "S2",
+      "name": "A1",
+      "componentId": "td4c_s2"
+    },
+    {
+      "id": "td4c_s2e45",
+      "x": 3669,
+      "y": 509.5,
+      "net": "ROW1_N",
+      "padNumber": "5",
+      "designator": "S2",
+      "name": "A1",
+      "componentId": "td4c_s2"
+    },
+    {
+      "id": "td4c_s2e46",
+      "x": 3769,
+      "y": 509.5,
+      "net": "ROW1_N",
+      "padNumber": "6",
+      "designator": "S2",
+      "name": "A1",
+      "componentId": "td4c_s2"
+    },
+    {
+      "id": "td4c_s2e47",
+      "x": 3869,
+      "y": 509.5,
+      "net": "ROW1_N",
+      "padNumber": "7",
+      "designator": "S2",
+      "name": "A1",
+      "componentId": "td4c_s2"
+    },
+    {
+      "id": "td4c_s2e48",
+      "x": 3969,
+      "y": 509.5,
+      "net": "ROW1_N",
+      "padNumber": "8",
+      "designator": "S2",
+      "name": "A1",
+      "componentId": "td4c_s2"
+    },
+    {
+      "id": "td4c_s2e49",
+      "x": 3969,
+      "y": 816.5,
+      "net": "CELL_1_7",
+      "padNumber": "9",
+      "designator": "S2",
+      "name": "A1",
+      "componentId": "td4c_s2"
+    },
+    {
+      "id": "td4c_s3e41",
+      "x": 4178,
+      "y": 509.5,
+      "net": "ROW2_N",
+      "padNumber": "1",
+      "designator": "S3",
+      "name": "A2",
+      "componentId": "td4c_s3"
+    },
+    {
+      "id": "td4c_s3e50",
+      "x": 4778,
+      "y": 816.5,
+      "net": "CELL_2_6",
+      "padNumber": "10",
+      "designator": "S3",
+      "name": "A2",
+      "componentId": "td4c_s3"
+    },
+    {
+      "id": "td4c_s3e51",
+      "x": 4678,
+      "y": 816.5,
+      "net": "CELL_2_5",
+      "padNumber": "11",
+      "designator": "S3",
+      "name": "A2",
+      "componentId": "td4c_s3"
+    },
+    {
+      "id": "td4c_s3e52",
+      "x": 4578,
+      "y": 816.5,
+      "net": "CELL_2_4",
+      "padNumber": "12",
+      "designator": "S3",
+      "name": "A2",
+      "componentId": "td4c_s3"
+    },
+    {
+      "id": "td4c_s3e53",
+      "x": 4478,
+      "y": 816.5,
+      "net": "CELL_2_3",
+      "padNumber": "13",
+      "designator": "S3",
+      "name": "A2",
+      "componentId": "td4c_s3"
+    },
+    {
+      "id": "td4c_s3e54",
+      "x": 4378,
+      "y": 816.5,
+      "net": "CELL_2_2",
+      "padNumber": "14",
+      "designator": "S3",
+      "name": "A2",
+      "componentId": "td4c_s3"
+    },
+    {
+      "id": "td4c_s3e55",
+      "x": 4278,
+      "y": 816.5,
+      "net": "CELL_2_1",
+      "padNumber": "15",
+      "designator": "S3",
+      "name": "A2",
+      "componentId": "td4c_s3"
+    },
+    {
+      "id": "td4c_s3e56",
+      "x": 4178,
+      "y": 816.5,
+      "net": "CELL_2_0",
+      "padNumber": "16",
+      "designator": "S3",
+      "name": "A2",
+      "componentId": "td4c_s3"
+    },
+    {
+      "id": "td4c_s3e42",
+      "x": 4278,
+      "y": 509.5,
+      "net": "ROW2_N",
+      "padNumber": "2",
+      "designator": "S3",
+      "name": "A2",
+      "componentId": "td4c_s3"
+    },
+    {
+      "id": "td4c_s3e43",
+      "x": 4378,
+      "y": 509.5,
+      "net": "ROW2_N",
+      "padNumber": "3",
+      "designator": "S3",
+      "name": "A2",
+      "componentId": "td4c_s3"
+    },
+    {
+      "id": "td4c_s3e44",
+      "x": 4478,
+      "y": 509.5,
+      "net": "ROW2_N",
+      "padNumber": "4",
+      "designator": "S3",
+      "name": "A2",
+      "componentId": "td4c_s3"
+    },
+    {
+      "id": "td4c_s3e45",
+      "x": 4578,
+      "y": 509.5,
+      "net": "ROW2_N",
+      "padNumber": "5",
+      "designator": "S3",
+      "name": "A2",
+      "componentId": "td4c_s3"
+    },
+    {
+      "id": "td4c_s3e46",
+      "x": 4678,
+      "y": 509.5,
+      "net": "ROW2_N",
+      "padNumber": "6",
+      "designator": "S3",
+      "name": "A2",
+      "componentId": "td4c_s3"
+    },
+    {
+      "id": "td4c_s3e47",
+      "x": 4778,
+      "y": 509.5,
+      "net": "ROW2_N",
+      "padNumber": "7",
+      "designator": "S3",
+      "name": "A2",
+      "componentId": "td4c_s3"
+    },
+    {
+      "id": "td4c_s3e48",
+      "x": 4878,
+      "y": 509.5,
+      "net": "ROW2_N",
+      "padNumber": "8",
+      "designator": "S3",
+      "name": "A2",
+      "componentId": "td4c_s3"
+    },
+    {
+      "id": "td4c_s3e49",
+      "x": 4878,
+      "y": 816.5,
+      "net": "CELL_2_7",
+      "padNumber": "9",
+      "designator": "S3",
+      "name": "A2",
+      "componentId": "td4c_s3"
+    },
+    {
+      "id": "td4c_s4e41",
+      "x": 5086,
+      "y": 509.5,
+      "net": "ROW3_N",
+      "padNumber": "1",
+      "designator": "S4",
+      "name": "A3",
+      "componentId": "td4c_s4"
+    },
+    {
+      "id": "td4c_s4e50",
+      "x": 5686,
+      "y": 816.5,
+      "net": "CELL_3_6",
+      "padNumber": "10",
+      "designator": "S4",
+      "name": "A3",
+      "componentId": "td4c_s4"
+    },
+    {
+      "id": "td4c_s4e51",
+      "x": 5586,
+      "y": 816.5,
+      "net": "CELL_3_5",
+      "padNumber": "11",
+      "designator": "S4",
+      "name": "A3",
+      "componentId": "td4c_s4"
+    },
+    {
+      "id": "td4c_s4e52",
+      "x": 5486,
+      "y": 816.5,
+      "net": "CELL_3_4",
+      "padNumber": "12",
+      "designator": "S4",
+      "name": "A3",
+      "componentId": "td4c_s4"
+    },
+    {
+      "id": "td4c_s4e53",
+      "x": 5386,
+      "y": 816.5,
+      "net": "CELL_3_3",
+      "padNumber": "13",
+      "designator": "S4",
+      "name": "A3",
+      "componentId": "td4c_s4"
+    },
+    {
+      "id": "td4c_s4e54",
+      "x": 5286,
+      "y": 816.5,
+      "net": "CELL_3_2",
+      "padNumber": "14",
+      "designator": "S4",
+      "name": "A3",
+      "componentId": "td4c_s4"
+    },
+    {
+      "id": "td4c_s4e55",
+      "x": 5186,
+      "y": 816.5,
+      "net": "CELL_3_1",
+      "padNumber": "15",
+      "designator": "S4",
+      "name": "A3",
+      "componentId": "td4c_s4"
+    },
+    {
+      "id": "td4c_s4e56",
+      "x": 5086,
+      "y": 816.5,
+      "net": "CELL_3_0",
+      "padNumber": "16",
+      "designator": "S4",
+      "name": "A3",
+      "componentId": "td4c_s4"
+    },
+    {
+      "id": "td4c_s4e42",
+      "x": 5186,
+      "y": 509.5,
+      "net": "ROW3_N",
+      "padNumber": "2",
+      "designator": "S4",
+      "name": "A3",
+      "componentId": "td4c_s4"
+    },
+    {
+      "id": "td4c_s4e43",
+      "x": 5286,
+      "y": 509.5,
+      "net": "ROW3_N",
+      "padNumber": "3",
+      "designator": "S4",
+      "name": "A3",
+      "componentId": "td4c_s4"
+    },
+    {
+      "id": "td4c_s4e44",
+      "x": 5386,
+      "y": 509.5,
+      "net": "ROW3_N",
+      "padNumber": "4",
+      "designator": "S4",
+      "name": "A3",
+      "componentId": "td4c_s4"
+    },
+    {
+      "id": "td4c_s4e45",
+      "x": 5486,
+      "y": 509.5,
+      "net": "ROW3_N",
+      "padNumber": "5",
+      "designator": "S4",
+      "name": "A3",
+      "componentId": "td4c_s4"
+    },
+    {
+      "id": "td4c_s4e46",
+      "x": 5586,
+      "y": 509.5,
+      "net": "ROW3_N",
+      "padNumber": "6",
+      "designator": "S4",
+      "name": "A3",
+      "componentId": "td4c_s4"
+    },
+    {
+      "id": "td4c_s4e47",
+      "x": 5686,
+      "y": 509.5,
+      "net": "ROW3_N",
+      "padNumber": "7",
+      "designator": "S4",
+      "name": "A3",
+      "componentId": "td4c_s4"
+    },
+    {
+      "id": "td4c_s4e48",
+      "x": 5786,
+      "y": 509.5,
+      "net": "ROW3_N",
+      "padNumber": "8",
+      "designator": "S4",
+      "name": "A3",
+      "componentId": "td4c_s4"
+    },
+    {
+      "id": "td4c_s4e49",
+      "x": 5786,
+      "y": 816.5,
+      "net": "CELL_3_7",
+      "padNumber": "9",
+      "designator": "S4",
+      "name": "A3",
+      "componentId": "td4c_s4"
+    },
+    {
+      "id": "td4c_s5e41",
+      "x": 2360,
+      "y": 1405.5,
+      "net": "ROW4_N",
+      "padNumber": "1",
+      "designator": "S5",
+      "name": "A4",
+      "componentId": "td4c_s5"
+    },
+    {
+      "id": "td4c_s5e50",
+      "x": 2960,
+      "y": 1712.5,
+      "net": "CELL_4_6",
+      "padNumber": "10",
+      "designator": "S5",
+      "name": "A4",
+      "componentId": "td4c_s5"
+    },
+    {
+      "id": "td4c_s5e51",
+      "x": 2860,
+      "y": 1712.5,
+      "net": "CELL_4_5",
+      "padNumber": "11",
+      "designator": "S5",
+      "name": "A4",
+      "componentId": "td4c_s5"
+    },
+    {
+      "id": "td4c_s5e52",
+      "x": 2760,
+      "y": 1712.5,
+      "net": "CELL_4_4",
+      "padNumber": "12",
+      "designator": "S5",
+      "name": "A4",
+      "componentId": "td4c_s5"
+    },
+    {
+      "id": "td4c_s5e53",
+      "x": 2660,
+      "y": 1712.5,
+      "net": "CELL_4_3",
+      "padNumber": "13",
+      "designator": "S5",
+      "name": "A4",
+      "componentId": "td4c_s5"
+    },
+    {
+      "id": "td4c_s5e54",
+      "x": 2560,
+      "y": 1712.5,
+      "net": "CELL_4_2",
+      "padNumber": "14",
+      "designator": "S5",
+      "name": "A4",
+      "componentId": "td4c_s5"
+    },
+    {
+      "id": "td4c_s5e55",
+      "x": 2460,
+      "y": 1712.5,
+      "net": "CELL_4_1",
+      "padNumber": "15",
+      "designator": "S5",
+      "name": "A4",
+      "componentId": "td4c_s5"
+    },
+    {
+      "id": "td4c_s5e56",
+      "x": 2360,
+      "y": 1712.5,
+      "net": "CELL_4_0",
+      "padNumber": "16",
+      "designator": "S5",
+      "name": "A4",
+      "componentId": "td4c_s5"
+    },
+    {
+      "id": "td4c_s5e42",
+      "x": 2460,
+      "y": 1405.5,
+      "net": "ROW4_N",
+      "padNumber": "2",
+      "designator": "S5",
+      "name": "A4",
+      "componentId": "td4c_s5"
+    },
+    {
+      "id": "td4c_s5e43",
+      "x": 2560,
+      "y": 1405.5,
+      "net": "ROW4_N",
+      "padNumber": "3",
+      "designator": "S5",
+      "name": "A4",
+      "componentId": "td4c_s5"
+    },
+    {
+      "id": "td4c_s5e44",
+      "x": 2660,
+      "y": 1405.5,
+      "net": "ROW4_N",
+      "padNumber": "4",
+      "designator": "S5",
+      "name": "A4",
+      "componentId": "td4c_s5"
+    },
+    {
+      "id": "td4c_s5e45",
+      "x": 2760,
+      "y": 1405.5,
+      "net": "ROW4_N",
+      "padNumber": "5",
+      "designator": "S5",
+      "name": "A4",
+      "componentId": "td4c_s5"
+    },
+    {
+      "id": "td4c_s5e46",
+      "x": 2860,
+      "y": 1405.5,
+      "net": "ROW4_N",
+      "padNumber": "6",
+      "designator": "S5",
+      "name": "A4",
+      "componentId": "td4c_s5"
+    },
+    {
+      "id": "td4c_s5e47",
+      "x": 2960,
+      "y": 1405.5,
+      "net": "ROW4_N",
+      "padNumber": "7",
+      "designator": "S5",
+      "name": "A4",
+      "componentId": "td4c_s5"
+    },
+    {
+      "id": "td4c_s5e48",
+      "x": 3060,
+      "y": 1405.5,
+      "net": "ROW4_N",
+      "padNumber": "8",
+      "designator": "S5",
+      "name": "A4",
+      "componentId": "td4c_s5"
+    },
+    {
+      "id": "td4c_s5e49",
+      "x": 3060,
+      "y": 1712.5,
+      "net": "CELL_4_7",
+      "padNumber": "9",
+      "designator": "S5",
+      "name": "A4",
+      "componentId": "td4c_s5"
+    },
+    {
+      "id": "td4c_s6e41",
+      "x": 3269,
+      "y": 1405.5,
+      "net": "ROW5_N",
+      "padNumber": "1",
+      "designator": "S6",
+      "name": "A5",
+      "componentId": "td4c_s6"
+    },
+    {
+      "id": "td4c_s6e50",
+      "x": 3869,
+      "y": 1712.5,
+      "net": "CELL_5_6",
+      "padNumber": "10",
+      "designator": "S6",
+      "name": "A5",
+      "componentId": "td4c_s6"
+    },
+    {
+      "id": "td4c_s6e51",
+      "x": 3769,
+      "y": 1712.5,
+      "net": "CELL_5_5",
+      "padNumber": "11",
+      "designator": "S6",
+      "name": "A5",
+      "componentId": "td4c_s6"
+    },
+    {
+      "id": "td4c_s6e52",
+      "x": 3669,
+      "y": 1712.5,
+      "net": "CELL_5_4",
+      "padNumber": "12",
+      "designator": "S6",
+      "name": "A5",
+      "componentId": "td4c_s6"
+    },
+    {
+      "id": "td4c_s6e53",
+      "x": 3569,
+      "y": 1712.5,
+      "net": "CELL_5_3",
+      "padNumber": "13",
+      "designator": "S6",
+      "name": "A5",
+      "componentId": "td4c_s6"
+    },
+    {
+      "id": "td4c_s6e54",
+      "x": 3469,
+      "y": 1712.5,
+      "net": "CELL_5_2",
+      "padNumber": "14",
+      "designator": "S6",
+      "name": "A5",
+      "componentId": "td4c_s6"
+    },
+    {
+      "id": "td4c_s6e55",
+      "x": 3369,
+      "y": 1712.5,
+      "net": "CELL_5_1",
+      "padNumber": "15",
+      "designator": "S6",
+      "name": "A5",
+      "componentId": "td4c_s6"
+    },
+    {
+      "id": "td4c_s6e56",
+      "x": 3269,
+      "y": 1712.5,
+      "net": "CELL_5_0",
+      "padNumber": "16",
+      "designator": "S6",
+      "name": "A5",
+      "componentId": "td4c_s6"
+    },
+    {
+      "id": "td4c_s6e42",
+      "x": 3369,
+      "y": 1405.5,
+      "net": "ROW5_N",
+      "padNumber": "2",
+      "designator": "S6",
+      "name": "A5",
+      "componentId": "td4c_s6"
+    },
+    {
+      "id": "td4c_s6e43",
+      "x": 3469,
+      "y": 1405.5,
+      "net": "ROW5_N",
+      "padNumber": "3",
+      "designator": "S6",
+      "name": "A5",
+      "componentId": "td4c_s6"
+    },
+    {
+      "id": "td4c_s6e44",
+      "x": 3569,
+      "y": 1405.5,
+      "net": "ROW5_N",
+      "padNumber": "4",
+      "designator": "S6",
+      "name": "A5",
+      "componentId": "td4c_s6"
+    },
+    {
+      "id": "td4c_s6e45",
+      "x": 3669,
+      "y": 1405.5,
+      "net": "ROW5_N",
+      "padNumber": "5",
+      "designator": "S6",
+      "name": "A5",
+      "componentId": "td4c_s6"
+    },
+    {
+      "id": "td4c_s6e46",
+      "x": 3769,
+      "y": 1405.5,
+      "net": "ROW5_N",
+      "padNumber": "6",
+      "designator": "S6",
+      "name": "A5",
+      "componentId": "td4c_s6"
+    },
+    {
+      "id": "td4c_s6e47",
+      "x": 3869,
+      "y": 1405.5,
+      "net": "ROW5_N",
+      "padNumber": "7",
+      "designator": "S6",
+      "name": "A5",
+      "componentId": "td4c_s6"
+    },
+    {
+      "id": "td4c_s6e48",
+      "x": 3969,
+      "y": 1405.5,
+      "net": "ROW5_N",
+      "padNumber": "8",
+      "designator": "S6",
+      "name": "A5",
+      "componentId": "td4c_s6"
+    },
+    {
+      "id": "td4c_s6e49",
+      "x": 3969,
+      "y": 1712.5,
+      "net": "CELL_5_7",
+      "padNumber": "9",
+      "designator": "S6",
+      "name": "A5",
+      "componentId": "td4c_s6"
+    },
+    {
+      "id": "td4c_s7e41",
+      "x": 4178,
+      "y": 1405.5,
+      "net": "ROW6_N",
+      "padNumber": "1",
+      "designator": "S7",
+      "name": "A6",
+      "componentId": "td4c_s7"
+    },
+    {
+      "id": "td4c_s7e50",
+      "x": 4778,
+      "y": 1712.5,
+      "net": "CELL_6_6",
+      "padNumber": "10",
+      "designator": "S7",
+      "name": "A6",
+      "componentId": "td4c_s7"
+    },
+    {
+      "id": "td4c_s7e51",
+      "x": 4678,
+      "y": 1712.5,
+      "net": "CELL_6_5",
+      "padNumber": "11",
+      "designator": "S7",
+      "name": "A6",
+      "componentId": "td4c_s7"
+    },
+    {
+      "id": "td4c_s7e52",
+      "x": 4578,
+      "y": 1712.5,
+      "net": "CELL_6_4",
+      "padNumber": "12",
+      "designator": "S7",
+      "name": "A6",
+      "componentId": "td4c_s7"
+    },
+    {
+      "id": "td4c_s7e53",
+      "x": 4478,
+      "y": 1712.5,
+      "net": "CELL_6_3",
+      "padNumber": "13",
+      "designator": "S7",
+      "name": "A6",
+      "componentId": "td4c_s7"
+    },
+    {
+      "id": "td4c_s7e54",
+      "x": 4378,
+      "y": 1712.5,
+      "net": "CELL_6_2",
+      "padNumber": "14",
+      "designator": "S7",
+      "name": "A6",
+      "componentId": "td4c_s7"
+    },
+    {
+      "id": "td4c_s7e55",
+      "x": 4278,
+      "y": 1712.5,
+      "net": "CELL_6_1",
+      "padNumber": "15",
+      "designator": "S7",
+      "name": "A6",
+      "componentId": "td4c_s7"
+    },
+    {
+      "id": "td4c_s7e56",
+      "x": 4178,
+      "y": 1712.5,
+      "net": "CELL_6_0",
+      "padNumber": "16",
+      "designator": "S7",
+      "name": "A6",
+      "componentId": "td4c_s7"
+    },
+    {
+      "id": "td4c_s7e42",
+      "x": 4278,
+      "y": 1405.5,
+      "net": "ROW6_N",
+      "padNumber": "2",
+      "designator": "S7",
+      "name": "A6",
+      "componentId": "td4c_s7"
+    },
+    {
+      "id": "td4c_s7e43",
+      "x": 4378,
+      "y": 1405.5,
+      "net": "ROW6_N",
+      "padNumber": "3",
+      "designator": "S7",
+      "name": "A6",
+      "componentId": "td4c_s7"
+    },
+    {
+      "id": "td4c_s7e44",
+      "x": 4478,
+      "y": 1405.5,
+      "net": "ROW6_N",
+      "padNumber": "4",
+      "designator": "S7",
+      "name": "A6",
+      "componentId": "td4c_s7"
+    },
+    {
+      "id": "td4c_s7e45",
+      "x": 4578,
+      "y": 1405.5,
+      "net": "ROW6_N",
+      "padNumber": "5",
+      "designator": "S7",
+      "name": "A6",
+      "componentId": "td4c_s7"
+    },
+    {
+      "id": "td4c_s7e46",
+      "x": 4678,
+      "y": 1405.5,
+      "net": "ROW6_N",
+      "padNumber": "6",
+      "designator": "S7",
+      "name": "A6",
+      "componentId": "td4c_s7"
+    },
+    {
+      "id": "td4c_s7e47",
+      "x": 4778,
+      "y": 1405.5,
+      "net": "ROW6_N",
+      "padNumber": "7",
+      "designator": "S7",
+      "name": "A6",
+      "componentId": "td4c_s7"
+    },
+    {
+      "id": "td4c_s7e48",
+      "x": 4878,
+      "y": 1405.5,
+      "net": "ROW6_N",
+      "padNumber": "8",
+      "designator": "S7",
+      "name": "A6",
+      "componentId": "td4c_s7"
+    },
+    {
+      "id": "td4c_s7e49",
+      "x": 4878,
+      "y": 1712.5,
+      "net": "CELL_6_7",
+      "padNumber": "9",
+      "designator": "S7",
+      "name": "A6",
+      "componentId": "td4c_s7"
+    },
+    {
+      "id": "td4c_s8e41",
+      "x": 5086,
+      "y": 1405.5,
+      "net": "ROW7_N",
+      "padNumber": "1",
+      "designator": "S8",
+      "name": "A7",
+      "componentId": "td4c_s8"
+    },
+    {
+      "id": "td4c_s8e50",
+      "x": 5686,
+      "y": 1712.5,
+      "net": "CELL_7_6",
+      "padNumber": "10",
+      "designator": "S8",
+      "name": "A7",
+      "componentId": "td4c_s8"
+    },
+    {
+      "id": "td4c_s8e51",
+      "x": 5586,
+      "y": 1712.5,
+      "net": "CELL_7_5",
+      "padNumber": "11",
+      "designator": "S8",
+      "name": "A7",
+      "componentId": "td4c_s8"
+    },
+    {
+      "id": "td4c_s8e52",
+      "x": 5486,
+      "y": 1712.5,
+      "net": "CELL_7_4",
+      "padNumber": "12",
+      "designator": "S8",
+      "name": "A7",
+      "componentId": "td4c_s8"
+    },
+    {
+      "id": "td4c_s8e53",
+      "x": 5386,
+      "y": 1712.5,
+      "net": "CELL_7_3",
+      "padNumber": "13",
+      "designator": "S8",
+      "name": "A7",
+      "componentId": "td4c_s8"
+    },
+    {
+      "id": "td4c_s8e54",
+      "x": 5286,
+      "y": 1712.5,
+      "net": "CELL_7_2",
+      "padNumber": "14",
+      "designator": "S8",
+      "name": "A7",
+      "componentId": "td4c_s8"
+    },
+    {
+      "id": "td4c_s8e55",
+      "x": 5186,
+      "y": 1712.5,
+      "net": "CELL_7_1",
+      "padNumber": "15",
+      "designator": "S8",
+      "name": "A7",
+      "componentId": "td4c_s8"
+    },
+    {
+      "id": "td4c_s8e56",
+      "x": 5086,
+      "y": 1712.5,
+      "net": "CELL_7_0",
+      "padNumber": "16",
+      "designator": "S8",
+      "name": "A7",
+      "componentId": "td4c_s8"
+    },
+    {
+      "id": "td4c_s8e42",
+      "x": 5186,
+      "y": 1405.5,
+      "net": "ROW7_N",
+      "padNumber": "2",
+      "designator": "S8",
+      "name": "A7",
+      "componentId": "td4c_s8"
+    },
+    {
+      "id": "td4c_s8e43",
+      "x": 5286,
+      "y": 1405.5,
+      "net": "ROW7_N",
+      "padNumber": "3",
+      "designator": "S8",
+      "name": "A7",
+      "componentId": "td4c_s8"
+    },
+    {
+      "id": "td4c_s8e44",
+      "x": 5386,
+      "y": 1405.5,
+      "net": "ROW7_N",
+      "padNumber": "4",
+      "designator": "S8",
+      "name": "A7",
+      "componentId": "td4c_s8"
+    },
+    {
+      "id": "td4c_s8e45",
+      "x": 5486,
+      "y": 1405.5,
+      "net": "ROW7_N",
+      "padNumber": "5",
+      "designator": "S8",
+      "name": "A7",
+      "componentId": "td4c_s8"
+    },
+    {
+      "id": "td4c_s8e46",
+      "x": 5586,
+      "y": 1405.5,
+      "net": "ROW7_N",
+      "padNumber": "6",
+      "designator": "S8",
+      "name": "A7",
+      "componentId": "td4c_s8"
+    },
+    {
+      "id": "td4c_s8e47",
+      "x": 5686,
+      "y": 1405.5,
+      "net": "ROW7_N",
+      "padNumber": "7",
+      "designator": "S8",
+      "name": "A7",
+      "componentId": "td4c_s8"
+    },
+    {
+      "id": "td4c_s8e48",
+      "x": 5786,
+      "y": 1405.5,
+      "net": "ROW7_N",
+      "padNumber": "8",
+      "designator": "S8",
+      "name": "A7",
+      "componentId": "td4c_s8"
+    },
+    {
+      "id": "td4c_s8e49",
+      "x": 5786,
+      "y": 1712.5,
+      "net": "CELL_7_7",
+      "padNumber": "9",
+      "designator": "S8",
+      "name": "A7",
+      "componentId": "td4c_s8"
+    },
+    {
+      "id": "td4c_s9e41",
+      "x": 2360,
+      "y": 2303.5,
+      "net": "ROW8_N",
+      "padNumber": "1",
+      "designator": "S9",
+      "name": "A8",
+      "componentId": "td4c_s9"
+    },
+    {
+      "id": "td4c_s9e50",
+      "x": 2960,
+      "y": 2610.5,
+      "net": "CELL_8_6",
+      "padNumber": "10",
+      "designator": "S9",
+      "name": "A8",
+      "componentId": "td4c_s9"
+    },
+    {
+      "id": "td4c_s9e51",
+      "x": 2860,
+      "y": 2610.5,
+      "net": "CELL_8_5",
+      "padNumber": "11",
+      "designator": "S9",
+      "name": "A8",
+      "componentId": "td4c_s9"
+    },
+    {
+      "id": "td4c_s9e52",
+      "x": 2760,
+      "y": 2610.5,
+      "net": "CELL_8_4",
+      "padNumber": "12",
+      "designator": "S9",
+      "name": "A8",
+      "componentId": "td4c_s9"
+    },
+    {
+      "id": "td4c_s9e53",
+      "x": 2660,
+      "y": 2610.5,
+      "net": "CELL_8_3",
+      "padNumber": "13",
+      "designator": "S9",
+      "name": "A8",
+      "componentId": "td4c_s9"
+    },
+    {
+      "id": "td4c_s9e54",
+      "x": 2560,
+      "y": 2610.5,
+      "net": "CELL_8_2",
+      "padNumber": "14",
+      "designator": "S9",
+      "name": "A8",
+      "componentId": "td4c_s9"
+    },
+    {
+      "id": "td4c_s9e55",
+      "x": 2460,
+      "y": 2610.5,
+      "net": "CELL_8_1",
+      "padNumber": "15",
+      "designator": "S9",
+      "name": "A8",
+      "componentId": "td4c_s9"
+    },
+    {
+      "id": "td4c_s9e56",
+      "x": 2360,
+      "y": 2610.5,
+      "net": "CELL_8_0",
+      "padNumber": "16",
+      "designator": "S9",
+      "name": "A8",
+      "componentId": "td4c_s9"
+    },
+    {
+      "id": "td4c_s9e42",
+      "x": 2460,
+      "y": 2303.5,
+      "net": "ROW8_N",
+      "padNumber": "2",
+      "designator": "S9",
+      "name": "A8",
+      "componentId": "td4c_s9"
+    },
+    {
+      "id": "td4c_s9e43",
+      "x": 2560,
+      "y": 2303.5,
+      "net": "ROW8_N",
+      "padNumber": "3",
+      "designator": "S9",
+      "name": "A8",
+      "componentId": "td4c_s9"
+    },
+    {
+      "id": "td4c_s9e44",
+      "x": 2660,
+      "y": 2303.5,
+      "net": "ROW8_N",
+      "padNumber": "4",
+      "designator": "S9",
+      "name": "A8",
+      "componentId": "td4c_s9"
+    },
+    {
+      "id": "td4c_s9e45",
+      "x": 2760,
+      "y": 2303.5,
+      "net": "ROW8_N",
+      "padNumber": "5",
+      "designator": "S9",
+      "name": "A8",
+      "componentId": "td4c_s9"
+    },
+    {
+      "id": "td4c_s9e46",
+      "x": 2860,
+      "y": 2303.5,
+      "net": "ROW8_N",
+      "padNumber": "6",
+      "designator": "S9",
+      "name": "A8",
+      "componentId": "td4c_s9"
+    },
+    {
+      "id": "td4c_s9e47",
+      "x": 2960,
+      "y": 2303.5,
+      "net": "ROW8_N",
+      "padNumber": "7",
+      "designator": "S9",
+      "name": "A8",
+      "componentId": "td4c_s9"
+    },
+    {
+      "id": "td4c_s9e48",
+      "x": 3060,
+      "y": 2303.5,
+      "net": "ROW8_N",
+      "padNumber": "8",
+      "designator": "S9",
+      "name": "A8",
+      "componentId": "td4c_s9"
+    },
+    {
+      "id": "td4c_s9e49",
+      "x": 3060,
+      "y": 2610.5,
+      "net": "CELL_8_7",
+      "padNumber": "9",
+      "designator": "S9",
+      "name": "A8",
+      "componentId": "td4c_s9"
+    },
+    {
+      "id": "td4c_u1e52",
+      "x": 1767,
+      "y": 1078,
+      "net": "",
+      "padNumber": "1",
+      "designator": "U1",
+      "name": "SN74HC74N",
+      "componentId": "td4c_u1"
+    },
+    {
+      "id": "td4c_u1e63",
+      "x": 1467,
+      "y": 1478,
+      "net": "VCC",
+      "padNumber": "10",
+      "designator": "U1",
+      "name": "SN74HC74N",
+      "componentId": "td4c_u1"
+    },
+    {
+      "id": "td4c_u1e62",
+      "x": 1467,
+      "y": 1378,
+      "net": "CLOCK",
+      "padNumber": "11",
+      "designator": "U1",
+      "name": "SN74HC74N",
+      "componentId": "td4c_u1"
+    },
+    {
+      "id": "td4c_u1e61",
+      "x": 1467,
+      "y": 1278,
+      "net": "ALU_CARRY",
+      "padNumber": "12",
+      "designator": "U1",
+      "name": "SN74HC74N",
+      "componentId": "td4c_u1"
+    },
+    {
+      "id": "td4c_u1e60",
+      "x": 1467,
+      "y": 1178,
+      "net": "RESET_N",
+      "padNumber": "13",
+      "designator": "U1",
+      "name": "SN74HC74N",
+      "componentId": "td4c_u1"
+    },
+    {
+      "id": "td4c_u1e59",
+      "x": 1467,
+      "y": 1078,
+      "net": "VCC",
+      "padNumber": "14",
+      "designator": "U1",
+      "name": "SN74HC74N",
+      "componentId": "td4c_u1"
+    },
+    {
+      "id": "td4c_u1e53",
+      "x": 1767,
+      "y": 1178,
+      "net": "",
+      "padNumber": "2",
+      "designator": "U1",
+      "name": "SN74HC74N",
+      "componentId": "td4c_u1"
+    },
+    {
+      "id": "td4c_u1e54",
+      "x": 1767,
+      "y": 1278,
+      "net": "",
+      "padNumber": "3",
+      "designator": "U1",
+      "name": "SN74HC74N",
+      "componentId": "td4c_u1"
+    },
+    {
+      "id": "td4c_u1e55",
+      "x": 1767,
+      "y": 1378,
+      "net": "",
+      "padNumber": "4",
+      "designator": "U1",
+      "name": "SN74HC74N",
+      "componentId": "td4c_u1"
+    },
+    {
+      "id": "td4c_u1e56",
+      "x": 1767,
+      "y": 1478,
+      "net": "",
+      "padNumber": "5",
+      "designator": "U1",
+      "name": "SN74HC74N",
+      "componentId": "td4c_u1"
+    },
+    {
+      "id": "td4c_u1e57",
+      "x": 1767,
+      "y": 1578,
+      "net": "",
+      "padNumber": "6",
+      "designator": "U1",
+      "name": "SN74HC74N",
+      "componentId": "td4c_u1"
+    },
+    {
+      "id": "td4c_u1e58",
+      "x": 1767,
+      "y": 1678,
+      "net": "GND",
+      "padNumber": "7",
+      "designator": "U1",
+      "name": "SN74HC74N",
+      "componentId": "td4c_u1"
+    },
+    {
+      "id": "td4c_u1e65",
+      "x": 1467,
+      "y": 1678,
+      "net": "CARRY_N",
+      "padNumber": "8",
+      "designator": "U1",
+      "name": "SN74HC74N",
+      "componentId": "td4c_u1"
+    },
+    {
+      "id": "td4c_u1e64",
+      "x": 1467,
+      "y": 1578,
+      "net": "CARRY",
+      "padNumber": "9",
+      "designator": "U1",
+      "name": "SN74HC74N",
+      "componentId": "td4c_u1"
+    },
+    {
+      "id": "td4c_u10e65",
+      "x": 831,
+      "y": 2001,
+      "net": "D4",
+      "padNumber": "1",
+      "designator": "U10",
+      "name": "SN74HC32N",
+      "componentId": "td4c_u10"
+    },
+    {
+      "id": "td4c_u10e54",
+      "x": 531,
+      "y": 2401,
+      "net": "D7",
+      "padNumber": "10",
+      "designator": "U10",
+      "name": "SN74HC32N",
+      "componentId": "td4c_u10"
+    },
+    {
+      "id": "td4c_u10e55",
+      "x": 531,
+      "y": 2301,
+      "net": "LOAD1_N",
+      "padNumber": "11",
+      "designator": "U10",
+      "name": "SN74HC32N",
+      "componentId": "td4c_u10"
+    },
+    {
+      "id": "td4c_u10e56",
+      "x": 531,
+      "y": 2201,
+      "net": "D6_N",
+      "padNumber": "12",
+      "designator": "U10",
+      "name": "SN74HC32N",
+      "componentId": "td4c_u10"
+    },
+    {
+      "id": "td4c_u10e57",
+      "x": 531,
+      "y": 2101,
+      "net": "D7",
+      "padNumber": "13",
+      "designator": "U10",
+      "name": "SN74HC32N",
+      "componentId": "td4c_u10"
+    },
+    {
+      "id": "td4c_u10e58",
+      "x": 531,
+      "y": 2001,
+      "net": "VCC",
+      "padNumber": "14",
+      "designator": "U10",
+      "name": "SN74HC32N",
+      "componentId": "td4c_u10"
+    },
+    {
+      "id": "td4c_u10e64",
+      "x": 831,
+      "y": 2101,
+      "net": "CARRY_N",
+      "padNumber": "2",
+      "designator": "U10",
+      "name": "SN74HC32N",
+      "componentId": "td4c_u10"
+    },
+    {
+      "id": "td4c_u10e63",
+      "x": 831,
+      "y": 2201,
+      "net": "COND_OK",
+      "padNumber": "3",
+      "designator": "U10",
+      "name": "SN74HC32N",
+      "componentId": "td4c_u10"
+    },
+    {
+      "id": "td4c_u10e62",
+      "x": 831,
+      "y": 2301,
+      "net": "D4",
+      "padNumber": "4",
+      "designator": "U10",
+      "name": "SN74HC32N",
+      "componentId": "td4c_u10"
+    },
+    {
+      "id": "td4c_u10e61",
+      "x": 831,
+      "y": 2401,
+      "net": "D7",
+      "padNumber": "5",
+      "designator": "U10",
+      "name": "SN74HC32N",
+      "componentId": "td4c_u10"
+    },
+    {
+      "id": "td4c_u10e60",
+      "x": 831,
+      "y": 2501,
+      "net": "SEL_A",
+      "padNumber": "6",
+      "designator": "U10",
+      "name": "SN74HC32N",
+      "componentId": "td4c_u10"
+    },
+    {
+      "id": "td4c_u10e59",
+      "x": 831,
+      "y": 2601,
+      "net": "GND",
+      "padNumber": "7",
+      "designator": "U10",
+      "name": "SN74HC32N",
+      "componentId": "td4c_u10"
+    },
+    {
+      "id": "td4c_u10e52",
+      "x": 531,
+      "y": 2601,
+      "net": "LOAD0_N",
+      "padNumber": "8",
+      "designator": "U10",
+      "name": "SN74HC32N",
+      "componentId": "td4c_u10"
+    },
+    {
+      "id": "td4c_u10e53",
+      "x": 531,
+      "y": 2501,
+      "net": "D6",
+      "padNumber": "9",
+      "designator": "U10",
+      "name": "SN74HC32N",
+      "componentId": "td4c_u10"
+    },
+    {
+      "id": "td4c_u11e65",
+      "x": 365,
+      "y": 2001,
+      "net": "VCC",
+      "padNumber": "1",
+      "designator": "U11",
+      "name": "SN74HC10N",
+      "componentId": "td4c_u11"
+    },
+    {
+      "id": "td4c_u11e54",
+      "x": 65,
+      "y": 2401,
+      "net": "D7",
+      "padNumber": "10",
+      "designator": "U11",
+      "name": "SN74HC10N",
+      "componentId": "td4c_u11"
+    },
+    {
+      "id": "td4c_u11e55",
+      "x": 65,
+      "y": 2301,
+      "net": "COND_OK",
+      "padNumber": "11",
+      "designator": "U11",
+      "name": "SN74HC10N",
+      "componentId": "td4c_u11"
+    },
+    {
+      "id": "td4c_u11e56",
+      "x": 65,
+      "y": 2201,
+      "net": "D6_N",
+      "padNumber": "12",
+      "designator": "U11",
+      "name": "SN74HC10N",
+      "componentId": "td4c_u11"
+    },
+    {
+      "id": "td4c_u11e57",
+      "x": 65,
+      "y": 2101,
+      "net": "D6",
+      "padNumber": "13",
+      "designator": "U11",
+      "name": "SN74HC10N",
+      "componentId": "td4c_u11"
+    },
+    {
+      "id": "td4c_u11e58",
+      "x": 65,
+      "y": 2001,
+      "net": "VCC",
+      "padNumber": "14",
+      "designator": "U11",
+      "name": "SN74HC10N",
+      "componentId": "td4c_u11"
+    },
+    {
+      "id": "td4c_u11e64",
+      "x": 365,
+      "y": 2101,
+      "net": "VCC",
+      "padNumber": "2",
+      "designator": "U11",
+      "name": "SN74HC10N",
+      "componentId": "td4c_u11"
+    },
+    {
+      "id": "td4c_u11e63",
+      "x": 365,
+      "y": 2201,
+      "net": "VCC",
+      "padNumber": "3",
+      "designator": "U11",
+      "name": "SN74HC10N",
+      "componentId": "td4c_u11"
+    },
+    {
+      "id": "td4c_u11e62",
+      "x": 365,
+      "y": 2301,
+      "net": "D6_N",
+      "padNumber": "4",
+      "designator": "U11",
+      "name": "SN74HC10N",
+      "componentId": "td4c_u11"
+    },
+    {
+      "id": "td4c_u11e61",
+      "x": 365,
+      "y": 2401,
+      "net": "D7",
+      "padNumber": "5",
+      "designator": "U11",
+      "name": "SN74HC10N",
+      "componentId": "td4c_u11"
+    },
+    {
+      "id": "td4c_u11e60",
+      "x": 365,
+      "y": 2501,
+      "net": "LOAD2_N",
+      "padNumber": "6",
+      "designator": "U11",
+      "name": "SN74HC10N",
+      "componentId": "td4c_u11"
+    },
+    {
+      "id": "td4c_u11e59",
+      "x": 365,
+      "y": 2601,
+      "net": "GND",
+      "padNumber": "7",
+      "designator": "U11",
+      "name": "SN74HC10N",
+      "componentId": "td4c_u11"
+    },
+    {
+      "id": "td4c_u11e52",
+      "x": 65,
+      "y": 2601,
+      "net": "LOAD3_N",
+      "padNumber": "8",
+      "designator": "U11",
+      "name": "SN74HC10N",
+      "componentId": "td4c_u11"
+    },
+    {
+      "id": "td4c_u11e53",
+      "x": 65,
+      "y": 2501,
+      "net": "D6",
+      "padNumber": "9",
+      "designator": "U11",
+      "name": "SN74HC10N",
+      "componentId": "td4c_u11"
+    },
+    {
+      "id": "td4c_u12e51",
+      "x": 2162.3,
+      "y": 1996,
+      "net": "GND",
+      "padNumber": "1",
+      "designator": "U12",
+      "name": "SN74HC540N",
+      "componentId": "td4c_u12"
+    },
+    {
+      "id": "td4c_u12e69",
+      "x": 2162.3,
+      "y": 2896,
+      "net": "GND",
+      "padNumber": "10",
+      "designator": "U12",
+      "name": "SN74HC540N",
+      "componentId": "td4c_u12"
+    },
+    {
+      "id": "td4c_u12e70",
+      "x": 1849.7,
+      "y": 2896,
+      "net": "D7",
+      "padNumber": "11",
+      "designator": "U12",
+      "name": "SN74HC540N",
+      "componentId": "td4c_u12"
+    },
+    {
+      "id": "td4c_u12e68",
+      "x": 1849.7,
+      "y": 2796,
+      "net": "D6",
+      "padNumber": "12",
+      "designator": "U12",
+      "name": "SN74HC540N",
+      "componentId": "td4c_u12"
+    },
+    {
+      "id": "td4c_u12e66",
+      "x": 1849.7,
+      "y": 2696,
+      "net": "D5",
+      "padNumber": "13",
+      "designator": "U12",
+      "name": "SN74HC540N",
+      "componentId": "td4c_u12"
+    },
+    {
+      "id": "td4c_u12e64",
+      "x": 1849.7,
+      "y": 2596,
+      "net": "D4",
+      "padNumber": "14",
+      "designator": "U12",
+      "name": "SN74HC540N",
+      "componentId": "td4c_u12"
+    },
+    {
+      "id": "td4c_u12e62",
+      "x": 1849.7,
+      "y": 2496,
+      "net": "D3",
+      "padNumber": "15",
+      "designator": "U12",
+      "name": "SN74HC540N",
+      "componentId": "td4c_u12"
+    },
+    {
+      "id": "td4c_u12e60",
+      "x": 1849.7,
+      "y": 2396,
+      "net": "D2",
+      "padNumber": "16",
+      "designator": "U12",
+      "name": "SN74HC540N",
+      "componentId": "td4c_u12"
+    },
+    {
+      "id": "td4c_u12e58",
+      "x": 1849.7,
+      "y": 2296,
+      "net": "D1",
+      "padNumber": "17",
+      "designator": "U12",
+      "name": "SN74HC540N",
+      "componentId": "td4c_u12"
+    },
+    {
+      "id": "td4c_u12e56",
+      "x": 1849.7,
+      "y": 2196,
+      "net": "D0",
+      "padNumber": "18",
+      "designator": "U12",
+      "name": "SN74HC540N",
+      "componentId": "td4c_u12"
+    },
+    {
+      "id": "td4c_u12e54",
+      "x": 1849.7,
+      "y": 2096,
+      "net": "GND",
+      "padNumber": "19",
+      "designator": "U12",
+      "name": "SN74HC540N",
+      "componentId": "td4c_u12"
+    },
+    {
+      "id": "td4c_u12e53",
+      "x": 2162.3,
+      "y": 2096,
+      "net": "ROM_COL0",
+      "padNumber": "2",
+      "designator": "U12",
+      "name": "SN74HC540N",
+      "componentId": "td4c_u12"
+    },
+    {
+      "id": "td4c_u12e52",
+      "x": 1849.7,
+      "y": 1996,
+      "net": "VCC",
+      "padNumber": "20",
+      "designator": "U12",
+      "name": "SN74HC540N",
+      "componentId": "td4c_u12"
+    },
+    {
+      "id": "td4c_u12e55",
+      "x": 2162.3,
+      "y": 2196,
+      "net": "ROM_COL1",
+      "padNumber": "3",
+      "designator": "U12",
+      "name": "SN74HC540N",
+      "componentId": "td4c_u12"
+    },
+    {
+      "id": "td4c_u12e57",
+      "x": 2162.3,
+      "y": 2296,
+      "net": "ROM_COL2",
+      "padNumber": "4",
+      "designator": "U12",
+      "name": "SN74HC540N",
+      "componentId": "td4c_u12"
+    },
+    {
+      "id": "td4c_u12e59",
+      "x": 2162.3,
+      "y": 2396,
+      "net": "ROM_COL3",
+      "padNumber": "5",
+      "designator": "U12",
+      "name": "SN74HC540N",
+      "componentId": "td4c_u12"
+    },
+    {
+      "id": "td4c_u12e61",
+      "x": 2162.3,
+      "y": 2496,
+      "net": "ROM_COL4",
+      "padNumber": "6",
+      "designator": "U12",
+      "name": "SN74HC540N",
+      "componentId": "td4c_u12"
+    },
+    {
+      "id": "td4c_u12e63",
+      "x": 2162.3,
+      "y": 2596,
+      "net": "ROM_COL5",
+      "padNumber": "7",
+      "designator": "U12",
+      "name": "SN74HC540N",
+      "componentId": "td4c_u12"
+    },
+    {
+      "id": "td4c_u12e65",
+      "x": 2162.3,
+      "y": 2696,
+      "net": "ROM_COL6",
+      "padNumber": "8",
+      "designator": "U12",
+      "name": "SN74HC540N",
+      "componentId": "td4c_u12"
+    },
+    {
+      "id": "td4c_u12e67",
+      "x": 2162.3,
+      "y": 2796,
+      "net": "ROM_COL7",
+      "padNumber": "9",
+      "designator": "U12",
+      "name": "SN74HC540N",
+      "componentId": "td4c_u12"
+    },
+    {
+      "id": "td4c_u13e59",
+      "x": 2162.3,
+      "y": 710,
+      "net": "ROW0_N",
+      "padNumber": "1",
+      "designator": "U13",
+      "name": "SN74HC154NT",
+      "componentId": "td4c_u13"
+    },
+    {
+      "id": "td4c_u13e77",
+      "x": 2162.3,
+      "y": 1610,
+      "net": "ROW9_N",
+      "padNumber": "10",
+      "designator": "U13",
+      "name": "SN74HC154NT",
+      "componentId": "td4c_u13"
+    },
+    {
+      "id": "td4c_u13e79",
+      "x": 2162.3,
+      "y": 1710,
+      "net": "ROW10_N",
+      "padNumber": "11",
+      "designator": "U13",
+      "name": "SN74HC154NT",
+      "componentId": "td4c_u13"
+    },
+    {
+      "id": "td4c_u13e81",
+      "x": 2162.3,
+      "y": 1810,
+      "net": "GND",
+      "padNumber": "12",
+      "designator": "U13",
+      "name": "SN74HC154NT",
+      "componentId": "td4c_u13"
+    },
+    {
+      "id": "td4c_u13e82",
+      "x": 1849.7,
+      "y": 1810,
+      "net": "ROW11_N",
+      "padNumber": "13",
+      "designator": "U13",
+      "name": "SN74HC154NT",
+      "componentId": "td4c_u13"
+    },
+    {
+      "id": "td4c_u13e80",
+      "x": 1849.7,
+      "y": 1710,
+      "net": "ROW12_N",
+      "padNumber": "14",
+      "designator": "U13",
+      "name": "SN74HC154NT",
+      "componentId": "td4c_u13"
+    },
+    {
+      "id": "td4c_u13e78",
+      "x": 1849.7,
+      "y": 1610,
+      "net": "ROW13_N",
+      "padNumber": "15",
+      "designator": "U13",
+      "name": "SN74HC154NT",
+      "componentId": "td4c_u13"
+    },
+    {
+      "id": "td4c_u13e76",
+      "x": 1849.7,
+      "y": 1510,
+      "net": "ROW14_N",
+      "padNumber": "16",
+      "designator": "U13",
+      "name": "SN74HC154NT",
+      "componentId": "td4c_u13"
+    },
+    {
+      "id": "td4c_u13e74",
+      "x": 1849.7,
+      "y": 1410,
+      "net": "ROW15_N",
+      "padNumber": "17",
+      "designator": "U13",
+      "name": "SN74HC154NT",
+      "componentId": "td4c_u13"
+    },
+    {
+      "id": "td4c_u13e72",
+      "x": 1849.7,
+      "y": 1310,
+      "net": "GND",
+      "padNumber": "18",
+      "designator": "U13",
+      "name": "SN74HC154NT",
+      "componentId": "td4c_u13"
+    },
+    {
+      "id": "td4c_u13e70",
+      "x": 1849.7,
+      "y": 1210,
+      "net": "GND",
+      "padNumber": "19",
+      "designator": "U13",
+      "name": "SN74HC154NT",
+      "componentId": "td4c_u13"
+    },
+    {
+      "id": "td4c_u13e61",
+      "x": 2162.3,
+      "y": 810,
+      "net": "ROW1_N",
+      "padNumber": "2",
+      "designator": "U13",
+      "name": "SN74HC154NT",
+      "componentId": "td4c_u13"
+    },
+    {
+      "id": "td4c_u13e68",
+      "x": 1849.7,
+      "y": 1110,
+      "net": "ADDR3",
+      "padNumber": "20",
+      "designator": "U13",
+      "name": "SN74HC154NT",
+      "componentId": "td4c_u13"
+    },
+    {
+      "id": "td4c_u13e66",
+      "x": 1849.7,
+      "y": 1010,
+      "net": "ADDR2",
+      "padNumber": "21",
+      "designator": "U13",
+      "name": "SN74HC154NT",
+      "componentId": "td4c_u13"
+    },
+    {
+      "id": "td4c_u13e64",
+      "x": 1849.7,
+      "y": 910,
+      "net": "ADDR1",
+      "padNumber": "22",
+      "designator": "U13",
+      "name": "SN74HC154NT",
+      "componentId": "td4c_u13"
+    },
+    {
+      "id": "td4c_u13e62",
+      "x": 1849.7,
+      "y": 810,
+      "net": "ADDR0",
+      "padNumber": "23",
+      "designator": "U13",
+      "name": "SN74HC154NT",
+      "componentId": "td4c_u13"
+    },
+    {
+      "id": "td4c_u13e60",
+      "x": 1849.7,
+      "y": 710,
+      "net": "VCC",
+      "padNumber": "24",
+      "designator": "U13",
+      "name": "SN74HC154NT",
+      "componentId": "td4c_u13"
+    },
+    {
+      "id": "td4c_u13e63",
+      "x": 2162.3,
+      "y": 910,
+      "net": "ROW2_N",
+      "padNumber": "3",
+      "designator": "U13",
+      "name": "SN74HC154NT",
+      "componentId": "td4c_u13"
+    },
+    {
+      "id": "td4c_u13e65",
+      "x": 2162.3,
+      "y": 1010,
+      "net": "ROW3_N",
+      "padNumber": "4",
+      "designator": "U13",
+      "name": "SN74HC154NT",
+      "componentId": "td4c_u13"
+    },
+    {
+      "id": "td4c_u13e67",
+      "x": 2162.3,
+      "y": 1110,
+      "net": "ROW4_N",
+      "padNumber": "5",
+      "designator": "U13",
+      "name": "SN74HC154NT",
+      "componentId": "td4c_u13"
+    },
+    {
+      "id": "td4c_u13e69",
+      "x": 2162.3,
+      "y": 1210,
+      "net": "ROW5_N",
+      "padNumber": "6",
+      "designator": "U13",
+      "name": "SN74HC154NT",
+      "componentId": "td4c_u13"
+    },
+    {
+      "id": "td4c_u13e71",
+      "x": 2162.3,
+      "y": 1310,
+      "net": "ROW6_N",
+      "padNumber": "7",
+      "designator": "U13",
+      "name": "SN74HC154NT",
+      "componentId": "td4c_u13"
+    },
+    {
+      "id": "td4c_u13e73",
+      "x": 2162.3,
+      "y": 1410,
+      "net": "ROW7_N",
+      "padNumber": "8",
+      "designator": "U13",
+      "name": "SN74HC154NT",
+      "componentId": "td4c_u13"
+    },
+    {
+      "id": "td4c_u13e75",
+      "x": 2162.3,
+      "y": 1510,
+      "net": "ROW8_N",
+      "padNumber": "9",
+      "designator": "U13",
+      "name": "SN74HC154NT",
+      "componentId": "td4c_u13"
+    },
+    {
+      "id": "td4c_u2e65",
+      "x": 461,
+      "y": 3207,
+      "net": "",
+      "padNumber": "1",
+      "designator": "U2",
+      "name": "SN74HC14N",
+      "componentId": "td4c_u2"
+    },
+    {
+      "id": "td4c_u2e54",
+      "x": 861,
+      "y": 3507,
+      "net": "OSC_MID",
+      "padNumber": "10",
+      "designator": "U2",
+      "name": "SN74HC14N",
+      "componentId": "td4c_u2"
+    },
+    {
+      "id": "td4c_u2e55",
+      "x": 761,
+      "y": 3507,
+      "net": "OSC_RC_IN",
+      "padNumber": "11",
+      "designator": "U2",
+      "name": "SN74HC14N",
+      "componentId": "td4c_u2"
+    },
+    {
+      "id": "td4c_u2e56",
+      "x": 661,
+      "y": 3507,
+      "net": "MANUAL_SHAPED",
+      "padNumber": "12",
+      "designator": "U2",
+      "name": "SN74HC14N",
+      "componentId": "td4c_u2"
+    },
+    {
+      "id": "td4c_u2e57",
+      "x": 561,
+      "y": 3507,
+      "net": "MANUAL_RC_IN",
+      "padNumber": "13",
+      "designator": "U2",
+      "name": "SN74HC14N",
+      "componentId": "td4c_u2"
+    },
+    {
+      "id": "td4c_u2e58",
+      "x": 461,
+      "y": 3507,
+      "net": "VCC",
+      "padNumber": "14",
+      "designator": "U2",
+      "name": "SN74HC14N",
+      "componentId": "td4c_u2"
+    },
+    {
+      "id": "td4c_u2e64",
+      "x": 561,
+      "y": 3207,
+      "net": "",
+      "padNumber": "2",
+      "designator": "U2",
+      "name": "SN74HC14N",
+      "componentId": "td4c_u2"
+    },
+    {
+      "id": "td4c_u2e63",
+      "x": 661,
+      "y": 3207,
+      "net": "RESET_BUF_IN",
+      "padNumber": "3",
+      "designator": "U2",
+      "name": "SN74HC14N",
+      "componentId": "td4c_u2"
+    },
+    {
+      "id": "td4c_u2e62",
+      "x": 761,
+      "y": 3207,
+      "net": "RESET_MID",
+      "padNumber": "4",
+      "designator": "U2",
+      "name": "SN74HC14N",
+      "componentId": "td4c_u2"
+    },
+    {
+      "id": "td4c_u2e61",
+      "x": 861,
+      "y": 3207,
+      "net": "RESET_MID",
+      "padNumber": "5",
+      "designator": "U2",
+      "name": "SN74HC14N",
+      "componentId": "td4c_u2"
+    },
+    {
+      "id": "td4c_u2e60",
+      "x": 961,
+      "y": 3207,
+      "net": "RESET_N",
+      "padNumber": "6",
+      "designator": "U2",
+      "name": "SN74HC14N",
+      "componentId": "td4c_u2"
+    },
+    {
+      "id": "td4c_u2e59",
+      "x": 1061,
+      "y": 3207,
+      "net": "GND",
+      "padNumber": "7",
+      "designator": "U2",
+      "name": "SN74HC14N",
+      "componentId": "td4c_u2"
+    },
+    {
+      "id": "td4c_u2e52",
+      "x": 1061,
+      "y": 3507,
+      "net": "OSC_OUT",
+      "padNumber": "8",
+      "designator": "U2",
+      "name": "SN74HC14N",
+      "componentId": "td4c_u2"
+    },
+    {
+      "id": "td4c_u2e53",
+      "x": 961,
+      "y": 3507,
+      "net": "OSC_MID",
+      "padNumber": "9",
+      "designator": "U2",
+      "name": "SN74HC14N",
+      "componentId": "td4c_u2"
+    },
+    {
+      "id": "td4c_u3e39",
+      "x": 371.3,
+      "y": 158,
+      "net": "RESET_N",
+      "padNumber": "1",
+      "designator": "U3",
+      "name": "SN74HC161N",
+      "componentId": "td4c_u3"
+    },
+    {
+      "id": "td4c_u3e48",
+      "x": 58.7,
+      "y": 758,
+      "net": "VCC",
+      "padNumber": "10",
+      "designator": "U3",
+      "name": "SN74HC161N",
+      "componentId": "td4c_u3"
+    },
+    {
+      "id": "td4c_u3e49",
+      "x": 58.7,
+      "y": 658,
+      "net": "A_REG3",
+      "padNumber": "11",
+      "designator": "U3",
+      "name": "SN74HC161N",
+      "componentId": "td4c_u3"
+    },
+    {
+      "id": "td4c_u3e50",
+      "x": 58.7,
+      "y": 558,
+      "net": "A_REG2",
+      "padNumber": "12",
+      "designator": "U3",
+      "name": "SN74HC161N",
+      "componentId": "td4c_u3"
+    },
+    {
+      "id": "td4c_u3e51",
+      "x": 58.7,
+      "y": 458,
+      "net": "A_REG1",
+      "padNumber": "13",
+      "designator": "U3",
+      "name": "SN74HC161N",
+      "componentId": "td4c_u3"
+    },
+    {
+      "id": "td4c_u3e52",
+      "x": 58.7,
+      "y": 358,
+      "net": "A_REG0",
+      "padNumber": "14",
+      "designator": "U3",
+      "name": "SN74HC161N",
+      "componentId": "td4c_u3"
+    },
+    {
+      "id": "td4c_u3e53",
+      "x": 58.7,
+      "y": 258,
+      "net": "",
+      "padNumber": "15",
+      "designator": "U3",
+      "name": "SN74HC161N",
+      "componentId": "td4c_u3"
+    },
+    {
+      "id": "td4c_u3e54",
+      "x": 58.7,
+      "y": 158,
+      "net": "VCC",
+      "padNumber": "16",
+      "designator": "U3",
+      "name": "SN74HC161N",
+      "componentId": "td4c_u3"
+    },
+    {
+      "id": "td4c_u3e40",
+      "x": 371.3,
+      "y": 258,
+      "net": "CLOCK",
+      "padNumber": "2",
+      "designator": "U3",
+      "name": "SN74HC161N",
+      "componentId": "td4c_u3"
+    },
+    {
+      "id": "td4c_u3e43",
+      "x": 371.3,
+      "y": 358,
+      "net": "SUM0",
+      "padNumber": "3",
+      "designator": "U3",
+      "name": "SN74HC161N",
+      "componentId": "td4c_u3"
+    },
+    {
+      "id": "td4c_u3e44",
+      "x": 371.3,
+      "y": 458,
+      "net": "SUM1",
+      "padNumber": "4",
+      "designator": "U3",
+      "name": "SN74HC161N",
+      "componentId": "td4c_u3"
+    },
+    {
+      "id": "td4c_u3e46",
+      "x": 371.3,
+      "y": 558,
+      "net": "SUM2",
+      "padNumber": "5",
+      "designator": "U3",
+      "name": "SN74HC161N",
+      "componentId": "td4c_u3"
+    },
+    {
+      "id": "td4c_u3e45",
+      "x": 371.3,
+      "y": 658,
+      "net": "SUM3",
+      "padNumber": "6",
+      "designator": "U3",
+      "name": "SN74HC161N",
+      "componentId": "td4c_u3"
+    },
+    {
+      "id": "td4c_u3e41",
+      "x": 371.3,
+      "y": 758,
+      "net": "GND",
+      "padNumber": "7",
+      "designator": "U3",
+      "name": "SN74HC161N",
+      "componentId": "td4c_u3"
+    },
+    {
+      "id": "td4c_u3e42",
+      "x": 371.3,
+      "y": 858,
+      "net": "GND",
+      "padNumber": "8",
+      "designator": "U3",
+      "name": "SN74HC161N",
+      "componentId": "td4c_u3"
+    },
+    {
+      "id": "td4c_u3e47",
+      "x": 58.7,
+      "y": 858,
+      "net": "LOAD0_N",
+      "padNumber": "9",
+      "designator": "U3",
+      "name": "SN74HC161N",
+      "componentId": "td4c_u3"
+    },
+    {
+      "id": "td4c_u4e39",
+      "x": 837.3,
+      "y": 158,
+      "net": "RESET_N",
+      "padNumber": "1",
+      "designator": "U4",
+      "name": "SN74HC161N",
+      "componentId": "td4c_u4"
+    },
+    {
+      "id": "td4c_u4e48",
+      "x": 524.7,
+      "y": 758,
+      "net": "VCC",
+      "padNumber": "10",
+      "designator": "U4",
+      "name": "SN74HC161N",
+      "componentId": "td4c_u4"
+    },
+    {
+      "id": "td4c_u4e49",
+      "x": 524.7,
+      "y": 658,
+      "net": "B_REG3",
+      "padNumber": "11",
+      "designator": "U4",
+      "name": "SN74HC161N",
+      "componentId": "td4c_u4"
+    },
+    {
+      "id": "td4c_u4e50",
+      "x": 524.7,
+      "y": 558,
+      "net": "B_REG2",
+      "padNumber": "12",
+      "designator": "U4",
+      "name": "SN74HC161N",
+      "componentId": "td4c_u4"
+    },
+    {
+      "id": "td4c_u4e51",
+      "x": 524.7,
+      "y": 458,
+      "net": "B_REG1",
+      "padNumber": "13",
+      "designator": "U4",
+      "name": "SN74HC161N",
+      "componentId": "td4c_u4"
+    },
+    {
+      "id": "td4c_u4e52",
+      "x": 524.7,
+      "y": 358,
+      "net": "B_REG0",
+      "padNumber": "14",
+      "designator": "U4",
+      "name": "SN74HC161N",
+      "componentId": "td4c_u4"
+    },
+    {
+      "id": "td4c_u4e53",
+      "x": 524.7,
+      "y": 258,
+      "net": "",
+      "padNumber": "15",
+      "designator": "U4",
+      "name": "SN74HC161N",
+      "componentId": "td4c_u4"
+    },
+    {
+      "id": "td4c_u4e54",
+      "x": 524.7,
+      "y": 158,
+      "net": "VCC",
+      "padNumber": "16",
+      "designator": "U4",
+      "name": "SN74HC161N",
+      "componentId": "td4c_u4"
+    },
+    {
+      "id": "td4c_u4e40",
+      "x": 837.3,
+      "y": 258,
+      "net": "CLOCK",
+      "padNumber": "2",
+      "designator": "U4",
+      "name": "SN74HC161N",
+      "componentId": "td4c_u4"
+    },
+    {
+      "id": "td4c_u4e43",
+      "x": 837.3,
+      "y": 358,
+      "net": "SUM0",
+      "padNumber": "3",
+      "designator": "U4",
+      "name": "SN74HC161N",
+      "componentId": "td4c_u4"
+    },
+    {
+      "id": "td4c_u4e44",
+      "x": 837.3,
+      "y": 458,
+      "net": "SUM1",
+      "padNumber": "4",
+      "designator": "U4",
+      "name": "SN74HC161N",
+      "componentId": "td4c_u4"
+    },
+    {
+      "id": "td4c_u4e46",
+      "x": 837.3,
+      "y": 558,
+      "net": "SUM2",
+      "padNumber": "5",
+      "designator": "U4",
+      "name": "SN74HC161N",
+      "componentId": "td4c_u4"
+    },
+    {
+      "id": "td4c_u4e45",
+      "x": 837.3,
+      "y": 658,
+      "net": "SUM3",
+      "padNumber": "6",
+      "designator": "U4",
+      "name": "SN74HC161N",
+      "componentId": "td4c_u4"
+    },
+    {
+      "id": "td4c_u4e41",
+      "x": 837.3,
+      "y": 758,
+      "net": "GND",
+      "padNumber": "7",
+      "designator": "U4",
+      "name": "SN74HC161N",
+      "componentId": "td4c_u4"
+    },
+    {
+      "id": "td4c_u4e42",
+      "x": 837.3,
+      "y": 858,
+      "net": "GND",
+      "padNumber": "8",
+      "designator": "U4",
+      "name": "SN74HC161N",
+      "componentId": "td4c_u4"
+    },
+    {
+      "id": "td4c_u4e47",
+      "x": 524.7,
+      "y": 858,
+      "net": "LOAD1_N",
+      "padNumber": "9",
+      "designator": "U4",
+      "name": "SN74HC161N",
+      "componentId": "td4c_u4"
+    },
+    {
+      "id": "td4c_u5e39",
+      "x": 1306.3,
+      "y": 158,
+      "net": "RESET_N",
+      "padNumber": "1",
+      "designator": "U5",
+      "name": "SN74HC161N",
+      "componentId": "td4c_u5"
+    },
+    {
+      "id": "td4c_u5e48",
+      "x": 993.7,
+      "y": 758,
+      "net": "VCC",
+      "padNumber": "10",
+      "designator": "U5",
+      "name": "SN74HC161N",
+      "componentId": "td4c_u5"
+    },
+    {
+      "id": "td4c_u5e49",
+      "x": 993.7,
+      "y": 658,
+      "net": "OUT3",
+      "padNumber": "11",
+      "designator": "U5",
+      "name": "SN74HC161N",
+      "componentId": "td4c_u5"
+    },
+    {
+      "id": "td4c_u5e50",
+      "x": 993.7,
+      "y": 558,
+      "net": "OUT2",
+      "padNumber": "12",
+      "designator": "U5",
+      "name": "SN74HC161N",
+      "componentId": "td4c_u5"
+    },
+    {
+      "id": "td4c_u5e51",
+      "x": 993.7,
+      "y": 458,
+      "net": "OUT1",
+      "padNumber": "13",
+      "designator": "U5",
+      "name": "SN74HC161N",
+      "componentId": "td4c_u5"
+    },
+    {
+      "id": "td4c_u5e52",
+      "x": 993.7,
+      "y": 358,
+      "net": "OUT0",
+      "padNumber": "14",
+      "designator": "U5",
+      "name": "SN74HC161N",
+      "componentId": "td4c_u5"
+    },
+    {
+      "id": "td4c_u5e53",
+      "x": 993.7,
+      "y": 258,
+      "net": "",
+      "padNumber": "15",
+      "designator": "U5",
+      "name": "SN74HC161N",
+      "componentId": "td4c_u5"
+    },
+    {
+      "id": "td4c_u5e54",
+      "x": 993.7,
+      "y": 158,
+      "net": "VCC",
+      "padNumber": "16",
+      "designator": "U5",
+      "name": "SN74HC161N",
+      "componentId": "td4c_u5"
+    },
+    {
+      "id": "td4c_u5e40",
+      "x": 1306.3,
+      "y": 258,
+      "net": "CLOCK",
+      "padNumber": "2",
+      "designator": "U5",
+      "name": "SN74HC161N",
+      "componentId": "td4c_u5"
+    },
+    {
+      "id": "td4c_u5e43",
+      "x": 1306.3,
+      "y": 358,
+      "net": "SUM0",
+      "padNumber": "3",
+      "designator": "U5",
+      "name": "SN74HC161N",
+      "componentId": "td4c_u5"
+    },
+    {
+      "id": "td4c_u5e44",
+      "x": 1306.3,
+      "y": 458,
+      "net": "SUM1",
+      "padNumber": "4",
+      "designator": "U5",
+      "name": "SN74HC161N",
+      "componentId": "td4c_u5"
+    },
+    {
+      "id": "td4c_u5e46",
+      "x": 1306.3,
+      "y": 558,
+      "net": "SUM2",
+      "padNumber": "5",
+      "designator": "U5",
+      "name": "SN74HC161N",
+      "componentId": "td4c_u5"
+    },
+    {
+      "id": "td4c_u5e45",
+      "x": 1306.3,
+      "y": 658,
+      "net": "SUM3",
+      "padNumber": "6",
+      "designator": "U5",
+      "name": "SN74HC161N",
+      "componentId": "td4c_u5"
+    },
+    {
+      "id": "td4c_u5e41",
+      "x": 1306.3,
+      "y": 758,
+      "net": "GND",
+      "padNumber": "7",
+      "designator": "U5",
+      "name": "SN74HC161N",
+      "componentId": "td4c_u5"
+    },
+    {
+      "id": "td4c_u5e42",
+      "x": 1306.3,
+      "y": 858,
+      "net": "GND",
+      "padNumber": "8",
+      "designator": "U5",
+      "name": "SN74HC161N",
+      "componentId": "td4c_u5"
+    },
+    {
+      "id": "td4c_u5e47",
+      "x": 993.7,
+      "y": 858,
+      "net": "LOAD2_N",
+      "padNumber": "9",
+      "designator": "U5",
+      "name": "SN74HC161N",
+      "componentId": "td4c_u5"
+    },
+    {
+      "id": "td4c_u6e39",
+      "x": 1773.3,
+      "y": 158,
+      "net": "RESET_N",
+      "padNumber": "1",
+      "designator": "U6",
+      "name": "SN74HC161N",
+      "componentId": "td4c_u6"
+    },
+    {
+      "id": "td4c_u6e48",
+      "x": 1460.7,
+      "y": 758,
+      "net": "VCC",
+      "padNumber": "10",
+      "designator": "U6",
+      "name": "SN74HC161N",
+      "componentId": "td4c_u6"
+    },
+    {
+      "id": "td4c_u6e49",
+      "x": 1460.7,
+      "y": 658,
+      "net": "ADDR3",
+      "padNumber": "11",
+      "designator": "U6",
+      "name": "SN74HC161N",
+      "componentId": "td4c_u6"
+    },
+    {
+      "id": "td4c_u6e50",
+      "x": 1460.7,
+      "y": 558,
+      "net": "ADDR2",
+      "padNumber": "12",
+      "designator": "U6",
+      "name": "SN74HC161N",
+      "componentId": "td4c_u6"
+    },
+    {
+      "id": "td4c_u6e51",
+      "x": 1460.7,
+      "y": 458,
+      "net": "ADDR1",
+      "padNumber": "13",
+      "designator": "U6",
+      "name": "SN74HC161N",
+      "componentId": "td4c_u6"
+    },
+    {
+      "id": "td4c_u6e52",
+      "x": 1460.7,
+      "y": 358,
+      "net": "ADDR0",
+      "padNumber": "14",
+      "designator": "U6",
+      "name": "SN74HC161N",
+      "componentId": "td4c_u6"
+    },
+    {
+      "id": "td4c_u6e53",
+      "x": 1460.7,
+      "y": 258,
+      "net": "",
+      "padNumber": "15",
+      "designator": "U6",
+      "name": "SN74HC161N",
+      "componentId": "td4c_u6"
+    },
+    {
+      "id": "td4c_u6e54",
+      "x": 1460.7,
+      "y": 158,
+      "net": "VCC",
+      "padNumber": "16",
+      "designator": "U6",
+      "name": "SN74HC161N",
+      "componentId": "td4c_u6"
+    },
+    {
+      "id": "td4c_u6e40",
+      "x": 1773.3,
+      "y": 258,
+      "net": "CLOCK",
+      "padNumber": "2",
+      "designator": "U6",
+      "name": "SN74HC161N",
+      "componentId": "td4c_u6"
+    },
+    {
+      "id": "td4c_u6e43",
+      "x": 1773.3,
+      "y": 358,
+      "net": "SUM0",
+      "padNumber": "3",
+      "designator": "U6",
+      "name": "SN74HC161N",
+      "componentId": "td4c_u6"
+    },
+    {
+      "id": "td4c_u6e44",
+      "x": 1773.3,
+      "y": 458,
+      "net": "SUM1",
+      "padNumber": "4",
+      "designator": "U6",
+      "name": "SN74HC161N",
+      "componentId": "td4c_u6"
+    },
+    {
+      "id": "td4c_u6e46",
+      "x": 1773.3,
+      "y": 558,
+      "net": "SUM2",
+      "padNumber": "5",
+      "designator": "U6",
+      "name": "SN74HC161N",
+      "componentId": "td4c_u6"
+    },
+    {
+      "id": "td4c_u6e45",
+      "x": 1773.3,
+      "y": 658,
+      "net": "SUM3",
+      "padNumber": "6",
+      "designator": "U6",
+      "name": "SN74HC161N",
+      "componentId": "td4c_u6"
+    },
+    {
+      "id": "td4c_u6e41",
+      "x": 1773.3,
+      "y": 758,
+      "net": "VCC",
+      "padNumber": "7",
+      "designator": "U6",
+      "name": "SN74HC161N",
+      "componentId": "td4c_u6"
+    },
+    {
+      "id": "td4c_u6e42",
+      "x": 1773.3,
+      "y": 858,
+      "net": "GND",
+      "padNumber": "8",
+      "designator": "U6",
+      "name": "SN74HC161N",
+      "componentId": "td4c_u6"
+    },
+    {
+      "id": "td4c_u6e47",
+      "x": 1460.7,
+      "y": 858,
+      "net": "LOAD3_N",
+      "padNumber": "9",
+      "designator": "U6",
+      "name": "SN74HC161N",
+      "componentId": "td4c_u6"
+    },
+    {
+      "id": "td4c_u7e39",
+      "x": 371.3,
+      "y": 1028,
+      "net": "GND",
+      "padNumber": "1",
+      "designator": "U7",
+      "name": "SN74HC153N",
+      "componentId": "td4c_u7"
+    },
+    {
+      "id": "td4c_u7e48",
+      "x": 58.7,
+      "y": 1628,
+      "net": "A_REG1",
+      "padNumber": "10",
+      "designator": "U7",
+      "name": "SN74HC153N",
+      "componentId": "td4c_u7"
+    },
+    {
+      "id": "td4c_u7e49",
+      "x": 58.7,
+      "y": 1528,
+      "net": "B_REG1",
+      "padNumber": "11",
+      "designator": "U7",
+      "name": "SN74HC153N",
+      "componentId": "td4c_u7"
+    },
+    {
+      "id": "td4c_u7e50",
+      "x": 58.7,
+      "y": 1428,
+      "net": "IN1",
+      "padNumber": "12",
+      "designator": "U7",
+      "name": "SN74HC153N",
+      "componentId": "td4c_u7"
+    },
+    {
+      "id": "td4c_u7e51",
+      "x": 58.7,
+      "y": 1328,
+      "net": "GND",
+      "padNumber": "13",
+      "designator": "U7",
+      "name": "SN74HC153N",
+      "componentId": "td4c_u7"
+    },
+    {
+      "id": "td4c_u7e52",
+      "x": 58.7,
+      "y": 1228,
+      "net": "SEL_A",
+      "padNumber": "14",
+      "designator": "U7",
+      "name": "SN74HC153N",
+      "componentId": "td4c_u7"
+    },
+    {
+      "id": "td4c_u7e53",
+      "x": 58.7,
+      "y": 1128,
+      "net": "GND",
+      "padNumber": "15",
+      "designator": "U7",
+      "name": "SN74HC153N",
+      "componentId": "td4c_u7"
+    },
+    {
+      "id": "td4c_u7e54",
+      "x": 58.7,
+      "y": 1028,
+      "net": "VCC",
+      "padNumber": "16",
+      "designator": "U7",
+      "name": "SN74HC153N",
+      "componentId": "td4c_u7"
+    },
+    {
+      "id": "td4c_u7e40",
+      "x": 371.3,
+      "y": 1128,
+      "net": "D5",
+      "padNumber": "2",
+      "designator": "U7",
+      "name": "SN74HC153N",
+      "componentId": "td4c_u7"
+    },
+    {
+      "id": "td4c_u7e43",
+      "x": 371.3,
+      "y": 1228,
+      "net": "GND",
+      "padNumber": "3",
+      "designator": "U7",
+      "name": "SN74HC153N",
+      "componentId": "td4c_u7"
+    },
+    {
+      "id": "td4c_u7e44",
+      "x": 371.3,
+      "y": 1328,
+      "net": "IN0",
+      "padNumber": "4",
+      "designator": "U7",
+      "name": "SN74HC153N",
+      "componentId": "td4c_u7"
+    },
+    {
+      "id": "td4c_u7e46",
+      "x": 371.3,
+      "y": 1428,
+      "net": "B_REG0",
+      "padNumber": "5",
+      "designator": "U7",
+      "name": "SN74HC153N",
+      "componentId": "td4c_u7"
+    },
+    {
+      "id": "td4c_u7e45",
+      "x": 371.3,
+      "y": 1528,
+      "net": "A_REG0",
+      "padNumber": "6",
+      "designator": "U7",
+      "name": "SN74HC153N",
+      "componentId": "td4c_u7"
+    },
+    {
+      "id": "td4c_u7e41",
+      "x": 371.3,
+      "y": 1628,
+      "net": "ALU_A0",
+      "padNumber": "7",
+      "designator": "U7",
+      "name": "SN74HC153N",
+      "componentId": "td4c_u7"
+    },
+    {
+      "id": "td4c_u7e42",
+      "x": 371.3,
+      "y": 1728,
+      "net": "GND",
+      "padNumber": "8",
+      "designator": "U7",
+      "name": "SN74HC153N",
+      "componentId": "td4c_u7"
+    },
+    {
+      "id": "td4c_u7e47",
+      "x": 58.7,
+      "y": 1728,
+      "net": "ALU_A1",
+      "padNumber": "9",
+      "designator": "U7",
+      "name": "SN74HC153N",
+      "componentId": "td4c_u7"
+    },
+    {
+      "id": "td4c_u8e39",
+      "x": 837.3,
+      "y": 1028,
+      "net": "GND",
+      "padNumber": "1",
+      "designator": "U8",
+      "name": "SN74HC153N",
+      "componentId": "td4c_u8"
+    },
+    {
+      "id": "td4c_u8e48",
+      "x": 524.7,
+      "y": 1628,
+      "net": "A_REG3",
+      "padNumber": "10",
+      "designator": "U8",
+      "name": "SN74HC153N",
+      "componentId": "td4c_u8"
+    },
+    {
+      "id": "td4c_u8e49",
+      "x": 524.7,
+      "y": 1528,
+      "net": "B_REG3",
+      "padNumber": "11",
+      "designator": "U8",
+      "name": "SN74HC153N",
+      "componentId": "td4c_u8"
+    },
+    {
+      "id": "td4c_u8e50",
+      "x": 524.7,
+      "y": 1428,
+      "net": "IN3",
+      "padNumber": "12",
+      "designator": "U8",
+      "name": "SN74HC153N",
+      "componentId": "td4c_u8"
+    },
+    {
+      "id": "td4c_u8e51",
+      "x": 524.7,
+      "y": 1328,
+      "net": "GND",
+      "padNumber": "13",
+      "designator": "U8",
+      "name": "SN74HC153N",
+      "componentId": "td4c_u8"
+    },
+    {
+      "id": "td4c_u8e52",
+      "x": 524.7,
+      "y": 1228,
+      "net": "SEL_A",
+      "padNumber": "14",
+      "designator": "U8",
+      "name": "SN74HC153N",
+      "componentId": "td4c_u8"
+    },
+    {
+      "id": "td4c_u8e53",
+      "x": 524.7,
+      "y": 1128,
+      "net": "GND",
+      "padNumber": "15",
+      "designator": "U8",
+      "name": "SN74HC153N",
+      "componentId": "td4c_u8"
+    },
+    {
+      "id": "td4c_u8e54",
+      "x": 524.7,
+      "y": 1028,
+      "net": "VCC",
+      "padNumber": "16",
+      "designator": "U8",
+      "name": "SN74HC153N",
+      "componentId": "td4c_u8"
+    },
+    {
+      "id": "td4c_u8e40",
+      "x": 837.3,
+      "y": 1128,
+      "net": "D5",
+      "padNumber": "2",
+      "designator": "U8",
+      "name": "SN74HC153N",
+      "componentId": "td4c_u8"
+    },
+    {
+      "id": "td4c_u8e43",
+      "x": 837.3,
+      "y": 1228,
+      "net": "GND",
+      "padNumber": "3",
+      "designator": "U8",
+      "name": "SN74HC153N",
+      "componentId": "td4c_u8"
+    },
+    {
+      "id": "td4c_u8e44",
+      "x": 837.3,
+      "y": 1328,
+      "net": "IN2",
+      "padNumber": "4",
+      "designator": "U8",
+      "name": "SN74HC153N",
+      "componentId": "td4c_u8"
+    },
+    {
+      "id": "td4c_u8e46",
+      "x": 837.3,
+      "y": 1428,
+      "net": "B_REG2",
+      "padNumber": "5",
+      "designator": "U8",
+      "name": "SN74HC153N",
+      "componentId": "td4c_u8"
+    },
+    {
+      "id": "td4c_u8e45",
+      "x": 837.3,
+      "y": 1528,
+      "net": "A_REG2",
+      "padNumber": "6",
+      "designator": "U8",
+      "name": "SN74HC153N",
+      "componentId": "td4c_u8"
+    },
+    {
+      "id": "td4c_u8e41",
+      "x": 837.3,
+      "y": 1628,
+      "net": "ALU_A2",
+      "padNumber": "7",
+      "designator": "U8",
+      "name": "SN74HC153N",
+      "componentId": "td4c_u8"
+    },
+    {
+      "id": "td4c_u8e42",
+      "x": 837.3,
+      "y": 1728,
+      "net": "GND",
+      "padNumber": "8",
+      "designator": "U8",
+      "name": "SN74HC153N",
+      "componentId": "td4c_u8"
+    },
+    {
+      "id": "td4c_u8e47",
+      "x": 524.7,
+      "y": 1728,
+      "net": "ALU_A3",
+      "padNumber": "9",
+      "designator": "U8",
+      "name": "SN74HC153N",
+      "componentId": "td4c_u8"
+    },
+    {
+      "id": "td4c_u9e36",
+      "x": 1306.3,
+      "y": 1028,
+      "net": "SUM1",
+      "padNumber": "1",
+      "designator": "U9",
+      "name": "SN74HC283N",
+      "componentId": "td4c_u9"
+    },
+    {
+      "id": "td4c_u9e27",
+      "x": 993.7,
+      "y": 1628,
+      "net": "SUM3",
+      "padNumber": "10",
+      "designator": "U9",
+      "name": "SN74HC283N",
+      "componentId": "td4c_u9"
+    },
+    {
+      "id": "td4c_u9e26",
+      "x": 993.7,
+      "y": 1528,
+      "net": "D3",
+      "padNumber": "11",
+      "designator": "U9",
+      "name": "SN74HC283N",
+      "componentId": "td4c_u9"
+    },
+    {
+      "id": "td4c_u9e25",
+      "x": 993.7,
+      "y": 1428,
+      "net": "ALU_A3",
+      "padNumber": "12",
+      "designator": "U9",
+      "name": "SN74HC283N",
+      "componentId": "td4c_u9"
+    },
+    {
+      "id": "td4c_u9e24",
+      "x": 993.7,
+      "y": 1328,
+      "net": "SUM2",
+      "padNumber": "13",
+      "designator": "U9",
+      "name": "SN74HC283N",
+      "componentId": "td4c_u9"
+    },
+    {
+      "id": "td4c_u9e23",
+      "x": 993.7,
+      "y": 1228,
+      "net": "ALU_A2",
+      "padNumber": "14",
+      "designator": "U9",
+      "name": "SN74HC283N",
+      "componentId": "td4c_u9"
+    },
+    {
+      "id": "td4c_u9e22",
+      "x": 993.7,
+      "y": 1128,
+      "net": "D2",
+      "padNumber": "15",
+      "designator": "U9",
+      "name": "SN74HC283N",
+      "componentId": "td4c_u9"
+    },
+    {
+      "id": "td4c_u9e21",
+      "x": 993.7,
+      "y": 1028,
+      "net": "VCC",
+      "padNumber": "16",
+      "designator": "U9",
+      "name": "SN74HC283N",
+      "componentId": "td4c_u9"
+    },
+    {
+      "id": "td4c_u9e35",
+      "x": 1306.3,
+      "y": 1128,
+      "net": "D1",
+      "padNumber": "2",
+      "designator": "U9",
+      "name": "SN74HC283N",
+      "componentId": "td4c_u9"
+    },
+    {
+      "id": "td4c_u9e32",
+      "x": 1306.3,
+      "y": 1228,
+      "net": "ALU_A1",
+      "padNumber": "3",
+      "designator": "U9",
+      "name": "SN74HC283N",
+      "componentId": "td4c_u9"
+    },
+    {
+      "id": "td4c_u9e31",
+      "x": 1306.3,
+      "y": 1328,
+      "net": "SUM0",
+      "padNumber": "4",
+      "designator": "U9",
+      "name": "SN74HC283N",
+      "componentId": "td4c_u9"
+    },
+    {
+      "id": "td4c_u9e29",
+      "x": 1306.3,
+      "y": 1428,
+      "net": "ALU_A0",
+      "padNumber": "5",
+      "designator": "U9",
+      "name": "SN74HC283N",
+      "componentId": "td4c_u9"
+    },
+    {
+      "id": "td4c_u9e30",
+      "x": 1306.3,
+      "y": 1528,
+      "net": "D0",
+      "padNumber": "6",
+      "designator": "U9",
+      "name": "SN74HC283N",
+      "componentId": "td4c_u9"
+    },
+    {
+      "id": "td4c_u9e34",
+      "x": 1306.3,
+      "y": 1628,
+      "net": "GND",
+      "padNumber": "7",
+      "designator": "U9",
+      "name": "SN74HC283N",
+      "componentId": "td4c_u9"
+    },
+    {
+      "id": "td4c_u9e33",
+      "x": 1306.3,
+      "y": 1728,
+      "net": "GND",
+      "padNumber": "8",
+      "designator": "U9",
+      "name": "SN74HC283N",
+      "componentId": "td4c_u9"
+    },
+    {
+      "id": "td4c_u9e28",
+      "x": 993.7,
+      "y": 1728,
+      "net": "ALU_CARRY",
+      "padNumber": "9",
+      "designator": "U9",
+      "name": "SN74HC283N",
+      "componentId": "td4c_u9"
+    }
+  ]
+}

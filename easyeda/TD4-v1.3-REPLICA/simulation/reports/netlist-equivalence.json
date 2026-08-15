@@ -1,0 +1,23 @@
+{
+  "result": "PASS",
+  "inputs": {
+    "schematic": "D:\\github\\CPU-TD4\\easyeda\\TD4-v1.3-REPLICA\\simulation\\TD4-physical.net",
+    "schematicSha256": "D6632C38D2C18F032CC204D69FC1403123460A2F3CC35DC74C75B6F4016136FC",
+    "pcb": "D:\\github\\CPU-TD4\\easyeda\\TD4-v1.3-REPLICA\\reference\\pcb-pad-map.json",
+    "pcbSha256": "CF947122EA82E8C3B3291AFF3BAB23196B2B8599B84144D29773B4011EB882FD"
+  },
+  "counts": {
+    "schematicPins": 825,
+    "pcbPads": 825,
+    "schematicConnectedPins": 810,
+    "pcbConnectedPads": 810,
+    "schematicNoConnectPins": 15,
+    "pcbNoConnectPads": 15,
+    "netMismatches": 0
+  },
+  "schematicDuplicatePins": [],
+  "pcbDuplicatePads": [],
+  "missingOnPcb": [],
+  "extraOnPcb": [],
+  "netMismatches": []
+}

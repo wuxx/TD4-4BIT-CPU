@@ -1,0 +1,2324 @@
+{
+  "source": "D:\\github\\CPU-TD4\\software\\test\\test_5_invert.s",
+  "program": [
+    "0x3F",
+    "0x60",
+    "0x01",
+    "0x51",
+    "0xE2",
+    "0x40",
+    "0x90",
+    "0xF7"
+  ],
+  "input": 5,
+  "cycles": 96,
+  "outputs": [
+    10
+  ],
+  "trace": [
+    {
+      "cycle": 0,
+      "pc": 0,
+      "instruction": "0x3F",
+      "mnemonic": "MOV A, 0xF",
+      "input": 5,
+      "before": {
+        "a": 0,
+        "b": 0,
+        "out": 0,
+        "pc": 0,
+        "carry": false,
+        "cycle": 0
+      },
+      "after": {
+        "a": 15,
+        "b": 0,
+        "out": 0,
+        "pc": 1,
+        "carry": false,
+        "cycle": 1
+      },
+      "outputEvent": null
+    },
+    {
+      "cycle": 1,
+      "pc": 1,
+      "instruction": "0x60",
+      "mnemonic": "IN B",
+      "input": 5,
+      "before": {
+        "a": 15,
+        "b": 0,
+        "out": 0,
+        "pc": 1,
+        "carry": false,
+        "cycle": 1
+      },
+      "after": {
+        "a": 15,
+        "b": 5,
+        "out": 0,
+        "pc": 2,
+        "carry": false,
+        "cycle": 2
+      },
+      "outputEvent": null
+    },
+    {
+      "cycle": 2,
+      "pc": 2,
+      "instruction": "0x01",
+      "mnemonic": "ADD A, 0x1",
+      "input": 5,
+      "before": {
+        "a": 15,
+        "b": 5,
+        "out": 0,
+        "pc": 2,
+        "carry": false,
+        "cycle": 2
+      },
+      "after": {
+        "a": 0,
+        "b": 5,
+        "out": 0,
+        "pc": 3,
+        "carry": true,
+        "cycle": 3
+      },
+      "outputEvent": null
+    },
+    {
+      "cycle": 3,
+      "pc": 3,
+      "instruction": "0x51",
+      "mnemonic": "ADD B, 0x1",
+      "input": 5,
+      "before": {
+        "a": 0,
+        "b": 5,
+        "out": 0,
+        "pc": 3,
+        "carry": true,
+        "cycle": 3
+      },
+      "after": {
+        "a": 0,
+        "b": 6,
+        "out": 0,
+        "pc": 4,
+        "carry": false,
+        "cycle": 4
+      },
+      "outputEvent": null
+    },
+    {
+      "cycle": 4,
+      "pc": 4,
+      "instruction": "0xE2",
+      "mnemonic": "JZ 0x2",
+      "input": 5,
+      "before": {
+        "a": 0,
+        "b": 6,
+        "out": 0,
+        "pc": 4,
+        "carry": false,
+        "cycle": 4
+      },
+      "after": {
+        "a": 0,
+        "b": 6,
+        "out": 0,
+        "pc": 2,
+        "carry": false,
+        "cycle": 5
+      },
+      "outputEvent": null
+    },
+    {
+      "cycle": 5,
+      "pc": 2,
+      "instruction": "0x01",
+      "mnemonic": "ADD A, 0x1",
+      "input": 5,
+      "before": {
+        "a": 0,
+        "b": 6,
+        "out": 0,
+        "pc": 2,
+        "carry": false,
+        "cycle": 5
+      },
+      "after": {
+        "a": 1,
+        "b": 6,
+        "out": 0,
+        "pc": 3,
+        "carry": false,
+        "cycle": 6
+      },
+      "outputEvent": null
+    },
+    {
+      "cycle": 6,
+      "pc": 3,
+      "instruction": "0x51",
+      "mnemonic": "ADD B, 0x1",
+      "input": 5,
+      "before": {
+        "a": 1,
+        "b": 6,
+        "out": 0,
+        "pc": 3,
+        "carry": false,
+        "cycle": 6
+      },
+      "after": {
+        "a": 1,
+        "b": 7,
+        "out": 0,
+        "pc": 4,
+        "carry": false,
+        "cycle": 7
+      },
+      "outputEvent": null
+    },
+    {
+      "cycle": 7,
+      "pc": 4,
+      "instruction": "0xE2",
+      "mnemonic": "JZ 0x2",
+      "input": 5,
+      "before": {
+        "a": 1,
+        "b": 7,
+        "out": 0,
+        "pc": 4,
+        "carry": false,
+        "cycle": 7
+      },
+      "after": {
+        "a": 1,
+        "b": 7,
+        "out": 0,
+        "pc": 2,
+        "carry": false,
+        "cycle": 8
+      },
+      "outputEvent": null
+    },
+    {
+      "cycle": 8,
+      "pc": 2,
+      "instruction": "0x01",
+      "mnemonic": "ADD A, 0x1",
+      "input": 5,
+      "before": {
+        "a": 1,
+        "b": 7,
+        "out": 0,
+        "pc": 2,
+        "carry": false,
+        "cycle": 8
+      },
+      "after": {
+        "a": 2,
+        "b": 7,
+        "out": 0,
+        "pc": 3,
+        "carry": false,
+        "cycle": 9
+      },
+      "outputEvent": null
+    },
+    {
+      "cycle": 9,
+      "pc": 3,
+      "instruction": "0x51",
+      "mnemonic": "ADD B, 0x1",
+      "input": 5,
+      "before": {
+        "a": 2,
+        "b": 7,
+        "out": 0,
+        "pc": 3,
+        "carry": false,
+        "cycle": 9
+      },
+      "after": {
+        "a": 2,
+        "b": 8,
+        "out": 0,
+        "pc": 4,
+        "carry": false,
+        "cycle": 10
+      },
+      "outputEvent": null
+    },
+    {
+      "cycle": 10,
+      "pc": 4,
+      "instruction": "0xE2",
+      "mnemonic": "JZ 0x2",
+      "input": 5,
+      "before": {
+        "a": 2,
+        "b": 8,
+        "out": 0,
+        "pc": 4,
+        "carry": false,
+        "cycle": 10
+      },
+      "after": {
+        "a": 2,
+        "b": 8,
+        "out": 0,
+        "pc": 2,
+        "carry": false,
+        "cycle": 11
+      },
+      "outputEvent": null
+    },
+    {
+      "cycle": 11,
+      "pc": 2,
+      "instruction": "0x01",
+      "mnemonic": "ADD A, 0x1",
+      "input": 5,
+      "before": {
+        "a": 2,
+        "b": 8,
+        "out": 0,
+        "pc": 2,
+        "carry": false,
+        "cycle": 11
+      },
+      "after": {
+        "a": 3,
+        "b": 8,
+        "out": 0,
+        "pc": 3,
+        "carry": false,
+        "cycle": 12
+      },
+      "outputEvent": null
+    },
+    {
+      "cycle": 12,
+      "pc": 3,
+      "instruction": "0x51",
+      "mnemonic": "ADD B, 0x1",
+      "input": 5,
+      "before": {
+        "a": 3,
+        "b": 8,
+        "out": 0,
+        "pc": 3,
+        "carry": false,
+        "cycle": 12
+      },
+      "after": {
+        "a": 3,
+        "b": 9,
+        "out": 0,
+        "pc": 4,
+        "carry": false,
+        "cycle": 13
+      },
+      "outputEvent": null
+    },
+    {
+      "cycle": 13,
+      "pc": 4,
+      "instruction": "0xE2",
+      "mnemonic": "JZ 0x2",
+      "input": 5,
+      "before": {
+        "a": 3,
+        "b": 9,
+        "out": 0,
+        "pc": 4,
+        "carry": false,
+        "cycle": 13
+      },
+      "after": {
+        "a": 3,
+        "b": 9,
+        "out": 0,
+        "pc": 2,
+        "carry": false,
+        "cycle": 14
+      },
+      "outputEvent": null
+    },
+    {
+      "cycle": 14,
+      "pc": 2,
+      "instruction": "0x01",
+      "mnemonic": "ADD A, 0x1",
+      "input": 5,
+      "before": {
+        "a": 3,
+        "b": 9,
+        "out": 0,
+        "pc": 2,
+        "carry": false,
+        "cycle": 14
+      },
+      "after": {
+        "a": 4,
+        "b": 9,
+        "out": 0,
+        "pc": 3,
+        "carry": false,
+        "cycle": 15
+      },
+      "outputEvent": null
+    },
+    {
+      "cycle": 15,
+      "pc": 3,
+      "instruction": "0x51",
+      "mnemonic": "ADD B, 0x1",
+      "input": 5,
+      "before": {
+        "a": 4,
+        "b": 9,
+        "out": 0,
+        "pc": 3,
+        "carry": false,
+        "cycle": 15
+      },
+      "after": {
+        "a": 4,
+        "b": 10,
+        "out": 0,
+        "pc": 4,
+        "carry": false,
+        "cycle": 16
+      },
+      "outputEvent": null
+    },
+    {
+      "cycle": 16,
+      "pc": 4,
+      "instruction": "0xE2",
+      "mnemonic": "JZ 0x2",
+      "input": 5,
+      "before": {
+        "a": 4,
+        "b": 10,
+        "out": 0,
+        "pc": 4,
+        "carry": false,
+        "cycle": 16
+      },
+      "after": {
+        "a": 4,
+        "b": 10,
+        "out": 0,
+        "pc": 2,
+        "carry": false,
+        "cycle": 17
+      },
+      "outputEvent": null
+    },
+    {
+      "cycle": 17,
+      "pc": 2,
+      "instruction": "0x01",
+      "mnemonic": "ADD A, 0x1",
+      "input": 5,
+      "before": {
+        "a": 4,
+        "b": 10,
+        "out": 0,
+        "pc": 2,
+        "carry": false,
+        "cycle": 17
+      },
+      "after": {
+        "a": 5,
+        "b": 10,
+        "out": 0,
+        "pc": 3,
+        "carry": false,
+        "cycle": 18
+      },
+      "outputEvent": null
+    },
+    {
+      "cycle": 18,
+      "pc": 3,
+      "instruction": "0x51",
+      "mnemonic": "ADD B, 0x1",
+      "input": 5,
+      "before": {
+        "a": 5,
+        "b": 10,
+        "out": 0,
+        "pc": 3,
+        "carry": false,
+        "cycle": 18
+      },
+      "after": {
+        "a": 5,
+        "b": 11,
+        "out": 0,
+        "pc": 4,
+        "carry": false,
+        "cycle": 19
+      },
+      "outputEvent": null
+    },
+    {
+      "cycle": 19,
+      "pc": 4,
+      "instruction": "0xE2",
+      "mnemonic": "JZ 0x2",
+      "input": 5,
+      "before": {
+        "a": 5,
+        "b": 11,
+        "out": 0,
+        "pc": 4,
+        "carry": false,
+        "cycle": 19
+      },
+      "after": {
+        "a": 5,
+        "b": 11,
+        "out": 0,
+        "pc": 2,
+        "carry": false,
+        "cycle": 20
+      },
+      "outputEvent": null
+    },
+    {
+      "cycle": 20,
+      "pc": 2,
+      "instruction": "0x01",
+      "mnemonic": "ADD A, 0x1",
+      "input": 5,
+      "before": {
+        "a": 5,
+        "b": 11,
+        "out": 0,
+        "pc": 2,
+        "carry": false,
+        "cycle": 20
+      },
+      "after": {
+        "a": 6,
+        "b": 11,
+        "out": 0,
+        "pc": 3,
+        "carry": false,
+        "cycle": 21
+      },
+      "outputEvent": null
+    },
+    {
+      "cycle": 21,
+      "pc": 3,
+      "instruction": "0x51",
+      "mnemonic": "ADD B, 0x1",
+      "input": 5,
+      "before": {
+        "a": 6,
+        "b": 11,
+        "out": 0,
+        "pc": 3,
+        "carry": false,
+        "cycle": 21
+      },
+      "after": {
+        "a": 6,
+        "b": 12,
+        "out": 0,
+        "pc": 4,
+        "carry": false,
+        "cycle": 22
+      },
+      "outputEvent": null
+    },
+    {
+      "cycle": 22,
+      "pc": 4,
+      "instruction": "0xE2",
+      "mnemonic": "JZ 0x2",
+      "input": 5,
+      "before": {
+        "a": 6,
+        "b": 12,
+        "out": 0,
+        "pc": 4,
+        "carry": false,
+        "cycle": 22
+      },
+      "after": {
+        "a": 6,
+        "b": 12,
+        "out": 0,
+        "pc": 2,
+        "carry": false,
+        "cycle": 23
+      },
+      "outputEvent": null
+    },
+    {
+      "cycle": 23,
+      "pc": 2,
+      "instruction": "0x01",
+      "mnemonic": "ADD A, 0x1",
+      "input": 5,
+      "before": {
+        "a": 6,
+        "b": 12,
+        "out": 0,
+        "pc": 2,
+        "carry": false,
+        "cycle": 23
+      },
+      "after": {
+        "a": 7,
+        "b": 12,
+        "out": 0,
+        "pc": 3,
+        "carry": false,
+        "cycle": 24
+      },
+      "outputEvent": null
+    },
+    {
+      "cycle": 24,
+      "pc": 3,
+      "instruction": "0x51",
+      "mnemonic": "ADD B, 0x1",
+      "input": 5,
+      "before": {
+        "a": 7,
+        "b": 12,
+        "out": 0,
+        "pc": 3,
+        "carry": false,
+        "cycle": 24
+      },
+      "after": {
+        "a": 7,
+        "b": 13,
+        "out": 0,
+        "pc": 4,
+        "carry": false,
+        "cycle": 25
+      },
+      "outputEvent": null
+    },
+    {
+      "cycle": 25,
+      "pc": 4,
+      "instruction": "0xE2",
+      "mnemonic": "JZ 0x2",
+      "input": 5,
+      "before": {
+        "a": 7,
+        "b": 13,
+        "out": 0,
+        "pc": 4,
+        "carry": false,
+        "cycle": 25
+      },
+      "after": {
+        "a": 7,
+        "b": 13,
+        "out": 0,
+        "pc": 2,
+        "carry": false,
+        "cycle": 26
+      },
+      "outputEvent": null
+    },
+    {
+      "cycle": 26,
+      "pc": 2,
+      "instruction": "0x01",
+      "mnemonic": "ADD A, 0x1",
+      "input": 5,
+      "before": {
+        "a": 7,
+        "b": 13,
+        "out": 0,
+        "pc": 2,
+        "carry": false,
+        "cycle": 26
+      },
+      "after": {
+        "a": 8,
+        "b": 13,
+        "out": 0,
+        "pc": 3,
+        "carry": false,
+        "cycle": 27
+      },
+      "outputEvent": null
+    },
+    {
+      "cycle": 27,
+      "pc": 3,
+      "instruction": "0x51",
+      "mnemonic": "ADD B, 0x1",
+      "input": 5,
+      "before": {
+        "a": 8,
+        "b": 13,
+        "out": 0,
+        "pc": 3,
+        "carry": false,
+        "cycle": 27
+      },
+      "after": {
+        "a": 8,
+        "b": 14,
+        "out": 0,
+        "pc": 4,
+        "carry": false,
+        "cycle": 28
+      },
+      "outputEvent": null
+    },
+    {
+      "cycle": 28,
+      "pc": 4,
+      "instruction": "0xE2",
+      "mnemonic": "JZ 0x2",
+      "input": 5,
+      "before": {
+        "a": 8,
+        "b": 14,
+        "out": 0,
+        "pc": 4,
+        "carry": false,
+        "cycle": 28
+      },
+      "after": {
+        "a": 8,
+        "b": 14,
+        "out": 0,
+        "pc": 2,
+        "carry": false,
+        "cycle": 29
+      },
+      "outputEvent": null
+    },
+    {
+      "cycle": 29,
+      "pc": 2,
+      "instruction": "0x01",
+      "mnemonic": "ADD A, 0x1",
+      "input": 5,
+      "before": {
+        "a": 8,
+        "b": 14,
+        "out": 0,
+        "pc": 2,
+        "carry": false,
+        "cycle": 29
+      },
+      "after": {
+        "a": 9,
+        "b": 14,
+        "out": 0,
+        "pc": 3,
+        "carry": false,
+        "cycle": 30
+      },
+      "outputEvent": null
+    },
+    {
+      "cycle": 30,
+      "pc": 3,
+      "instruction": "0x51",
+      "mnemonic": "ADD B, 0x1",
+      "input": 5,
+      "before": {
+        "a": 9,
+        "b": 14,
+        "out": 0,
+        "pc": 3,
+        "carry": false,
+        "cycle": 30
+      },
+      "after": {
+        "a": 9,
+        "b": 15,
+        "out": 0,
+        "pc": 4,
+        "carry": false,
+        "cycle": 31
+      },
+      "outputEvent": null
+    },
+    {
+      "cycle": 31,
+      "pc": 4,
+      "instruction": "0xE2",
+      "mnemonic": "JZ 0x2",
+      "input": 5,
+      "before": {
+        "a": 9,
+        "b": 15,
+        "out": 0,
+        "pc": 4,
+        "carry": false,
+        "cycle": 31
+      },
+      "after": {
+        "a": 9,
+        "b": 15,
+        "out": 0,
+        "pc": 2,
+        "carry": false,
+        "cycle": 32
+      },
+      "outputEvent": null
+    },
+    {
+      "cycle": 32,
+      "pc": 2,
+      "instruction": "0x01",
+      "mnemonic": "ADD A, 0x1",
+      "input": 5,
+      "before": {
+        "a": 9,
+        "b": 15,
+        "out": 0,
+        "pc": 2,
+        "carry": false,
+        "cycle": 32
+      },
+      "after": {
+        "a": 10,
+        "b": 15,
+        "out": 0,
+        "pc": 3,
+        "carry": false,
+        "cycle": 33
+      },
+      "outputEvent": null
+    },
+    {
+      "cycle": 33,
+      "pc": 3,
+      "instruction": "0x51",
+      "mnemonic": "ADD B, 0x1",
+      "input": 5,
+      "before": {
+        "a": 10,
+        "b": 15,
+        "out": 0,
+        "pc": 3,
+        "carry": false,
+        "cycle": 33
+      },
+      "after": {
+        "a": 10,
+        "b": 0,
+        "out": 0,
+        "pc": 4,
+        "carry": true,
+        "cycle": 34
+      },
+      "outputEvent": null
+    },
+    {
+      "cycle": 34,
+      "pc": 4,
+      "instruction": "0xE2",
+      "mnemonic": "JZ 0x2",
+      "input": 5,
+      "before": {
+        "a": 10,
+        "b": 0,
+        "out": 0,
+        "pc": 4,
+        "carry": true,
+        "cycle": 34
+      },
+      "after": {
+        "a": 10,
+        "b": 0,
+        "out": 0,
+        "pc": 5,
+        "carry": false,
+        "cycle": 35
+      },
+      "outputEvent": null
+    },
+    {
+      "cycle": 35,
+      "pc": 5,
+      "instruction": "0x40",
+      "mnemonic": "MOV B, A",
+      "input": 5,
+      "before": {
+        "a": 10,
+        "b": 0,
+        "out": 0,
+        "pc": 5,
+        "carry": false,
+        "cycle": 35
+      },
+      "after": {
+        "a": 10,
+        "b": 10,
+        "out": 0,
+        "pc": 6,
+        "carry": false,
+        "cycle": 36
+      },
+      "outputEvent": null
+    },
+    {
+      "cycle": 36,
+      "pc": 6,
+      "instruction": "0x90",
+      "mnemonic": "OUT B",
+      "input": 5,
+      "before": {
+        "a": 10,
+        "b": 10,
+        "out": 0,
+        "pc": 6,
+        "carry": false,
+        "cycle": 36
+      },
+      "after": {
+        "a": 10,
+        "b": 10,
+        "out": 10,
+        "pc": 7,
+        "carry": false,
+        "cycle": 37
+      },
+      "outputEvent": 10
+    },
+    {
+      "cycle": 37,
+      "pc": 7,
+      "instruction": "0xF7",
+      "mnemonic": "JMP 0x7",
+      "input": 5,
+      "before": {
+        "a": 10,
+        "b": 10,
+        "out": 10,
+        "pc": 7,
+        "carry": false,
+        "cycle": 37
+      },
+      "after": {
+        "a": 10,
+        "b": 10,
+        "out": 10,
+        "pc": 7,
+        "carry": false,
+        "cycle": 38
+      },
+      "outputEvent": null
+    },
+    {
+      "cycle": 38,
+      "pc": 7,
+      "instruction": "0xF7",
+      "mnemonic": "JMP 0x7",
+      "input": 5,
+      "before": {
+        "a": 10,
+        "b": 10,
+        "out": 10,
+        "pc": 7,
+        "carry": false,
+        "cycle": 38
+      },
+      "after": {
+        "a": 10,
+        "b": 10,
+        "out": 10,
+        "pc": 7,
+        "carry": false,
+        "cycle": 39
+      },
+      "outputEvent": null
+    },
+    {
+      "cycle": 39,
+      "pc": 7,
+      "instruction": "0xF7",
+      "mnemonic": "JMP 0x7",
+      "input": 5,
+      "before": {
+        "a": 10,
+        "b": 10,
+        "out": 10,
+        "pc": 7,
+        "carry": false,
+        "cycle": 39
+      },
+      "after": {
+        "a": 10,
+        "b": 10,
+        "out": 10,
+        "pc": 7,
+        "carry": false,
+        "cycle": 40
+      },
+      "outputEvent": null
+    },
+    {
+      "cycle": 40,
+      "pc": 7,
+      "instruction": "0xF7",
+      "mnemonic": "JMP 0x7",
+      "input": 5,
+      "before": {
+        "a": 10,
+        "b": 10,
+        "out": 10,
+        "pc": 7,
+        "carry": false,
+        "cycle": 40
+      },
+      "after": {
+        "a": 10,
+        "b": 10,
+        "out": 10,
+        "pc": 7,
+        "carry": false,
+        "cycle": 41
+      },
+      "outputEvent": null
+    },
+    {
+      "cycle": 41,
+      "pc": 7,
+      "instruction": "0xF7",
+      "mnemonic": "JMP 0x7",
+      "input": 5,
+      "before": {
+        "a": 10,
+        "b": 10,
+        "out": 10,
+        "pc": 7,
+        "carry": false,
+        "cycle": 41
+      },
+      "after": {
+        "a": 10,
+        "b": 10,
+        "out": 10,
+        "pc": 7,
+        "carry": false,
+        "cycle": 42
+      },
+      "outputEvent": null
+    },
+    {
+      "cycle": 42,
+      "pc": 7,
+      "instruction": "0xF7",
+      "mnemonic": "JMP 0x7",
+      "input": 5,
+      "before": {
+        "a": 10,
+        "b": 10,
+        "out": 10,
+        "pc": 7,
+        "carry": false,
+        "cycle": 42
+      },
+      "after": {
+        "a": 10,
+        "b": 10,
+        "out": 10,
+        "pc": 7,
+        "carry": false,
+        "cycle": 43
+      },
+      "outputEvent": null
+    },
+    {
+      "cycle": 43,
+      "pc": 7,
+      "instruction": "0xF7",
+      "mnemonic": "JMP 0x7",
+      "input": 5,
+      "before": {
+        "a": 10,
+        "b": 10,
+        "out": 10,
+        "pc": 7,
+        "carry": false,
+        "cycle": 43
+      },
+      "after": {
+        "a": 10,
+        "b": 10,
+        "out": 10,
+        "pc": 7,
+        "carry": false,
+        "cycle": 44
+      },
+      "outputEvent": null
+    },
+    {
+      "cycle": 44,
+      "pc": 7,
+      "instruction": "0xF7",
+      "mnemonic": "JMP 0x7",
+      "input": 5,
+      "before": {
+        "a": 10,
+        "b": 10,
+        "out": 10,
+        "pc": 7,
+        "carry": false,
+        "cycle": 44
+      },
+      "after": {
+        "a": 10,
+        "b": 10,
+        "out": 10,
+        "pc": 7,
+        "carry": false,
+        "cycle": 45
+      },
+      "outputEvent": null
+    },
+    {
+      "cycle": 45,
+      "pc": 7,
+      "instruction": "0xF7",
+      "mnemonic": "JMP 0x7",
+      "input": 5,
+      "before": {
+        "a": 10,
+        "b": 10,
+        "out": 10,
+        "pc": 7,
+        "carry": false,
+        "cycle": 45
+      },
+      "after": {
+        "a": 10,
+        "b": 10,
+        "out": 10,
+        "pc": 7,
+        "carry": false,
+        "cycle": 46
+      },
+      "outputEvent": null
+    },
+    {
+      "cycle": 46,
+      "pc": 7,
+      "instruction": "0xF7",
+      "mnemonic": "JMP 0x7",
+      "input": 5,
+      "before": {
+        "a": 10,
+        "b": 10,
+        "out": 10,
+        "pc": 7,
+        "carry": false,
+        "cycle": 46
+      },
+      "after": {
+        "a": 10,
+        "b": 10,
+        "out": 10,
+        "pc": 7,
+        "carry": false,
+        "cycle": 47
+      },
+      "outputEvent": null
+    },
+    {
+      "cycle": 47,
+      "pc": 7,
+      "instruction": "0xF7",
+      "mnemonic": "JMP 0x7",
+      "input": 5,
+      "before": {
+        "a": 10,
+        "b": 10,
+        "out": 10,
+        "pc": 7,
+        "carry": false,
+        "cycle": 47
+      },
+      "after": {
+        "a": 10,
+        "b": 10,
+        "out": 10,
+        "pc": 7,
+        "carry": false,
+        "cycle": 48
+      },
+      "outputEvent": null
+    },
+    {
+      "cycle": 48,
+      "pc": 7,
+      "instruction": "0xF7",
+      "mnemonic": "JMP 0x7",
+      "input": 5,
+      "before": {
+        "a": 10,
+        "b": 10,
+        "out": 10,
+        "pc": 7,
+        "carry": false,
+        "cycle": 48
+      },
+      "after": {
+        "a": 10,
+        "b": 10,
+        "out": 10,
+        "pc": 7,
+        "carry": false,
+        "cycle": 49
+      },
+      "outputEvent": null
+    },
+    {
+      "cycle": 49,
+      "pc": 7,
+      "instruction": "0xF7",
+      "mnemonic": "JMP 0x7",
+      "input": 5,
+      "before": {
+        "a": 10,
+        "b": 10,
+        "out": 10,
+        "pc": 7,
+        "carry": false,
+        "cycle": 49
+      },
+      "after": {
+        "a": 10,
+        "b": 10,
+        "out": 10,
+        "pc": 7,
+        "carry": false,
+        "cycle": 50
+      },
+      "outputEvent": null
+    },
+    {
+      "cycle": 50,
+      "pc": 7,
+      "instruction": "0xF7",
+      "mnemonic": "JMP 0x7",
+      "input": 5,
+      "before": {
+        "a": 10,
+        "b": 10,
+        "out": 10,
+        "pc": 7,
+        "carry": false,
+        "cycle": 50
+      },
+      "after": {
+        "a": 10,
+        "b": 10,
+        "out": 10,
+        "pc": 7,
+        "carry": false,
+        "cycle": 51
+      },
+      "outputEvent": null
+    },
+    {
+      "cycle": 51,
+      "pc": 7,
+      "instruction": "0xF7",
+      "mnemonic": "JMP 0x7",
+      "input": 5,
+      "before": {
+        "a": 10,
+        "b": 10,
+        "out": 10,
+        "pc": 7,
+        "carry": false,
+        "cycle": 51
+      },
+      "after": {
+        "a": 10,
+        "b": 10,
+        "out": 10,
+        "pc": 7,
+        "carry": false,
+        "cycle": 52
+      },
+      "outputEvent": null
+    },
+    {
+      "cycle": 52,
+      "pc": 7,
+      "instruction": "0xF7",
+      "mnemonic": "JMP 0x7",
+      "input": 5,
+      "before": {
+        "a": 10,
+        "b": 10,
+        "out": 10,
+        "pc": 7,
+        "carry": false,
+        "cycle": 52
+      },
+      "after": {
+        "a": 10,
+        "b": 10,
+        "out": 10,
+        "pc": 7,
+        "carry": false,
+        "cycle": 53
+      },
+      "outputEvent": null
+    },
+    {
+      "cycle": 53,
+      "pc": 7,
+      "instruction": "0xF7",
+      "mnemonic": "JMP 0x7",
+      "input": 5,
+      "before": {
+        "a": 10,
+        "b": 10,
+        "out": 10,
+        "pc": 7,
+        "carry": false,
+        "cycle": 53
+      },
+      "after": {
+        "a": 10,
+        "b": 10,
+        "out": 10,
+        "pc": 7,
+        "carry": false,
+        "cycle": 54
+      },
+      "outputEvent": null
+    },
+    {
+      "cycle": 54,
+      "pc": 7,
+      "instruction": "0xF7",
+      "mnemonic": "JMP 0x7",
+      "input": 5,
+      "before": {
+        "a": 10,
+        "b": 10,
+        "out": 10,
+        "pc": 7,
+        "carry": false,
+        "cycle": 54
+      },
+      "after": {
+        "a": 10,
+        "b": 10,
+        "out": 10,
+        "pc": 7,
+        "carry": false,
+        "cycle": 55
+      },
+      "outputEvent": null
+    },
+    {
+      "cycle": 55,
+      "pc": 7,
+      "instruction": "0xF7",
+      "mnemonic": "JMP 0x7",
+      "input": 5,
+      "before": {
+        "a": 10,
+        "b": 10,
+        "out": 10,
+        "pc": 7,
+        "carry": false,
+        "cycle": 55
+      },
+      "after": {
+        "a": 10,
+        "b": 10,
+        "out": 10,
+        "pc": 7,
+        "carry": false,
+        "cycle": 56
+      },
+      "outputEvent": null
+    },
+    {
+      "cycle": 56,
+      "pc": 7,
+      "instruction": "0xF7",
+      "mnemonic": "JMP 0x7",
+      "input": 5,
+      "before": {
+        "a": 10,
+        "b": 10,
+        "out": 10,
+        "pc": 7,
+        "carry": false,
+        "cycle": 56
+      },
+      "after": {
+        "a": 10,
+        "b": 10,
+        "out": 10,
+        "pc": 7,
+        "carry": false,
+        "cycle": 57
+      },
+      "outputEvent": null
+    },
+    {
+      "cycle": 57,
+      "pc": 7,
+      "instruction": "0xF7",
+      "mnemonic": "JMP 0x7",
+      "input": 5,
+      "before": {
+        "a": 10,
+        "b": 10,
+        "out": 10,
+        "pc": 7,
+        "carry": false,
+        "cycle": 57
+      },
+      "after": {
+        "a": 10,
+        "b": 10,
+        "out": 10,
+        "pc": 7,
+        "carry": false,
+        "cycle": 58
+      },
+      "outputEvent": null
+    },
+    {
+      "cycle": 58,
+      "pc": 7,
+      "instruction": "0xF7",
+      "mnemonic": "JMP 0x7",
+      "input": 5,
+      "before": {
+        "a": 10,
+        "b": 10,
+        "out": 10,
+        "pc": 7,
+        "carry": false,
+        "cycle": 58
+      },
+      "after": {
+        "a": 10,
+        "b": 10,
+        "out": 10,
+        "pc": 7,
+        "carry": false,
+        "cycle": 59
+      },
+      "outputEvent": null
+    },
+    {
+      "cycle": 59,
+      "pc": 7,
+      "instruction": "0xF7",
+      "mnemonic": "JMP 0x7",
+      "input": 5,
+      "before": {
+        "a": 10,
+        "b": 10,
+        "out": 10,
+        "pc": 7,
+        "carry": false,
+        "cycle": 59
+      },
+      "after": {
+        "a": 10,
+        "b": 10,
+        "out": 10,
+        "pc": 7,
+        "carry": false,
+        "cycle": 60
+      },
+      "outputEvent": null
+    },
+    {
+      "cycle": 60,
+      "pc": 7,
+      "instruction": "0xF7",
+      "mnemonic": "JMP 0x7",
+      "input": 5,
+      "before": {
+        "a": 10,
+        "b": 10,
+        "out": 10,
+        "pc": 7,
+        "carry": false,
+        "cycle": 60
+      },
+      "after": {
+        "a": 10,
+        "b": 10,
+        "out": 10,
+        "pc": 7,
+        "carry": false,
+        "cycle": 61
+      },
+      "outputEvent": null
+    },
+    {
+      "cycle": 61,
+      "pc": 7,
+      "instruction": "0xF7",
+      "mnemonic": "JMP 0x7",
+      "input": 5,
+      "before": {
+        "a": 10,
+        "b": 10,
+        "out": 10,
+        "pc": 7,
+        "carry": false,
+        "cycle": 61
+      },
+      "after": {
+        "a": 10,
+        "b": 10,
+        "out": 10,
+        "pc": 7,
+        "carry": false,
+        "cycle": 62
+      },
+      "outputEvent": null
+    },
+    {
+      "cycle": 62,
+      "pc": 7,
+      "instruction": "0xF7",
+      "mnemonic": "JMP 0x7",
+      "input": 5,
+      "before": {
+        "a": 10,
+        "b": 10,
+        "out": 10,
+        "pc": 7,
+        "carry": false,
+        "cycle": 62
+      },
+      "after": {
+        "a": 10,
+        "b": 10,
+        "out": 10,
+        "pc": 7,
+        "carry": false,
+        "cycle": 63
+      },
+      "outputEvent": null
+    },
+    {
+      "cycle": 63,
+      "pc": 7,
+      "instruction": "0xF7",
+      "mnemonic": "JMP 0x7",
+      "input": 5,
+      "before": {
+        "a": 10,
+        "b": 10,
+        "out": 10,
+        "pc": 7,
+        "carry": false,
+        "cycle": 63
+      },
+      "after": {
+        "a": 10,
+        "b": 10,
+        "out": 10,
+        "pc": 7,
+        "carry": false,
+        "cycle": 64
+      },
+      "outputEvent": null
+    },
+    {
+      "cycle": 64,
+      "pc": 7,
+      "instruction": "0xF7",
+      "mnemonic": "JMP 0x7",
+      "input": 5,
+      "before": {
+        "a": 10,
+        "b": 10,
+        "out": 10,
+        "pc": 7,
+        "carry": false,
+        "cycle": 64
+      },
+      "after": {
+        "a": 10,
+        "b": 10,
+        "out": 10,
+        "pc": 7,
+        "carry": false,
+        "cycle": 65
+      },
+      "outputEvent": null
+    },
+    {
+      "cycle": 65,
+      "pc": 7,
+      "instruction": "0xF7",
+      "mnemonic": "JMP 0x7",
+      "input": 5,
+      "before": {
+        "a": 10,
+        "b": 10,
+        "out": 10,
+        "pc": 7,
+        "carry": false,
+        "cycle": 65
+      },
+      "after": {
+        "a": 10,
+        "b": 10,
+        "out": 10,
+        "pc": 7,
+        "carry": false,
+        "cycle": 66
+      },
+      "outputEvent": null
+    },
+    {
+      "cycle": 66,
+      "pc": 7,
+      "instruction": "0xF7",
+      "mnemonic": "JMP 0x7",
+      "input": 5,
+      "before": {
+        "a": 10,
+        "b": 10,
+        "out": 10,
+        "pc": 7,
+        "carry": false,
+        "cycle": 66
+      },
+      "after": {
+        "a": 10,
+        "b": 10,
+        "out": 10,
+        "pc": 7,
+        "carry": false,
+        "cycle": 67
+      },
+      "outputEvent": null
+    },
+    {
+      "cycle": 67,
+      "pc": 7,
+      "instruction": "0xF7",
+      "mnemonic": "JMP 0x7",
+      "input": 5,
+      "before": {
+        "a": 10,
+        "b": 10,
+        "out": 10,
+        "pc": 7,
+        "carry": false,
+        "cycle": 67
+      },
+      "after": {
+        "a": 10,
+        "b": 10,
+        "out": 10,
+        "pc": 7,
+        "carry": false,
+        "cycle": 68
+      },
+      "outputEvent": null
+    },
+    {
+      "cycle": 68,
+      "pc": 7,
+      "instruction": "0xF7",
+      "mnemonic": "JMP 0x7",
+      "input": 5,
+      "before": {
+        "a": 10,
+        "b": 10,
+        "out": 10,
+        "pc": 7,
+        "carry": false,
+        "cycle": 68
+      },
+      "after": {
+        "a": 10,
+        "b": 10,
+        "out": 10,
+        "pc": 7,
+        "carry": false,
+        "cycle": 69
+      },
+      "outputEvent": null
+    },
+    {
+      "cycle": 69,
+      "pc": 7,
+      "instruction": "0xF7",
+      "mnemonic": "JMP 0x7",
+      "input": 5,
+      "before": {
+        "a": 10,
+        "b": 10,
+        "out": 10,
+        "pc": 7,
+        "carry": false,
+        "cycle": 69
+      },
+      "after": {
+        "a": 10,
+        "b": 10,
+        "out": 10,
+        "pc": 7,
+        "carry": false,
+        "cycle": 70
+      },
+      "outputEvent": null
+    },
+    {
+      "cycle": 70,
+      "pc": 7,
+      "instruction": "0xF7",
+      "mnemonic": "JMP 0x7",
+      "input": 5,
+      "before": {
+        "a": 10,
+        "b": 10,
+        "out": 10,
+        "pc": 7,
+        "carry": false,
+        "cycle": 70
+      },
+      "after": {
+        "a": 10,
+        "b": 10,
+        "out": 10,
+        "pc": 7,
+        "carry": false,
+        "cycle": 71
+      },
+      "outputEvent": null
+    },
+    {
+      "cycle": 71,
+      "pc": 7,
+      "instruction": "0xF7",
+      "mnemonic": "JMP 0x7",
+      "input": 5,
+      "before": {
+        "a": 10,
+        "b": 10,
+        "out": 10,
+        "pc": 7,
+        "carry": false,
+        "cycle": 71
+      },
+      "after": {
+        "a": 10,
+        "b": 10,
+        "out": 10,
+        "pc": 7,
+        "carry": false,
+        "cycle": 72
+      },
+      "outputEvent": null
+    },
+    {
+      "cycle": 72,
+      "pc": 7,
+      "instruction": "0xF7",
+      "mnemonic": "JMP 0x7",
+      "input": 5,
+      "before": {
+        "a": 10,
+        "b": 10,
+        "out": 10,
+        "pc": 7,
+        "carry": false,
+        "cycle": 72
+      },
+      "after": {
+        "a": 10,
+        "b": 10,
+        "out": 10,
+        "pc": 7,
+        "carry": false,
+        "cycle": 73
+      },
+      "outputEvent": null
+    },
+    {
+      "cycle": 73,
+      "pc": 7,
+      "instruction": "0xF7",
+      "mnemonic": "JMP 0x7",
+      "input": 5,
+      "before": {
+        "a": 10,
+        "b": 10,
+        "out": 10,
+        "pc": 7,
+        "carry": false,
+        "cycle": 73
+      },
+      "after": {
+        "a": 10,
+        "b": 10,
+        "out": 10,
+        "pc": 7,
+        "carry": false,
+        "cycle": 74
+      },
+      "outputEvent": null
+    },
+    {
+      "cycle": 74,
+      "pc": 7,
+      "instruction": "0xF7",
+      "mnemonic": "JMP 0x7",
+      "input": 5,
+      "before": {
+        "a": 10,
+        "b": 10,
+        "out": 10,
+        "pc": 7,
+        "carry": false,
+        "cycle": 74
+      },
+      "after": {
+        "a": 10,
+        "b": 10,
+        "out": 10,
+        "pc": 7,
+        "carry": false,
+        "cycle": 75
+      },
+      "outputEvent": null
+    },
+    {
+      "cycle": 75,
+      "pc": 7,
+      "instruction": "0xF7",
+      "mnemonic": "JMP 0x7",
+      "input": 5,
+      "before": {
+        "a": 10,
+        "b": 10,
+        "out": 10,
+        "pc": 7,
+        "carry": false,
+        "cycle": 75
+      },
+      "after": {
+        "a": 10,
+        "b": 10,
+        "out": 10,
+        "pc": 7,
+        "carry": false,
+        "cycle": 76
+      },
+      "outputEvent": null
+    },
+    {
+      "cycle": 76,
+      "pc": 7,
+      "instruction": "0xF7",
+      "mnemonic": "JMP 0x7",
+      "input": 5,
+      "before": {
+        "a": 10,
+        "b": 10,
+        "out": 10,
+        "pc": 7,
+        "carry": false,
+        "cycle": 76
+      },
+      "after": {
+        "a": 10,
+        "b": 10,
+        "out": 10,
+        "pc": 7,
+        "carry": false,
+        "cycle": 77
+      },
+      "outputEvent": null
+    },
+    {
+      "cycle": 77,
+      "pc": 7,
+      "instruction": "0xF7",
+      "mnemonic": "JMP 0x7",
+      "input": 5,
+      "before": {
+        "a": 10,
+        "b": 10,
+        "out": 10,
+        "pc": 7,
+        "carry": false,
+        "cycle": 77
+      },
+      "after": {
+        "a": 10,
+        "b": 10,
+        "out": 10,
+        "pc": 7,
+        "carry": false,
+        "cycle": 78
+      },
+      "outputEvent": null
+    },
+    {
+      "cycle": 78,
+      "pc": 7,
+      "instruction": "0xF7",
+      "mnemonic": "JMP 0x7",
+      "input": 5,
+      "before": {
+        "a": 10,
+        "b": 10,
+        "out": 10,
+        "pc": 7,
+        "carry": false,
+        "cycle": 78
+      },
+      "after": {
+        "a": 10,
+        "b": 10,
+        "out": 10,
+        "pc": 7,
+        "carry": false,
+        "cycle": 79
+      },
+      "outputEvent": null
+    },
+    {
+      "cycle": 79,
+      "pc": 7,
+      "instruction": "0xF7",
+      "mnemonic": "JMP 0x7",
+      "input": 5,
+      "before": {
+        "a": 10,
+        "b": 10,
+        "out": 10,
+        "pc": 7,
+        "carry": false,
+        "cycle": 79
+      },
+      "after": {
+        "a": 10,
+        "b": 10,
+        "out": 10,
+        "pc": 7,
+        "carry": false,
+        "cycle": 80
+      },
+      "outputEvent": null
+    },
+    {
+      "cycle": 80,
+      "pc": 7,
+      "instruction": "0xF7",
+      "mnemonic": "JMP 0x7",
+      "input": 5,
+      "before": {
+        "a": 10,
+        "b": 10,
+        "out": 10,
+        "pc": 7,
+        "carry": false,
+        "cycle": 80
+      },
+      "after": {
+        "a": 10,
+        "b": 10,
+        "out": 10,
+        "pc": 7,
+        "carry": false,
+        "cycle": 81
+      },
+      "outputEvent": null
+    },
+    {
+      "cycle": 81,
+      "pc": 7,
+      "instruction": "0xF7",
+      "mnemonic": "JMP 0x7",
+      "input": 5,
+      "before": {
+        "a": 10,
+        "b": 10,
+        "out": 10,
+        "pc": 7,
+        "carry": false,
+        "cycle": 81
+      },
+      "after": {
+        "a": 10,
+        "b": 10,
+        "out": 10,
+        "pc": 7,
+        "carry": false,
+        "cycle": 82
+      },
+      "outputEvent": null
+    },
+    {
+      "cycle": 82,
+      "pc": 7,
+      "instruction": "0xF7",
+      "mnemonic": "JMP 0x7",
+      "input": 5,
+      "before": {
+        "a": 10,
+        "b": 10,
+        "out": 10,
+        "pc": 7,
+        "carry": false,
+        "cycle": 82
+      },
+      "after": {
+        "a": 10,
+        "b": 10,
+        "out": 10,
+        "pc": 7,
+        "carry": false,
+        "cycle": 83
+      },
+      "outputEvent": null
+    },
+    {
+      "cycle": 83,
+      "pc": 7,
+      "instruction": "0xF7",
+      "mnemonic": "JMP 0x7",
+      "input": 5,
+      "before": {
+        "a": 10,
+        "b": 10,
+        "out": 10,
+        "pc": 7,
+        "carry": false,
+        "cycle": 83
+      },
+      "after": {
+        "a": 10,
+        "b": 10,
+        "out": 10,
+        "pc": 7,
+        "carry": false,
+        "cycle": 84
+      },
+      "outputEvent": null
+    },
+    {
+      "cycle": 84,
+      "pc": 7,
+      "instruction": "0xF7",
+      "mnemonic": "JMP 0x7",
+      "input": 5,
+      "before": {
+        "a": 10,
+        "b": 10,
+        "out": 10,
+        "pc": 7,
+        "carry": false,
+        "cycle": 84
+      },
+      "after": {
+        "a": 10,
+        "b": 10,
+        "out": 10,
+        "pc": 7,
+        "carry": false,
+        "cycle": 85
+      },
+      "outputEvent": null
+    },
+    {
+      "cycle": 85,
+      "pc": 7,
+      "instruction": "0xF7",
+      "mnemonic": "JMP 0x7",
+      "input": 5,
+      "before": {
+        "a": 10,
+        "b": 10,
+        "out": 10,
+        "pc": 7,
+        "carry": false,
+        "cycle": 85
+      },
+      "after": {
+        "a": 10,
+        "b": 10,
+        "out": 10,
+        "pc": 7,
+        "carry": false,
+        "cycle": 86
+      },
+      "outputEvent": null
+    },
+    {
+      "cycle": 86,
+      "pc": 7,
+      "instruction": "0xF7",
+      "mnemonic": "JMP 0x7",
+      "input": 5,
+      "before": {
+        "a": 10,
+        "b": 10,
+        "out": 10,
+        "pc": 7,
+        "carry": false,
+        "cycle": 86
+      },
+      "after": {
+        "a": 10,
+        "b": 10,
+        "out": 10,
+        "pc": 7,
+        "carry": false,
+        "cycle": 87
+      },
+      "outputEvent": null
+    },
+    {
+      "cycle": 87,
+      "pc": 7,
+      "instruction": "0xF7",
+      "mnemonic": "JMP 0x7",
+      "input": 5,
+      "before": {
+        "a": 10,
+        "b": 10,
+        "out": 10,
+        "pc": 7,
+        "carry": false,
+        "cycle": 87
+      },
+      "after": {
+        "a": 10,
+        "b": 10,
+        "out": 10,
+        "pc": 7,
+        "carry": false,
+        "cycle": 88
+      },
+      "outputEvent": null
+    },
+    {
+      "cycle": 88,
+      "pc": 7,
+      "instruction": "0xF7",
+      "mnemonic": "JMP 0x7",
+      "input": 5,
+      "before": {
+        "a": 10,
+        "b": 10,
+        "out": 10,
+        "pc": 7,
+        "carry": false,
+        "cycle": 88
+      },
+      "after": {
+        "a": 10,
+        "b": 10,
+        "out": 10,
+        "pc": 7,
+        "carry": false,
+        "cycle": 89
+      },
+      "outputEvent": null
+    },
+    {
+      "cycle": 89,
+      "pc": 7,
+      "instruction": "0xF7",
+      "mnemonic": "JMP 0x7",
+      "input": 5,
+      "before": {
+        "a": 10,
+        "b": 10,
+        "out": 10,
+        "pc": 7,
+        "carry": false,
+        "cycle": 89
+      },
+      "after": {
+        "a": 10,
+        "b": 10,
+        "out": 10,
+        "pc": 7,
+        "carry": false,
+        "cycle": 90
+      },
+      "outputEvent": null
+    },
+    {
+      "cycle": 90,
+      "pc": 7,
+      "instruction": "0xF7",
+      "mnemonic": "JMP 0x7",
+      "input": 5,
+      "before": {
+        "a": 10,
+        "b": 10,
+        "out": 10,
+        "pc": 7,
+        "carry": false,
+        "cycle": 90
+      },
+      "after": {
+        "a": 10,
+        "b": 10,
+        "out": 10,
+        "pc": 7,
+        "carry": false,
+        "cycle": 91
+      },
+      "outputEvent": null
+    },
+    {
+      "cycle": 91,
+      "pc": 7,
+      "instruction": "0xF7",
+      "mnemonic": "JMP 0x7",
+      "input": 5,
+      "before": {
+        "a": 10,
+        "b": 10,
+        "out": 10,
+        "pc": 7,
+        "carry": false,
+        "cycle": 91
+      },
+      "after": {
+        "a": 10,
+        "b": 10,
+        "out": 10,
+        "pc": 7,
+        "carry": false,
+        "cycle": 92
+      },
+      "outputEvent": null
+    },
+    {
+      "cycle": 92,
+      "pc": 7,
+      "instruction": "0xF7",
+      "mnemonic": "JMP 0x7",
+      "input": 5,
+      "before": {
+        "a": 10,
+        "b": 10,
+        "out": 10,
+        "pc": 7,
+        "carry": false,
+        "cycle": 92
+      },
+      "after": {
+        "a": 10,
+        "b": 10,
+        "out": 10,
+        "pc": 7,
+        "carry": false,
+        "cycle": 93
+      },
+      "outputEvent": null
+    },
+    {
+      "cycle": 93,
+      "pc": 7,
+      "instruction": "0xF7",
+      "mnemonic": "JMP 0x7",
+      "input": 5,
+      "before": {
+        "a": 10,
+        "b": 10,
+        "out": 10,
+        "pc": 7,
+        "carry": false,
+        "cycle": 93
+      },
+      "after": {
+        "a": 10,
+        "b": 10,
+        "out": 10,
+        "pc": 7,
+        "carry": false,
+        "cycle": 94
+      },
+      "outputEvent": null
+    },
+    {
+      "cycle": 94,
+      "pc": 7,
+      "instruction": "0xF7",
+      "mnemonic": "JMP 0x7",
+      "input": 5,
+      "before": {
+        "a": 10,
+        "b": 10,
+        "out": 10,
+        "pc": 7,
+        "carry": false,
+        "cycle": 94
+      },
+      "after": {
+        "a": 10,
+        "b": 10,
+        "out": 10,
+        "pc": 7,
+        "carry": false,
+        "cycle": 95
+      },
+      "outputEvent": null
+    },
+    {
+      "cycle": 95,
+      "pc": 7,
+      "instruction": "0xF7",
+      "mnemonic": "JMP 0x7",
+      "input": 5,
+      "before": {
+        "a": 10,
+        "b": 10,
+        "out": 10,
+        "pc": 7,
+        "carry": false,
+        "cycle": 95
+      },
+      "after": {
+        "a": 10,
+        "b": 10,
+        "out": 10,
+        "pc": 7,
+        "carry": false,
+        "cycle": 96
+      },
+      "outputEvent": null
+    }
+  ]
+}

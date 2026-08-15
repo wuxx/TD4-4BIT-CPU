@@ -1,0 +1,51 @@
+[
+  {
+    "kind": "gerber",
+    "file": "TD4-v1.3-REPLICA-Gerber.zip",
+    "mimeType": "application/zip",
+    "bytes": 187019,
+    "sha256": "48FF927449405819AEE48295DB6F005EAD8C5B4CCA9D94747B8589A91EC7BBE8"
+  },
+  {
+    "kind": "bom",
+    "file": "TD4-v1.3-REPLICA-BOM.csv",
+    "mimeType": "text/csv",
+    "bytes": 8534,
+    "sha256": "D78897F4F7E47E0FFC0285479BD6FA5A420754158BCB092B64D6472173A741C7"
+  },
+  {
+    "kind": "pick-and-place",
+    "file": "TD4-v1.3-REPLICA-PickAndPlace.csv",
+    "mimeType": "text/csv",
+    "bytes": 65982,
+    "sha256": "364B539E09958C982769247A8EACCB7A3CFBDFC584A948CE8F16E17741B7E342"
+  },
+  {
+    "kind": "ipc-d-356a",
+    "file": "TD4-v1.3-REPLICA-IPC-D-356A.356a",
+    "mimeType": "",
+    "bytes": 122887,
+    "sha256": "4D32289332CBF09131AD240ADD2782CB5B04261CDC9D47E894E05FE1D7F044D1"
+  },
+  {
+    "kind": "pcb-info",
+    "file": "TD4-v1.3-REPLICA-PCB-Info.txt",
+    "mimeType": "text/plain",
+    "bytes": 659,
+    "sha256": "54F283DDE4D5C09F13E0DC2A8EBF09F489C63DBAB7F934D34C7C07C194FCA56E"
+  },
+  {
+    "kind": "pcb-netlist",
+    "file": "TD4-v1.3-REPLICA-PCB-Netlist.enet",
+    "mimeType": "",
+    "bytes": 322379,
+    "sha256": "7DE19BDF928A97FCD4DE52D478588D80F6745304E02ECDEE17D9960BCB86E09F"
+  },
+  {
+    "kind": "project-backup",
+    "file": "TD4-v1.3-REPLICA-COMPLETE.epro2",
+    "mimeType": "zip",
+    "bytes": 1164873,
+    "sha256": "AE2A3EE79412DDB8F20D5CBE4A1707D5CC89133695A72EF8B03E8A280637E02E"
+  }
+]

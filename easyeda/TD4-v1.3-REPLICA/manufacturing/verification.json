@@ -1,0 +1,138 @@
+{
+  "status": "PASS",
+  "checks": {
+    "manifestKinds": [
+      "bom",
+      "gerber",
+      "ipc-d-356a",
+      "pcb-info",
+      "pcb-netlist",
+      "pick-and-place",
+      "project-backup"
+    ],
+    "manifestComplete": true,
+    "fileIntegrity": {
+      "gerber": {
+        "exists": true,
+        "bytes": 187019,
+        "sizeMatches": true,
+        "sha256Matches": true
+      },
+      "bom": {
+        "exists": true,
+        "bytes": 8534,
+        "sizeMatches": true,
+        "sha256Matches": true
+      },
+      "pick-and-place": {
+        "exists": true,
+        "bytes": 65982,
+        "sizeMatches": true,
+        "sha256Matches": true
+      },
+      "ipc-d-356a": {
+        "exists": true,
+        "bytes": 122887,
+        "sizeMatches": true,
+        "sha256Matches": true
+      },
+      "pcb-info": {
+        "exists": true,
+        "bytes": 659,
+        "sizeMatches": true,
+        "sha256Matches": true
+      },
+      "pcb-netlist": {
+        "exists": true,
+        "bytes": 322379,
+        "sizeMatches": true,
+        "sha256Matches": true
+      },
+      "project-backup": {
+        "exists": true,
+        "bytes": 1164873,
+        "sizeMatches": true,
+        "sha256Matches": true
+      }
+    },
+    "gerber": {
+      "zipValid": true,
+      "members": [
+        "Drill_NPTH_Through.DRL",
+        "Drill_PTH_Through.DRL",
+        "Drill_PTH_Through_Via.DRL",
+        "Gerber_BoardOutlineLayer.GKO",
+        "Gerber_BottomLayer.GBL",
+        "Gerber_BottomSilkscreenLayer.GBO",
+        "Gerber_BottomSolderMaskLayer.GBS",
+        "Gerber_DocumentLayer.GDL",
+        "Gerber_DrillDrawingLayer.GDD",
+        "Gerber_TopLayer.GTL",
+        "Gerber_TopPasteMaskLayer.GTP",
+        "Gerber_TopSilkscreenLayer.GTO",
+        "Gerber_TopSolderMaskLayer.GTS",
+        "PCB下单必读.txt"
+      ],
+      "requiredPresent": [
+        "Drill_NPTH_Through.DRL",
+        "Drill_PTH_Through.DRL",
+        "Drill_PTH_Through_Via.DRL",
+        "Gerber_BoardOutlineLayer.GKO",
+        "Gerber_BottomLayer.GBL",
+        "Gerber_BottomSilkscreenLayer.GBO",
+        "Gerber_BottomSolderMaskLayer.GBS",
+        "Gerber_TopLayer.GTL",
+        "Gerber_TopSilkscreenLayer.GTO",
+        "Gerber_TopSolderMaskLayer.GTS"
+      ],
+      "requiredComplete": true,
+      "requiredNonEmpty": true
+    },
+    "bom": {
+      "groups": 45,
+      "designators": 198,
+      "uniqueDesignators": 198,
+      "complete": true
+    },
+    "pickAndPlace": {
+      "rows": 198,
+      "uniqueDesignators": 198,
+      "allTop": true,
+      "complete": true
+    },
+    "ipcD356A": {
+      "throughAndViaRecords": 962,
+      "smdRecords": 5,
+      "totalRecords": 967,
+      "complete": true
+    },
+    "pcbNetlist": {
+      "components": 198,
+      "pins": 825,
+      "connectedPins": 810,
+      "noConnectPins": 15,
+      "nets": 222,
+      "complete": true
+    },
+    "pcbInfo": {
+      "board150x100mm": true,
+      "twoCopperLayers": true,
+      "components198": true,
+      "pads825": true,
+      "nets222Unrouted0": true,
+      "vias142": true,
+      "cutouts6": true,
+      "complete": true
+    },
+    "projectBackup": {
+      "zipValid": true,
+      "hasProjectMetadata": true,
+      "hasEpru": true,
+      "pcbSourceLines": 4819,
+      "components": 198,
+      "tracks": 2625,
+      "vias": 142,
+      "complete": true
+    }
+  }
+}
