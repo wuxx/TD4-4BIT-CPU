@@ -1,5 +1,23 @@
 ![TD4](https://github.com/wuxx/TD4-4BIT-CPU/blob/master/doc/TD4.jpg)
 
+## TD4 实板级 HTML 模拟器
+
+本仓库包含一个无需联网的浏览器模拟器，其界面、器件位置和引脚均与 TD4 v1.3 复刻电路板对应。它不是只有寄存器数值的抽象模拟器：可以直接点击板上的 INPUT 和 ROM 拨码开关，并观察每个芯片引脚、焊盘及整条网络的高低电平。
+
+- [打开模拟器目录](easyeda/TD4-v1.3-REPLICA/simulation/debugger/)
+- [查看完整使用说明](easyeda/TD4-v1.3-REPLICA/simulation/debugger/README.md)
+- [查看复刻工程、仿真和验证说明](easyeda/TD4-v1.3-REPLICA/simulation/README.md)
+
+Windows 用户克隆或下载仓库后，双击下面的文件即可启动：
+
+```text
+easyeda/TD4-v1.3-REPLICA/simulation/debugger/启动-TD4调试器.cmd
+```
+
+也可以直接用浏览器打开 `easyeda/TD4-v1.3-REPLICA/simulation/debugger/index.html`。模拟器支持汇编、复位、手动/连续时钟、PC 断点、网络追踪、实时控制信号、执行记录导出和 VCD 波形导出。板面默认完整适应窗口且不产生板内滚动条，仍可缩放和拖动查看细节。
+
+模拟器的数据由嘉立创 EDA 物理设计生成并经过自动校验：共映射 **198 个器件、825 个引脚、222 个网络和 16×8 位 ROM**。它用于理解和调试数字逻辑；电源完整性、真实边沿和 RC 时序仍应在首板上使用万用表、逻辑分析仪或示波器验证。
+
 #### [自己动手做CPU 之 TD4 前言](https://www.bilibili.com/video/av19607028/) ####
 #### [自己动手做CPU 之 TD4 原理分析0-系统综述](https://www.bilibili.com/video/av19608406/) ####
 #### [自己动手做CPU 之 TD4 原理分析1-[时钟、复位]](https://www.bilibili.com/video/av19609356/) ####
