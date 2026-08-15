@@ -1,0 +1,202 @@
+{
+  "board": {
+    "widthMm": 150,
+    "heightMm": 100,
+    "pixelsPerMm": 20.0
+  },
+  "pcbPadCount": 825,
+  "top": {
+    "image": "D:\\github\\CPU-TD4\\easyeda\\TD4-v1.3-REPLICA\\reference\\td4-top-rectified.png",
+    "registeredImage": "D:\\github\\CPU-TD4\\easyeda\\TD4-v1.3-REPLICA\\reference\\td4-top-registered.png",
+    "overlay": "D:\\github\\CPU-TD4\\easyeda\\TD4-v1.3-REPLICA\\reference\\td4-top-alignment-overlay.png",
+    "initial": {
+      "total": 825,
+      "accepted": 599,
+      "acceptanceRatio": 0.7260606060606061,
+      "medianOffsetPx": [
+        0.947999992747782,
+        -1.2240000025969948
+      ],
+      "medianErrorPx": 8.075262217735993,
+      "p95ErrorPx": 12.743528400997963,
+      "maxAcceptedErrorPx": 12.986565984294291
+    },
+    "registrationSteps": [
+      {
+        "iteration": 1,
+        "candidateCount": 599,
+        "inlierCount": 90,
+        "homography": [
+          [
+            1.0156233065279034,
+            -0.0013451490193769203,
+            2.065645414565485
+          ],
+          [
+            0.010372439053499877,
+            1.0191956653635907,
+            -22.099892317488546
+          ],
+          [
+            6.136022597147849e-06,
+            2.1705321444903554e-06,
+            1.0
+          ]
+        ]
+      },
+      {
+        "iteration": 2,
+        "candidateCount": 560,
+        "inlierCount": 91,
+        "homography": [
+          [
+            0.9758786308377154,
+            -0.0031202024333713153,
+            24.983905656592587
+          ],
+          [
+            -0.004381890898895149,
+            0.9863991598590327,
+            10.486435141297541
+          ],
+          [
+            -4.558424083040974e-06,
+            -2.6034371424323063e-06,
+            1.0
+          ]
+        ]
+      },
+      {
+        "iteration": 3,
+        "candidateCount": 583,
+        "inlierCount": 91,
+        "homography": [
+          [
+            1.001637401957119,
+            0.0035182655798076533,
+            -4.521546022333861
+          ],
+          [
+            -0.003599527532447525,
+            1.0037055392024308,
+            3.875039475002239
+          ],
+          [
+            -2.1694635487531873e-06,
+            3.6494345213881447e-06,
+            1.0
+          ]
+        ]
+      }
+    ],
+    "final": {
+      "total": 825,
+      "accepted": 277,
+      "acceptanceRatio": 0.33575757575757575,
+      "medianOffsetPx": [
+        0.7199999945949003,
+        0.18999999287257197
+      ],
+      "medianErrorPx": 3.8507982333177297,
+      "p95ErrorPx": 7.566731642832422,
+      "maxAcceptedErrorPx": 7.97335788284555
+    }
+  },
+  "bottom": {
+    "image": "D:\\github\\CPU-TD4\\easyeda\\TD4-v1.3-REPLICA\\reference\\td4-bottom-rectified.png",
+    "registeredImage": "D:\\github\\CPU-TD4\\easyeda\\TD4-v1.3-REPLICA\\reference\\td4-bottom-registered.png",
+    "overlay": "D:\\github\\CPU-TD4\\easyeda\\TD4-v1.3-REPLICA\\reference\\td4-bottom-alignment-overlay.png",
+    "initial": {
+      "total": 825,
+      "accepted": 497,
+      "acceptanceRatio": 0.6024242424242424,
+      "medianOffsetPx": [
+        -0.8520000074554446,
+        -3.466000006277909
+      ],
+      "medianErrorPx": 9.305745543804887,
+      "p95ErrorPx": 12.785124323042773,
+      "maxAcceptedErrorPx": 12.997167694755477
+    },
+    "registrationSteps": [
+      {
+        "iteration": 1,
+        "candidateCount": 497,
+        "inlierCount": 89,
+        "homography": [
+          [
+            0.9913130493433758,
+            0.005243366314352173,
+            8.602271176587902
+          ],
+          [
+            0.00127391660613478,
+            1.0029357206112404,
+            -0.10681444971223546
+          ],
+          [
+            -4.516938056050537e-08,
+            -1.2041960211246485e-07,
+            1.0
+          ]
+        ]
+      },
+      {
+        "iteration": 2,
+        "candidateCount": 692,
+        "inlierCount": 152,
+        "homography": [
+          [
+            0.9986397911488811,
+            0.0015794325230293735,
+            -0.11806378204064916
+          ],
+          [
+            -0.0061839134242144,
+            0.9899258974897103,
+            26.076303462558702
+          ],
+          [
+            -7.628530842885882e-07,
+            1.017207575590529e-06,
+            0.9999999999999999
+          ]
+        ]
+      },
+      {
+        "iteration": 3,
+        "candidateCount": 766,
+        "inlierCount": 151,
+        "homography": [
+          [
+            1.0015144277112427,
+            0.0006257415463315708,
+            -0.11188124896791393
+          ],
+          [
+            -0.0010484496529074286,
+            0.9952362632988694,
+            6.669788281472015
+          ],
+          [
+            8.780101150920753e-07,
+            -4.970568482874677e-07,
+            0.9999999999999999
+          ]
+        ]
+      }
+    ],
+    "final": {
+      "total": 825,
+      "accepted": 524,
+      "acceptanceRatio": 0.6351515151515151,
+      "medianOffsetPx": [
+        -0.25200000755728524,
+        0.43699999645971843
+      ],
+      "medianErrorPx": 4.484719889651739,
+      "p95ErrorPx": 7.6289171412857595,
+      "maxAcceptedErrorPx": 7.996557211476269
+    }
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "title": "TD4 v1.3 原版兼容复刻",
+  "cbb_project": false,
+  "editorVersion": "3.2",
+  "introduction": "TD4 v1.3 全直插双层板原版兼容复刻",
+  "description": "实物原理图与仿真图页隔离；包含 v1.4 SN74HC283 CIN 接地修正。",
+  "tags": "[\"TD4\",\"4-bit CPU\",\"复刻\"]"
+}

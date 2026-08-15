@@ -1,0 +1,7 @@
+{"type":"DOCHEAD","ticket":1}||{"docType":"BOARD","client":"c0de7d4000000001","uuid":"0d4b000000000001","updateTime":1786254600000,"version":"1786254600000","user":{"uuid":"0d4b000000000001"}}|
+{"type":"META","ticket":2,"id":"META"}||{"title":"TD4-v1.3-BOARD","zIndex":null}|
+{"type":"DOCHEAD","ticket":3}||{"docType":"SCH","client":"c0de7d4000000001","uuid":"0d4c000000000001","updateTime":1786254600000,"version":"1786254600000","user":{"uuid":"0d4c000000000001"}}|
+{"type":"META","ticket":4,"id":"META"}||{"title":"TD4_PHYSICAL","source":"","board":"0d4b000000000001","zIndex":null}|
+{"type":"DOCHEAD","ticket":5}||{"docType":"SCH_PAGE","client":"c0de7d4000000001","uuid":"0d4d000000000001","updateTime":1786254600000,"version":"1786254600000","user":{"uuid":"0d4d000000000001"}}|
+{"type":"CANVAS","ticket":6,"id":"CANVAS"}||{"originX":0,"originY":0}|
+{"type":"META","ticket":7,"id":"META"}||{"title":"CPU_CORE","schematic":"0d4c000000000001","description":"TD4 实物原理图：寄存器、ALU、译码、时钟复位与接口","source":"","zIndex":1}|

@@ -1,0 +1,489 @@
+{
+  "result": "PASS",
+  "simulator": "D:\\github\\CPU-TD4\\easyeda\\TD4-v1.3-REPLICA\\simulation\\digital\\td4_sim.py",
+  "simulatorSha256": "365783D13B0699D33CBD55810E9D45489A3F582B8CC45A014C7EACBB3FA929AF",
+  "sources": {
+    "test_0_output.s": {
+      "sha256": "5BCE898C755E4278BAF553E22DDBF8157BCCE96895B91FEDE55E080E3FDADF3B",
+      "program": [
+        "0xB1",
+        "0xB2",
+        "0xB4",
+        "0xB8",
+        "0xB1",
+        "0xB2",
+        "0xB4",
+        "0xB8",
+        "0xB1",
+        "0xB2",
+        "0xB4",
+        "0xB8",
+        "0xB1",
+        "0xB2",
+        "0xB4",
+        "0xB8"
+      ]
+    },
+    "test_1_jmp.s": {
+      "sha256": "AEA59A22B3BF7E5FB47A980D2F8047B29C841C0F61973771F67F49FB067971E7",
+      "program": [
+        "0xB1",
+        "0xB2",
+        "0xB4",
+        "0xF0"
+      ]
+    },
+    "test_2_input.s": {
+      "sha256": "25D91A84117C64893F6F1375FBA0C3D4E0FBFA2FBC93DBC2DB0D4AC85D42FD04",
+      "program": [
+        "0x60",
+        "0x51",
+        "0x90",
+        "0xF1"
+      ]
+    },
+    "test_3_alu.s": {
+      "sha256": "21FE7F88B00B0D830BB1A4E74BD042AC7EC3B9A55B5FC4DFFE2EEB577E0B269F",
+      "program": [
+        "0xBF",
+        "0x71",
+        "0x5F",
+        "0xE0",
+        "0xB1",
+        "0xB2",
+        "0xB4",
+        "0xB8",
+        "0xB1",
+        "0xB2",
+        "0xB4",
+        "0xB8",
+        "0xB1",
+        "0xB2",
+        "0xB4",
+        "0xB8"
+      ]
+    },
+    "test_4_a.s": {
+      "sha256": "D94D3DF88CCD2F5001ACE7B251BC3AB55B4D5124F58BFD37FBC158690465C8C5",
+      "program": [
+        "0x20",
+        "0x01",
+        "0x40",
+        "0x90",
+        "0xF1"
+      ]
+    },
+    "test_5_invert.s": {
+      "sha256": "95DE9AC0E0B36AB4159D828DED50381BC5D0348CE6A55F66A6D73DE0B61C2BB5",
+      "program": [
+        "0x3F",
+        "0x60",
+        "0x01",
+        "0x51",
+        "0xE2",
+        "0x40",
+        "0x90",
+        "0xF7"
+      ]
+    }
+  },
+  "summary": {
+    "total": 28,
+    "passed": 28,
+    "failed": 0
+  },
+  "cases": [
+    {
+      "name": "test_0_output：16 次 LED 输出",
+      "result": "PASS",
+      "expected": [
+        1,
+        2,
+        4,
+        8,
+        1,
+        2,
+        4,
+        8,
+        1,
+        2,
+        4,
+        8,
+        1,
+        2,
+        4,
+        8
+      ],
+      "actual": [
+        1,
+        2,
+        4,
+        8,
+        1,
+        2,
+        4,
+        8,
+        1,
+        2,
+        4,
+        8,
+        1,
+        2,
+        4,
+        8
+      ]
+    },
+    {
+      "name": "test_1_jmp：顺序执行并跳回 0",
+      "result": "PASS",
+      "expected": [
+        1,
+        2,
+        4,
+        1,
+        2,
+        4,
+        1,
+        2,
+        4,
+        1,
+        2,
+        4
+      ],
+      "actual": [
+        1,
+        2,
+        4,
+        1,
+        2,
+        4,
+        1,
+        2,
+        4,
+        1,
+        2,
+        4
+      ]
+    },
+    {
+      "name": "test_2_input：输入 0x0",
+      "result": "PASS",
+      "expected": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "actual": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ]
+    },
+    {
+      "name": "test_2_input：输入 0x5",
+      "result": "PASS",
+      "expected": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "actual": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ]
+    },
+    {
+      "name": "test_2_input：输入 0xF",
+      "result": "PASS",
+      "expected": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "actual": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "name": "test_3_alu：1+F 产生进位并禁止 JZ",
+      "result": "PASS",
+      "expected": [
+        15,
+        1,
+        2,
+        4,
+        8,
+        1,
+        2,
+        4,
+        8,
+        1
+      ],
+      "actual": [
+        15,
+        1,
+        2,
+        4,
+        8,
+        1,
+        2,
+        4,
+        8,
+        1
+      ]
+    },
+    {
+      "name": "test_4_a：输入 0x0",
+      "result": "PASS",
+      "expected": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "actual": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "name": "test_4_a：输入 0x5",
+      "result": "PASS",
+      "expected": [
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "actual": [
+        6,
+        7,
+        8,
+        9,
+        10
+      ]
+    },
+    {
+      "name": "test_4_a：输入 0xF",
+      "result": "PASS",
+      "expected": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "actual": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ]
+    },
+    {
+      "name": "test_5_invert：输入 0x0",
+      "result": "PASS",
+      "expected": [
+        15
+      ],
+      "actual": [
+        15
+      ]
+    },
+    {
+      "name": "test_5_invert：输入 0x1",
+      "result": "PASS",
+      "expected": [
+        14
+      ],
+      "actual": [
+        14
+      ]
+    },
+    {
+      "name": "test_5_invert：输入 0x2",
+      "result": "PASS",
+      "expected": [
+        13
+      ],
+      "actual": [
+        13
+      ]
+    },
+    {
+      "name": "test_5_invert：输入 0x3",
+      "result": "PASS",
+      "expected": [
+        12
+      ],
+      "actual": [
+        12
+      ]
+    },
+    {
+      "name": "test_5_invert：输入 0x4",
+      "result": "PASS",
+      "expected": [
+        11
+      ],
+      "actual": [
+        11
+      ]
+    },
+    {
+      "name": "test_5_invert：输入 0x5",
+      "result": "PASS",
+      "expected": [
+        10
+      ],
+      "actual": [
+        10
+      ]
+    },
+    {
+      "name": "test_5_invert：输入 0x6",
+      "result": "PASS",
+      "expected": [
+        9
+      ],
+      "actual": [
+        9
+      ]
+    },
+    {
+      "name": "test_5_invert：输入 0x7",
+      "result": "PASS",
+      "expected": [
+        8
+      ],
+      "actual": [
+        8
+      ]
+    },
+    {
+      "name": "test_5_invert：输入 0x8",
+      "result": "PASS",
+      "expected": [
+        7
+      ],
+      "actual": [
+        7
+      ]
+    },
+    {
+      "name": "test_5_invert：输入 0x9",
+      "result": "PASS",
+      "expected": [
+        6
+      ],
+      "actual": [
+        6
+      ]
+    },
+    {
+      "name": "test_5_invert：输入 0xA",
+      "result": "PASS",
+      "expected": [
+        5
+      ],
+      "actual": [
+        5
+      ]
+    },
+    {
+      "name": "test_5_invert：输入 0xB",
+      "result": "PASS",
+      "expected": [
+        4
+      ],
+      "actual": [
+        4
+      ]
+    },
+    {
+      "name": "test_5_invert：输入 0xC",
+      "result": "PASS",
+      "expected": [
+        3
+      ],
+      "actual": [
+        3
+      ]
+    },
+    {
+      "name": "test_5_invert：输入 0xD",
+      "result": "PASS",
+      "expected": [
+        2
+      ],
+      "actual": [
+        2
+      ]
+    },
+    {
+      "name": "test_5_invert：输入 0xE",
+      "result": "PASS",
+      "expected": [
+        1
+      ],
+      "actual": [
+        1
+      ]
+    },
+    {
+      "name": "test_5_invert：输入 0xF",
+      "result": "PASS",
+      "expected": [
+        0
+      ],
+      "actual": [
+        0
+      ]
+    },
+    {
+      "name": "JZ 条件：无进位时跳转",
+      "result": "PASS",
+      "expected": 9,
+      "actual": 9
+    },
+    {
+      "name": "JZ 条件：有进位时顺序执行",
+      "result": "PASS",
+      "expected": 1,
+      "actual": 1
+    },
+    {
+      "name": "程序计数器 0xF→0x0 回绕",
+      "result": "PASS",
+      "expected": 0,
+      "actual": 0
+    }
+  ]
+}

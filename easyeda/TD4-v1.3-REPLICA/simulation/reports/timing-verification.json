@@ -1,0 +1,41 @@
+{
+  "result": "PASS",
+  "topologyAudit": {
+    "checkedPins": 54,
+    "errors": []
+  },
+  "assumptions": {
+    "vccVolts": 5.0,
+    "resistorTolerance": "±5%",
+    "electrolyticCapacitorTolerance": "±20%",
+    "schmittThresholdSource": "TI SN74HC14 datasheet, 4.5 V values scaled by VCC ratio",
+    "schmittThresholdNominalVolts": {
+      "VT+": 2.7777777777777777,
+      "VT-": 1.7777777777777777
+    }
+  },
+  "clock10HzPosition": {
+    "highSeconds": 0.04870491515371607,
+    "lowSeconds": 0.0431749830484559,
+    "periodSeconds": 0.09187989820217196,
+    "frequencyHz": 10.883773486553132,
+    "frequencyEnvelopeHzMin": 6.143827745877246,
+    "frequencyEnvelopeHzMax": 14.763981748891009
+  },
+  "clock1HzPosition": {
+    "highSeconds": 0.48704915153716066,
+    "lowSeconds": 0.431749830484559,
+    "periodSeconds": 0.9187989820217197,
+    "frequencyHz": 1.088377348655313,
+    "frequencyEnvelopeHzMin": 0.6143827745877246,
+    "frequencyEnvelopeHzMax": 1.4763981748891013
+  },
+  "manualDebounce": {
+    "releaseSeconds": 0.08920232378379618,
+    "pressSeconds": 0.10340737675305385
+  },
+  "resetDebounce": {
+    "releaseSeconds": 0.8190395183784921,
+    "pressSeconds": 1.0340737675305385
+  }
+}
